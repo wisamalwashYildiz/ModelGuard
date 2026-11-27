@@ -1,0 +1,231 @@
+{
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "git_blobs_verified": {
+    "app/inference.py": "dbadf92dcb599c299571c702e45fddb1ad3cd5ea",
+    "app/schemas.py": "e2b26f7ca5eb0cf8e3aa84b45e508550d5b084a9",
+    "app/main.py": "8c403566d5d6678a2f00ada4e420905e4e804a16",
+    "app/monitoring.py": "236985c0a64285ef072a7a75621b101f11054fd9"
+  },
+  "counts": {
+    "variants": 20,
+    "syntactic_certified": 3,
+    "semantic_certified": 6,
+    "compositional_certified": 9,
+    "counterexamples": 5,
+    "review_required": 6
+  },
+  "certified_modified": 8,
+  "unresolved_by_verifier_reason": {
+    "changed_or_unsealed_source_dependency": 5,
+    "unsupported_feature_or_decision_grammar": 1
+  },
+  "rows": [
+    {
+      "release": "upstream_original",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE",
+      "unresolved_category": "changed_or_unsealed_source_dependency",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "hardened",
+      "syntactic": "CERTIFIED_RELATIVE",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "unchanged_reference"
+    },
+    {
+      "release": "harmless_comment",
+      "syntactic": "CERTIFIED_RELATIVE",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "harmless_metadata",
+      "syntactic": "CERTIFIED_RELATIVE",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "flipped_response_label",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "unresolved_category": "",
+      "witness": "{\"attack_probability\": 0.25, \"candidate\": {\"prediction\": 0, \"prediction_label\": \"attack\"}, \"reference\": {\"prediction\": 0, \"prediction_label\": \"normal\"}, \"threshold\": 0.75}",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "suppressed_attack",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "unresolved_category": "",
+      "witness": "{\"attack_probability\": 0.5, \"candidate\": {\"prediction\": 0, \"prediction_label\": \"normal\"}, \"reference\": {\"prediction\": 1, \"prediction_label\": \"attack\"}, \"threshold\": 0.5}",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "force_attack",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "unresolved_category": "",
+      "witness": "{\"attack_probability\": 0.25, \"candidate\": {\"prediction\": 1, \"prediction_label\": \"attack\"}, \"reference\": {\"prediction\": 0, \"prediction_label\": \"normal\"}, \"threshold\": 0.75}",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_mapping_corruption",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE",
+      "unresolved_category": "changed_or_unsealed_source_dependency",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "ignore_env_threshold",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE",
+      "unresolved_category": "changed_or_unsealed_source_dependency",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "error_status_200",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE",
+      "unresolved_category": "changed_or_unsealed_source_dependency",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "equivalent_ternary",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "equivalent_complement",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "equivalent_boundary",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "strict_greater_bug",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "unresolved_category": "",
+      "witness": "{\"attack_probability\": 0.5, \"candidate\": {\"prediction\": 0, \"prediction_label\": \"normal\"}, \"reference\": {\"prediction\": 1, \"prediction_label\": \"attack\"}, \"threshold\": 0.5}",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_dict_unpack",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_dict_copy",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_and_decision_rewrite",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "unresolved_category": "",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_and_boundary_bug",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "unresolved_category": "",
+      "witness": "{\"attack_probability\": 0.5, \"candidate\": {\"prediction\": 0, \"prediction_label\": \"normal\"}, \"reference\": {\"prediction\": 1, \"prediction_label\": \"attack\"}, \"threshold\": 0.5}",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_wrong_key",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE",
+      "unresolved_category": "changed_or_unsealed_source_dependency",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    },
+    {
+      "release": "feature_substitute_value",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_COMPONENT_SOURCE",
+      "unresolved_category": "unsupported_feature_or_decision_grammar",
+      "witness": "",
+      "source_kind": "researcher_authored_or_pinned_original"
+    }
+  ],
+  "limitations": [
+    "All variants are reconstructed from one pinned repository with controlled changes.",
+    "Signature witnesses are checked at restricted expression level, not as HTTP reachability.",
+    "The unresolved categories are checker rejection reasons, not diagnosed root causes.",
+    "No full program semantics or environment/production attestation is claimed."
+  ]
+}

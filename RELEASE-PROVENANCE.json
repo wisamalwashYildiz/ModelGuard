@@ -1,0 +1,2297 @@
+{
+  "source": "uploaded ModelGuard-Project(1).rar",
+  "stage1_local_verified": 326,
+  "records": [
+    {
+      "path": "INSTALL.txt",
+      "bytes": 535,
+      "sha256": "b77c269d8ae44bec65f4055370ad2fb2bb62f00aa50264d79e7c1d8beb8fd9d9",
+      "status": "excluded",
+      "reason": "Superseded release documentation or partial historical manifest."
+    },
+    {
+      "path": "MANIFEST.json",
+      "bytes": 11022,
+      "sha256": "2fd82d65c84fdd87cc8f6080b1898757d7b041a12d94d118f04d37afbaad90d2",
+      "status": "excluded",
+      "reason": "Superseded release documentation or partial historical manifest."
+    },
+    {
+      "path": "README.md",
+      "bytes": 24944,
+      "sha256": "164c283ecd87387c33d0fde4c77980ab70a64962dc8f360f039e82f815d53263",
+      "status": "excluded",
+      "reason": "Superseded release documentation or partial historical manifest."
+    },
+    {
+      "path": "README.txt",
+      "bytes": 469,
+      "sha256": "c28f943f14889b174f783b88dea66140e92d89e4eaa46fa75839da7260f521ca",
+      "status": "excluded",
+      "reason": "Excluded during local Stage 1; differs on author machine."
+    },
+    {
+      "path": "Run_ModelGuard_Decisive_Obligation_Transfer.ps1",
+      "bytes": 665,
+      "sha256": "34949056845c586de825732e78bf9ab0c910e1c2f330e2b6717a41af302def86",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Dependency_Granularity_Diagnostic.ps1",
+      "bytes": 724,
+      "sha256": "289de5c606610b0ccac180d2837e4f465f2994a6a50d80bb3d0deaeb6aff36ea",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Final.ps1",
+      "bytes": 1711,
+      "sha256": "a8a729982d0254f0958344a1ed1d56ad6a2b737ececb8a935f52b3f2bae7615d",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Independent_Validation.ps1",
+      "bytes": 664,
+      "sha256": "b623886179a08fcabd26b89fb5aa9c1ea240b0066d41316808183f9468dd763b",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Real_Commit_AST.ps1",
+      "bytes": 502,
+      "sha256": "b97d4488de085ea620230879f249446efff1faeae149331f7e2a72e5f9af21ba",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Real_Hardening.ps1",
+      "bytes": 550,
+      "sha256": "8d9d787b4d6f0706b6ca81a5253c97717ef061d6adc70342545a00d1ee2336b7",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Review_Audit.ps1",
+      "bytes": 1254,
+      "sha256": "909d17be018254dcc219ffa1d6cec08cf4409f415eb1a748683b7056510b6514",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_Source_Certificate_Audit.ps1",
+      "bytes": 937,
+      "sha256": "3169a97a3ebd90778abf9fc1f20d7aca95415e494f45dd71f134860a331730b3",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "Run_ModelGuard_UNSW_NB15.ps1",
+      "bytes": 3911,
+      "sha256": "2629b474f0ffa188f2eb48432b80a1d798d39c2b1c4b525819abbd4fdba485e9",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "docs/DECISIVE_OBLIGATION_TRANSFER_SCOPE.md",
+      "bytes": 2945,
+      "sha256": "29c639a09b43ff61247f25d8d61d6676d9b536a798cee9c08205c6e995c1d361",
+      "status": "exact",
+      "release_sha256": "29c639a09b43ff61247f25d8d61d6676d9b536a798cee9c08205c6e995c1d361"
+    },
+    {
+      "path": "docs/DECISIVE_VALIDATION_V15.md",
+      "bytes": 2849,
+      "sha256": "87a927bc77727dee2d999a8e076b3e48865774bfc0980b117c39d84e7eab09ac",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/EXPERIMENT_REPORT.md",
+      "bytes": 2031,
+      "sha256": "9c7608442eed4eb1d5c88dc122d69afca8fd14031b37866e3fb0190e2a5eef07",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/FROZEN_NOVELTY_AND_CONTRIBUTIONS_V13.md",
+      "bytes": 4989,
+      "sha256": "ad2a992547ee05321d944dcbe846eb90b302fc41f5a04dd3f42d56c6d2652c6a",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/PROOF_SCOPE.md",
+      "bytes": 1629,
+      "sha256": "59902d7614d3a4eab15ca6b9b86f51f6161bd4a950ce877ef7b576ba5a53a4ad",
+      "status": "exact",
+      "release_sha256": "59902d7614d3a4eab15ca6b9b86f51f6161bd4a950ce877ef7b576ba5a53a4ad"
+    },
+    {
+      "path": "docs/REAL_COMMIT_AST_FINDINGS.md",
+      "bytes": 1760,
+      "sha256": "775fd8dd51a635fd688f308d562ec86ecef9f03b1fa5579f08bba6bc663cae92",
+      "status": "exact",
+      "release_sha256": "775fd8dd51a635fd688f308d562ec86ecef9f03b1fa5579f08bba6bc663cae92"
+    },
+    {
+      "path": "docs/REAL_HARDENING_VALIDATION.md",
+      "bytes": 1224,
+      "sha256": "4e678c1284c3e3d28f96fc49c5c8633e61b51c91867f3259a7d6919c509f5a30",
+      "status": "exact",
+      "release_sha256": "4e678c1284c3e3d28f96fc49c5c8633e61b51c91867f3259a7d6919c509f5a30"
+    },
+    {
+      "path": "docs/RESEARCH_STATUS.md",
+      "bytes": 2099,
+      "sha256": "58dd002b1b2f4244fdf2619a703eac470a75aff7f0e34731c8d86f347df8c049",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/REVIEW_PHASE1_RELEASE_GATE_AUDIT.md",
+      "bytes": 3135,
+      "sha256": "a97ff20b2954e3de5882823e7db3df04d32555068cfb708bab10072829c79a53",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "bytes": 983,
+      "sha256": "278a5e7e6d3c0d9c9426a51b34eb8bc8231960ba9beda7965f7453056a577f2d",
+      "status": "exact",
+      "release_sha256": "278a5e7e6d3c0d9c9426a51b34eb8bc8231960ba9beda7965f7453056a577f2d"
+    },
+    {
+      "path": "docs/V0_2_FINDINGS.md",
+      "bytes": 1709,
+      "sha256": "13d3478985a0b6369ce6289ba9f42325acc7ada5677ab76d6bff8b74811b1706",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V0_3_FINDINGS.md",
+      "bytes": 1978,
+      "sha256": "e8ecdf287038c43f215ab5981a41e6897e12fe2555c6847243d0c98b2e330783",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V0_4_FINDINGS.md",
+      "bytes": 1550,
+      "sha256": "5329de779936ee3b4aa12f89f7dbdf21924653759764d0189c91781862d8bba1",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V0_5_FINDINGS.md",
+      "bytes": 2054,
+      "sha256": "65b0de1dffbeae79a0a749e259462810c0b8f30493b33f87052c5160f1ce5209",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V0_6_FINDINGS.md",
+      "bytes": 2793,
+      "sha256": "b8a5ca2b5a67939d4ebcd1da5e3b57bccee264e428be1e248ec84074d515f09f",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V0_7_RELEASE_CONTRACTS.md",
+      "bytes": 2261,
+      "sha256": "429b1f5c250e4fd166cd3c8444025beda14c238dcd6fc8694d74d3520f8a4b86",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V0_9_REAL_API.md",
+      "bytes": 2139,
+      "sha256": "1ae20881266a74451d212c2c2e99d6a56dd40f95c6ff1f8f25cf797f95b2eb21",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V1_0_UPSTREAM_RELEASE_GATE.md",
+      "bytes": 3021,
+      "sha256": "403b206a6e765eec3e8eb97b8711c42c096541c72455a45b1ed76404640c4b9e",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V1_1_RESTRICTED_CERTIFICATES.md",
+      "bytes": 2036,
+      "sha256": "b16aae4fb7166dcb3c6774a7d91983d99d746998d3216bed2c4eeeb0979eb94b",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V1_2_1_PROOF_SOUNDNESS.md",
+      "bytes": 3178,
+      "sha256": "b8f4dce8179ca19fc8db4d385ca6d0f3be0fc8e9eb6a02440292b1fcef153a1b",
+      "status": "exact",
+      "release_sha256": "b8f4dce8179ca19fc8db4d385ca6d0f3be0fc8e9eb6a02440292b1fcef153a1b"
+    },
+    {
+      "path": "docs/V1_2_SEMANTIC_CERTIFICATES.md",
+      "bytes": 3476,
+      "sha256": "79236e3be3f57c3346ef3c327f21d629674424f48af3131ff165dac508918f73",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V1_4_DEPENDENCY_REUSE.md",
+      "bytes": 4389,
+      "sha256": "83fff0c6b50ef15b62d7cd89eaf3f270730005dc9c9a0fb6448adacc21d5d30a",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "docs/V1_5_FINAL_INTEGRATION_AND_NOVELTY_GATE.md",
+      "bytes": 6441,
+      "sha256": "1e66053de3a6191368fcc0f8276602ee86bbf384f17e31988d4e7bc4117c1d17",
+      "status": "excluded",
+      "reason": "Historical development documentation omitted from release candidate."
+    },
+    {
+      "path": "experiments/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "exact",
+      "release_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/audit_release_gate.py",
+      "bytes": 12930,
+      "sha256": "c99e38a05e60ce016926e2ee9cbfebbb6e78491cad90e10a7806821ea8c841eb",
+      "status": "exact",
+      "release_sha256": "c99e38a05e60ce016926e2ee9cbfebbb6e78491cad90e10a7806821ea8c841eb"
+    },
+    {
+      "path": "experiments/audit_source_certificates.py",
+      "bytes": 7867,
+      "sha256": "775819db745d0c183c94ca52d4fac33dd1c65a2db922fd47cca7d00cefb6f447",
+      "status": "exact",
+      "release_sha256": "775819db745d0c183c94ca52d4fac33dd1c65a2db922fd47cca7d00cefb6f447"
+    },
+    {
+      "path": "experiments/benchmark.py",
+      "bytes": 4059,
+      "sha256": "9e61dd9f766b227b84c4eb7a5d61a684881dfc4eb51f110ecf448a94da843d4f",
+      "status": "exact",
+      "release_sha256": "9e61dd9f766b227b84c4eb7a5d61a684881dfc4eb51f110ecf448a94da843d4f"
+    },
+    {
+      "path": "experiments/compositional_certificate_campaign.py",
+      "bytes": 4569,
+      "sha256": "f569ee19d7193bec5db850d5901b48b81ab7ed7ded8efaa517c3a342a229f059",
+      "status": "exact",
+      "release_sha256": "f569ee19d7193bec5db850d5901b48b81ab7ed7ded8efaa517c3a342a229f059"
+    },
+    {
+      "path": "experiments/decisive_obligation_transfer.py",
+      "bytes": 14813,
+      "sha256": "8ba526e789049d41ebb5ac096db674e3c774217f06e191a03260a7ab825be39f",
+      "status": "exact",
+      "release_sha256": "8ba526e789049d41ebb5ac096db674e3c774217f06e191a03260a7ab825be39f"
+    },
+    {
+      "path": "experiments/dependency_granularity_diagnostic.py",
+      "bytes": 11525,
+      "sha256": "7dba75f9795218af42b1763da7d4f2c41d7947e2755fa94f67c408680c9308da",
+      "status": "exact",
+      "release_sha256": "7dba75f9795218af42b1763da7d4f2c41d7947e2755fa94f67c408680c9308da"
+    },
+    {
+      "path": "experiments/deployment_regression.py",
+      "bytes": 4911,
+      "sha256": "2f1882b76dd1b4bb96c3153e2247278fd79d0e4ab676717108ea47b7f443c669",
+      "status": "exact",
+      "release_sha256": "2f1882b76dd1b4bb96c3153e2247278fd79d0e4ab676717108ea47b7f443c669"
+    },
+    {
+      "path": "experiments/deployment_release.py",
+      "bytes": 4710,
+      "sha256": "a6220ffccf0c01e374b68fc31e44de2a3e58802f3059cc08be0daf6a452d4c76",
+      "status": "exact",
+      "release_sha256": "a6220ffccf0c01e374b68fc31e44de2a3e58802f3059cc08be0daf6a452d4c76"
+    },
+    {
+      "path": "experiments/evidence_reuse_campaign.py",
+      "bytes": 4816,
+      "sha256": "1faa7acfee6621253975166a462e02f7532b809c5b35d616df841e6220995354",
+      "status": "exact",
+      "release_sha256": "1faa7acfee6621253975166a462e02f7532b809c5b35d616df841e6220995354"
+    },
+    {
+      "path": "experiments/independent_history_audit.py",
+      "bytes": 10991,
+      "sha256": "84c662df9320c018f7be40de682d5624dd34937eedddd728fe5c93680010e60a",
+      "status": "exact",
+      "release_sha256": "84c662df9320c018f7be40de682d5624dd34937eedddd728fe5c93680010e60a"
+    },
+    {
+      "path": "experiments/margin_comparison.py",
+      "bytes": 3547,
+      "sha256": "cc5e6704d1a400d65b555dcd3fa30338163c530ec109a756dfc7740c8e1f6305",
+      "status": "exact",
+      "release_sha256": "cc5e6704d1a400d65b555dcd3fa30338163c530ec109a756dfc7740c8e1f6305"
+    },
+    {
+      "path": "experiments/measured_release_campaign.py",
+      "bytes": 14181,
+      "sha256": "c8ab3c0fdf4ffaa7079ccf2655ff111ca0f48cf5922c46d5bcd4ab8f023ebb23",
+      "status": "exact",
+      "release_sha256": "c8ab3c0fdf4ffaa7079ccf2655ff111ca0f48cf5922c46d5bcd4ab8f023ebb23"
+    },
+    {
+      "path": "experiments/parameter_updates.py",
+      "bytes": 3205,
+      "sha256": "e5890255795f4557750e63a3b2ba5fa2ca47c321a72118b73cd1a17cebc2e708",
+      "status": "exact",
+      "release_sha256": "e5890255795f4557750e63a3b2ba5fa2ca47c321a72118b73cd1a17cebc2e708"
+    },
+    {
+      "path": "experiments/real_commit_ast_audit.py",
+      "bytes": 5624,
+      "sha256": "504d0def6205417d61cc708fa97e813fa68f005ec0ce4752d77907c3589946b4",
+      "status": "exact",
+      "release_sha256": "504d0def6205417d61cc708fa97e813fa68f005ec0ce4752d77907c3589946b4"
+    },
+    {
+      "path": "experiments/real_hardening_differential.py",
+      "bytes": 6902,
+      "sha256": "8accaa24893a7b38b6296296780a6cefbd7923a8433bde2b67b66dc59786163a",
+      "status": "exact",
+      "release_sha256": "8accaa24893a7b38b6296296780a6cefbd7923a8433bde2b67b66dc59786163a"
+    },
+    {
+      "path": "experiments/release_family.py",
+      "bytes": 2180,
+      "sha256": "9548ca05a112e69026427d4a632b665c8d9d9defe389fef87ef7d35c9bf8fa95",
+      "status": "exact",
+      "release_sha256": "9548ca05a112e69026427d4a632b665c8d9d9defe389fef87ef7d35c9bf8fa95"
+    },
+    {
+      "path": "experiments/semantic_certificate_campaign.py",
+      "bytes": 4020,
+      "sha256": "d2fed70dfe8cb861f93ee6142ee7ce28c4a5d58a725dd7add6986def66583b8d",
+      "status": "exact",
+      "release_sha256": "d2fed70dfe8cb861f93ee6142ee7ce28c4a5d58a725dd7add6986def66583b8d"
+    },
+    {
+      "path": "experiments/source_certificate_campaign.py",
+      "bytes": 2874,
+      "sha256": "c533386c89e99c926b612145216e303ffbace3cdb154e8861feec0784811a04b",
+      "status": "exact",
+      "release_sha256": "c533386c89e99c926b612145216e303ffbace3cdb154e8861feec0784811a04b"
+    },
+    {
+      "path": "experiments/statistical_audit.py",
+      "bytes": 1457,
+      "sha256": "7edbde692d0b47b0870b397e1f3fdab0e6afea46b5b6d6b1d820d59e8ef50ea1",
+      "status": "exact",
+      "release_sha256": "7edbde692d0b47b0870b397e1f3fdab0e6afea46b5b6d6b1d820d59e8ef50ea1"
+    },
+    {
+      "path": "experiments/unsw_cached_real.py",
+      "bytes": 6089,
+      "sha256": "6d7168172aebc39d313702c608b55211eeb6b9a0815acd1589988df59440190d",
+      "status": "exact",
+      "release_sha256": "6d7168172aebc39d313702c608b55211eeb6b9a0815acd1589988df59440190d"
+    },
+    {
+      "path": "experiments/unsw_margin_real.py",
+      "bytes": 5880,
+      "sha256": "bde974fbdb1f870346b358c0027fab28510cb92e2b3564b2822501e5843ebdf8",
+      "status": "exact",
+      "release_sha256": "bde974fbdb1f870346b358c0027fab28510cb92e2b3564b2822501e5843ebdf8"
+    },
+    {
+      "path": "experiments/unsw_nb15.py",
+      "bytes": 4298,
+      "sha256": "7e8b7819524ddd208685a8d40fd71ce6364367315f8204c322c6410bd78c4dd0",
+      "status": "exact",
+      "release_sha256": "7e8b7819524ddd208685a8d40fd71ce6364367315f8204c322c6410bd78c4dd0"
+    },
+    {
+      "path": "experiments/upstream_api_contract.py",
+      "bytes": 14234,
+      "sha256": "482831a7b4385913ed3bb52f95d062cab72ad4601599506b7cf8298a4c379c33",
+      "status": "exact",
+      "release_sha256": "482831a7b4385913ed3bb52f95d062cab72ad4601599506b7cf8298a4c379c33"
+    },
+    {
+      "path": "experiments/upstream_release_gate.py",
+      "bytes": 15542,
+      "sha256": "7c449a2cc75c7e1c05436448057058222e54935c6ad44be8a529c2349ed0a062",
+      "status": "exact",
+      "release_sha256": "7c449a2cc75c7e1c05436448057058222e54935c6ad44be8a529c2349ed0a062"
+    },
+    {
+      "path": "independent_history_metadata_preview.json",
+      "bytes": 7030,
+      "sha256": "9f60c5c62ccc2d4cd31fec27b7f76323f48bb7519549f187513e83a5adfad472",
+      "status": "excluded",
+      "reason": "Intermediate preview; final history outputs retained."
+    },
+    {
+      "path": "modelguard/__init__.py",
+      "bytes": 87,
+      "sha256": "6f6a6536e7a07b5559777638cd4f5a1da85428760b059360f9c4bd9a789ed41b",
+      "status": "exact",
+      "release_sha256": "6f6a6536e7a07b5559777638cd4f5a1da85428760b059360f9c4bd9a789ed41b"
+    },
+    {
+      "path": "modelguard/cached_margin.py",
+      "bytes": 5025,
+      "sha256": "19483b7fb3ae660cfe3c0591eccc50468d4a6e908e799db81f4708301e06bfe0",
+      "status": "exact",
+      "release_sha256": "19483b7fb3ae660cfe3c0591eccc50468d4a6e908e799db81f4708301e06bfe0"
+    },
+    {
+      "path": "modelguard/compositional_certificate.py",
+      "bytes": 6223,
+      "sha256": "8acdca549793688758bcbba9297d108fa1f34d0b56ba2bf8495d262972af4880",
+      "status": "exact",
+      "release_sha256": "8acdca549793688758bcbba9297d108fa1f34d0b56ba2bf8495d262972af4880"
+    },
+    {
+      "path": "modelguard/contracts.py",
+      "bytes": 1410,
+      "sha256": "b1eff5a171e31109ad7a73d9bb74d4ddf584ffff93967d927f69d3cbf3662a66",
+      "status": "exact",
+      "release_sha256": "b1eff5a171e31109ad7a73d9bb74d4ddf584ffff93967d927f69d3cbf3662a66"
+    },
+    {
+      "path": "modelguard/evidence_reuse.py",
+      "bytes": 5863,
+      "sha256": "7baa4192827b9a79efd495515dac18a3934a3f929625905792736209b4981c29",
+      "status": "exact",
+      "release_sha256": "7baa4192827b9a79efd495515dac18a3934a3f929625905792736209b4981c29"
+    },
+    {
+      "path": "modelguard/ids_adapter.py",
+      "bytes": 1322,
+      "sha256": "c7b42ab6284667fb05f5cac1a2cb0a0136903a90cfac76e1dcb1efcba76f3d94",
+      "status": "exact",
+      "release_sha256": "c7b42ab6284667fb05f5cac1a2cb0a0136903a90cfac76e1dcb1efcba76f3d94"
+    },
+    {
+      "path": "modelguard/margin_envelopes.py",
+      "bytes": 2345,
+      "sha256": "98a14d0243c0b82e60a7f7276348bc9d8aeec3ba1824f65d2efe59b2f440f61a",
+      "status": "exact",
+      "release_sha256": "98a14d0243c0b82e60a7f7276348bc9d8aeec3ba1824f65d2efe59b2f440f61a"
+    },
+    {
+      "path": "modelguard/measured_evidence.py",
+      "bytes": 5942,
+      "sha256": "0a500eeda1ce5a2b946516e633831dfb9adb238ff683e0dd6ab4c555c7b72b30",
+      "status": "exact",
+      "release_sha256": "0a500eeda1ce5a2b946516e633831dfb9adb238ff683e0dd6ab4c555c7b72b30"
+    },
+    {
+      "path": "modelguard/parameter_update.py",
+      "bytes": 7761,
+      "sha256": "7c430bfee21136e365413e99c833a9da08978463149bfae6a920cb6d6af22db0",
+      "status": "exact",
+      "release_sha256": "7c430bfee21136e365413e99c833a9da08978463149bfae6a920cb6d6af22db0"
+    },
+    {
+      "path": "modelguard/release_regression.py",
+      "bytes": 3535,
+      "sha256": "964e371f1a697ab33dc430907381b6d749e9c5a1b29b099099aad879f3f9e47d",
+      "status": "exact",
+      "release_sha256": "964e371f1a697ab33dc430907381b6d749e9c5a1b29b099099aad879f3f9e47d"
+    },
+    {
+      "path": "modelguard/release_semantics.py",
+      "bytes": 4969,
+      "sha256": "acaef23848ddc1b85afb43ef801a4b5af6c1d3d53fa14d69a8badf4818f41da1",
+      "status": "exact",
+      "release_sha256": "acaef23848ddc1b85afb43ef801a4b5af6c1d3d53fa14d69a8badf4818f41da1"
+    },
+    {
+      "path": "modelguard/semantic_certificate.py",
+      "bytes": 12268,
+      "sha256": "be5d7ba597799e7207e2b975066a7ca11d0ad040ecfe29012861bda6e233e116",
+      "status": "exact",
+      "release_sha256": "be5d7ba597799e7207e2b975066a7ca11d0ad040ecfe29012861bda6e233e116"
+    },
+    {
+      "path": "modelguard/source_certificate.py",
+      "bytes": 3762,
+      "sha256": "1460ddd0ad1c26f31954ece631064030618d608a7002e62644e5f5064878f947",
+      "status": "exact",
+      "release_sha256": "1460ddd0ad1c26f31954ece631064030618d608a7002e62644e5f5064878f947"
+    },
+    {
+      "path": "modelguard/statistical.py",
+      "bytes": 4642,
+      "sha256": "727ea0bdb6a99be760c1041a517b72f5a8894a430628c1a1938315b6b9aac5bd",
+      "status": "exact",
+      "release_sha256": "727ea0bdb6a99be760c1041a517b72f5a8894a430628c1a1938315b6b9aac5bd"
+    },
+    {
+      "path": "modelguard/verifier.py",
+      "bytes": 5222,
+      "sha256": "e9cb5d832841e4965a2c1f19c98b2947ccfbafff87fbfa40e80873d4b81bc3cb",
+      "status": "exact",
+      "release_sha256": "e9cb5d832841e4965a2c1f19c98b2947ccfbafff87fbfa40e80873d4b81bc3cb"
+    },
+    {
+      "path": "pyproject.toml",
+      "bytes": 652,
+      "sha256": "df13c93375aaf9010fd7bbec4142cf85bb395422a5b41306930cbe64f3a76234",
+      "status": "exact",
+      "release_sha256": "df13c93375aaf9010fd7bbec4142cf85bb395422a5b41306930cbe64f3a76234"
+    },
+    {
+      "path": "results/compositional_certificate/compositional_certificate_releases.csv",
+      "bytes": 3697,
+      "sha256": "48f18edfa71b5a2f2df3ddef0d67396e4f2f57b248e753aef843827666e6792e",
+      "status": "exact",
+      "release_sha256": "48f18edfa71b5a2f2df3ddef0d67396e4f2f57b248e753aef843827666e6792e"
+    },
+    {
+      "path": "results/compositional_certificate/compositional_certificate_summary.json",
+      "bytes": 17172,
+      "sha256": "edaa2d34c380bd3d8740f83550649d9074156a1e7778019a2dc002cf8eefbda2",
+      "status": "exact",
+      "release_sha256": "edaa2d34c380bd3d8740f83550649d9074156a1e7778019a2dc002cf8eefbda2"
+    },
+    {
+      "path": "results/compositional_fixture/compositional_certificate_releases.csv",
+      "bytes": 3697,
+      "sha256": "48f18edfa71b5a2f2df3ddef0d67396e4f2f57b248e753aef843827666e6792e",
+      "status": "exact",
+      "release_sha256": "48f18edfa71b5a2f2df3ddef0d67396e4f2f57b248e753aef843827666e6792e"
+    },
+    {
+      "path": "results/compositional_fixture/compositional_certificate_summary.json",
+      "bytes": 16410,
+      "sha256": "12851a851fa212e392f0853895542b0064278ce4b2e89ed7ae5a063132872ce1",
+      "status": "exact",
+      "release_sha256": "12851a851fa212e392f0853895542b0064278ce4b2e89ed7ae5a063132872ce1"
+    },
+    {
+      "path": "results/decisive_obligation_transfer/decisive_obligation_transfer_claims.csv",
+      "bytes": 2330,
+      "sha256": "e8b973df69cbf73c6ff8d9623cca1fc946c3c49da975f084b5cbd07569a0f92d",
+      "status": "exact",
+      "release_sha256": "e8b973df69cbf73c6ff8d9623cca1fc946c3c49da975f084b5cbd07569a0f92d"
+    },
+    {
+      "path": "results/decisive_obligation_transfer/decisive_obligation_transfer_summary.json",
+      "bytes": 15398,
+      "sha256": "fc203fca6a43e638118d2da3ff1ae1f848e1b4ca34dc5d7ba11c0c04e0f1d867",
+      "status": "redacted",
+      "release_sha256": "cb3b6d5c7fb0c871b066ddad0e609d18e848870223f2743752de32519876b189",
+      "reason": "Windows account name only; original archive digest retained."
+    },
+    {
+      "path": "results/dependency_granularity_phase3/dependency_granularity_diagnostic.json",
+      "bytes": 22052,
+      "sha256": "d589f325bf93df51233976c5ee11a9a33364378591b176a1e0d6bb24126c511d",
+      "status": "exact",
+      "release_sha256": "d589f325bf93df51233976c5ee11a9a33364378591b176a1e0d6bb24126c511d"
+    },
+    {
+      "path": "results/dependency_granularity_phase3/dependency_granularity_diagnostic.md",
+      "bytes": 1749,
+      "sha256": "891964d68dd0b60ffbbfcc2b144f81e9fde5c6e4f742f40144cef987641201a8",
+      "status": "exact",
+      "release_sha256": "891964d68dd0b60ffbbfcc2b144f81e9fde5c6e4f742f40144cef987641201a8"
+    },
+    {
+      "path": "results/dependency_granularity_phase3/dependency_granularity_matrix.csv",
+      "bytes": 6069,
+      "sha256": "af8e50a393de6dd71bf47623812b1447f14fb073c703f73977336d4fa9d647b4",
+      "status": "exact",
+      "release_sha256": "af8e50a393de6dd71bf47623812b1447f14fb073c703f73977336d4fa9d647b4"
+    },
+    {
+      "path": "results/deployment_regression/deployment_regression_releases.csv",
+      "bytes": 2533,
+      "sha256": "e22976c1708dbc93c4831e0ad690a1c071d8363e4032ed8b4ad9c1c49988e997",
+      "status": "exact",
+      "release_sha256": "e22976c1708dbc93c4831e0ad690a1c071d8363e4032ed8b4ad9c1c49988e997"
+    },
+    {
+      "path": "results/deployment_regression/deployment_regression_summary.json",
+      "bytes": 1015,
+      "sha256": "4fcac09ed37fab3e7c42add39984f06c4bcc1b73e264b4b18f48c4c7c6460e5f",
+      "status": "exact",
+      "release_sha256": "4fcac09ed37fab3e7c42add39984f06c4bcc1b73e264b4b18f48c4c7c6460e5f"
+    },
+    {
+      "path": "results/deployment_release/deployment_releases.csv",
+      "bytes": 1750,
+      "sha256": "a605c20ffde2845c86b93550a8ad813684b026e7de96de94e29798a79470b1aa",
+      "status": "exact",
+      "release_sha256": "a605c20ffde2845c86b93550a8ad813684b026e7de96de94e29798a79470b1aa"
+    },
+    {
+      "path": "results/deployment_release/deployment_summary.json",
+      "bytes": 755,
+      "sha256": "150f0894f08c8f00691bf3da2586559abd5c0a7f4b5a421992be3766bb4e2e80",
+      "status": "exact",
+      "release_sha256": "150f0894f08c8f00691bf3da2586559abd5c0a7f4b5a421992be3766bb4e2e80"
+    },
+    {
+      "path": "results/evidence_reuse/evidence_reuse_cases.csv",
+      "bytes": 24814,
+      "sha256": "c49c3a6d3f84d03cc81754f85e833ca4506b49d9623538130d7523cb30609187",
+      "status": "exact",
+      "release_sha256": "c49c3a6d3f84d03cc81754f85e833ca4506b49d9623538130d7523cb30609187"
+    },
+    {
+      "path": "results/evidence_reuse/evidence_reuse_summary.json",
+      "bytes": 62163,
+      "sha256": "c63e2f0032e5947ece72085474d6ac4112d8a12e58edf40b014990b172567daf",
+      "status": "exact",
+      "release_sha256": "c63e2f0032e5947ece72085474d6ac4112d8a12e58edf40b014990b172567daf"
+    },
+    {
+      "path": "results/evidence_reuse_fixture/evidence_reuse_cases.csv",
+      "bytes": 24814,
+      "sha256": "c49c3a6d3f84d03cc81754f85e833ca4506b49d9623538130d7523cb30609187",
+      "status": "exact",
+      "release_sha256": "c49c3a6d3f84d03cc81754f85e833ca4506b49d9623538130d7523cb30609187"
+    },
+    {
+      "path": "results/evidence_reuse_fixture/evidence_reuse_summary.json",
+      "bytes": 60442,
+      "sha256": "f8657d313375ca3be126f3919234548c48c91b48b4e4d6f77a94b81868c45d41",
+      "status": "exact",
+      "release_sha256": "f8657d313375ca3be126f3919234548c48c91b48b4e4d6f77a94b81868c45d41"
+    },
+    {
+      "path": "results/independent_history/independent_history_summary.json",
+      "bytes": 11028,
+      "sha256": "9524c7c2ed9a338ffe3211fb8f69d84b5118c6b203b392757062fa9dcce28aa5",
+      "status": "exact",
+      "release_sha256": "9524c7c2ed9a338ffe3211fb8f69d84b5118c6b203b392757062fa9dcce28aa5"
+    },
+    {
+      "path": "results/independent_history/independent_history_transitions.csv",
+      "bytes": 2820,
+      "sha256": "ced149737055f1bbc0991a0b1aaaa05539198a2467a188ae35ac526f912d8dbc",
+      "status": "exact",
+      "release_sha256": "ced149737055f1bbc0991a0b1aaaa05539198a2467a188ae35ac526f912d8dbc"
+    },
+    {
+      "path": "results/local_fixture_release_gate/release_gate_results.csv",
+      "bytes": 964,
+      "sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd",
+      "status": "exact",
+      "release_sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd"
+    },
+    {
+      "path": "results/local_fixture_release_gate/release_gate_summary.json",
+      "bytes": 22398,
+      "sha256": "4b385bdeb3420732cdbb8dd5c9b75fbb2b01d8112a33ba3588ab5a6bcc2cfe99",
+      "status": "exact",
+      "release_sha256": "4b385bdeb3420732cdbb8dd5c9b75fbb2b01d8112a33ba3588ab5a6bcc2cfe99"
+    },
+    {
+      "path": "results/margin_comparison.csv",
+      "bytes": 33648,
+      "sha256": "975d80e597f7de60e39d765a26794f1eca8c6b6099974f44fb4ba60b8c51d617",
+      "status": "exact",
+      "release_sha256": "975d80e597f7de60e39d765a26794f1eca8c6b6099974f44fb4ba60b8c51d617"
+    },
+    {
+      "path": "results/margin_summary.json",
+      "bytes": 1100,
+      "sha256": "d37f7f688d82a4cf17c7b0211efd5cc3118fbaa5a1f2a572df4143904f08558d",
+      "status": "exact",
+      "release_sha256": "d37f7f688d82a4cf17c7b0211efd5cc3118fbaa5a1f2a572df4143904f08558d"
+    },
+    {
+      "path": "results/measured_release/approved_reference_source/app/inference.py",
+      "bytes": 6811,
+      "sha256": "b566968874a04cc5f76b868087da3abbd32acf03b296f0a62ca7ea6ae64cad27",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/approved_reference_source/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/approved_reference_source/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/approved_reference_source/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/artifacts/altered_model.joblib",
+      "bytes": 3475,
+      "sha256": "58d4749ef8fc84e4e7b2703fbc9442237150bd7496ff462ac8d7ee98ee7cce05",
+      "status": "excluded",
+      "reason": "Serialized model; regenerate from supplied experimental code."
+    },
+    {
+      "path": "results/measured_release/artifacts/changed_error_policy.json",
+      "bytes": 69,
+      "sha256": "0176f9678a6d54c032f1b6e3557f80120cbfd44d29efbb72e4ae3dc6163ad78e",
+      "status": "exact",
+      "release_sha256": "0176f9678a6d54c032f1b6e3557f80120cbfd44d29efbb72e4ae3dc6163ad78e"
+    },
+    {
+      "path": "results/measured_release/artifacts/changed_labels.json",
+      "bytes": 72,
+      "sha256": "32abbb36e190363268f29fdd55851ede9a65a357dd59d775ca71361286e308f5",
+      "status": "exact",
+      "release_sha256": "32abbb36e190363268f29fdd55851ede9a65a357dd59d775ca71361286e308f5"
+    },
+    {
+      "path": "results/measured_release/artifacts/changed_reference.csv",
+      "bytes": 22,
+      "sha256": "6bda20a6bcbcef07ebb624e9ba921645cd5e785cd5f4454ffa6c3f3fe742a0bf",
+      "status": "exact",
+      "release_sha256": "6bda20a6bcbcef07ebb624e9ba921645cd5e785cd5f4454ffa6c3f3fe742a0bf"
+    },
+    {
+      "path": "results/measured_release/artifacts/error_policy.json",
+      "bytes": 77,
+      "sha256": "4ce2d161242317004361bc409907e9e632991e4ea231b396fd06cdc0cd122d6f",
+      "status": "exact",
+      "release_sha256": "4ce2d161242317004361bc409907e9e632991e4ea231b396fd06cdc0cd122d6f"
+    },
+    {
+      "path": "results/measured_release/artifacts/fitted_numeric_ids_pipeline.joblib",
+      "bytes": 3443,
+      "sha256": "554cb05a2e2082f335a415cc304d889f1eba36d8ffaf8eb11785cdd8ccede91f",
+      "status": "excluded",
+      "reason": "Serialized model; regenerate from supplied experimental code."
+    },
+    {
+      "path": "results/measured_release/artifacts/label_policy.json",
+      "bytes": 72,
+      "sha256": "74f44fceb834cc4af97d10bb35fdb914ddaf41dd0aec8448a636e5b65867129b",
+      "status": "exact",
+      "release_sha256": "74f44fceb834cc4af97d10bb35fdb914ddaf41dd0aec8448a636e5b65867129b"
+    },
+    {
+      "path": "results/measured_release/artifacts/model_training_provenance.json",
+      "bytes": 1915,
+      "sha256": "9c1fe896264c4887c5c221a32a37bf3cab7afd715d5063dbbe32e4c5b5c74a10",
+      "status": "exact",
+      "release_sha256": "9c1fe896264c4887c5c221a32a37bf3cab7afd715d5063dbbe32e4c5b5c74a10"
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_error_policy_file/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_error_policy_file/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_error_policy_file/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_error_policy_file/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_http_source/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_http_source/app/main.py",
+      "bytes": 3224,
+      "sha256": "91b70322e8afcf3c60c141cfff098b2bdbd5ebebf3b4b4d5938f1cf05744cf73",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_http_source/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_http_source/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_label_policy_file/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_label_policy_file/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_label_policy_file/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_label_policy_file/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_model_bytes/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_model_bytes/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_model_bytes/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_model_bytes/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_reference_file/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_reference_file/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_reference_file/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_reference_file/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_schema_bytes/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_schema_bytes/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_schema_bytes/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_schema_bytes/app/schemas.py",
+      "bytes": 5687,
+      "sha256": "0aed44aab8cb7c946f719e3783b3493b3a25b3d25bc6555b620a31f0f42dae85",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_threshold_effective/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_threshold_effective/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_threshold_effective/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/change_threshold_effective/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/coordinated_model_threshold_reference/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/coordinated_model_threshold_reference/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/coordinated_model_threshold_reference/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/coordinated_model_threshold_reference/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_boundary/app/inference.py",
+      "bytes": 6854,
+      "sha256": "4b5d85c0a850efa5e6a32d6ffe5e11e882b5c41d5bd14ba576efb9827ec6eda5",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_boundary/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_boundary/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_boundary/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_complement/app/inference.py",
+      "bytes": 6816,
+      "sha256": "4ce3ceb85a6008a8e3ddd7a917f851de59c1fc31c644622e1f28e2ef0c746b1b",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_complement/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_complement/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_complement/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_ternary/app/inference.py",
+      "bytes": 6818,
+      "sha256": "d627c55e37011983760ef78d50abf4a54e8915a59f7b13ea221eed8b4d939e0d",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_ternary/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_ternary/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/equivalent_ternary/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/error_status_200/app/inference.py",
+      "bytes": 6811,
+      "sha256": "6fc7d4008c89f4848d08e3fba25e24ba87a4b7a012e657fd00b3a39d2e814436",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/error_status_200/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/error_status_200/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/error_status_200/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_boundary_bug/app/inference.py",
+      "bytes": 6817,
+      "sha256": "afdd926d705f9aaa254e8d82d98a6a56ce38d9e894846bc88891e0d61c42d88f",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_boundary_bug/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_boundary_bug/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_boundary_bug/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_decision_rewrite/app/inference.py",
+      "bytes": 6822,
+      "sha256": "bd9246d419fe4cbe47d271959fb66d414a3d82343c975a6e7f8531c4a065878c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_decision_rewrite/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_decision_rewrite/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_and_decision_rewrite/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_copy/app/inference.py",
+      "bytes": 6818,
+      "sha256": "113722f961ad0eebaaf907e8c582ba030fda2c2090416848138efb3b7a583692",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_copy/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_copy/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_copy/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_unpack/app/inference.py",
+      "bytes": 6815,
+      "sha256": "01e36f871df10b3fef41290d53e49d8995b8229abaea10979798d5a003702146",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_unpack/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_unpack/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_dict_unpack/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_mapping_corruption/app/inference.py",
+      "bytes": 6860,
+      "sha256": "ff498a955d7b54f7793fd5607135da464752f2322f5a301192c7b30625cb97df",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_mapping_corruption/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_mapping_corruption/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_mapping_corruption/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_substitute_value/app/inference.py",
+      "bytes": 6828,
+      "sha256": "efba0ce6a5a26b7af77d8b18b324873816c19d2ea618b0f6ebb4b11218a69fed",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_substitute_value/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_substitute_value/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_substitute_value/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_wrong_key/app/inference.py",
+      "bytes": 6860,
+      "sha256": "ff498a955d7b54f7793fd5607135da464752f2322f5a301192c7b30625cb97df",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_wrong_key/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_wrong_key/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/feature_wrong_key/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/flipped_response_label/app/inference.py",
+      "bytes": 6811,
+      "sha256": "44176aa3213087491e4b9534eed62a74fb03f06397047cbfcf0ea928527286f5",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/flipped_response_label/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/flipped_response_label/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/flipped_response_label/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/force_attack/app/inference.py",
+      "bytes": 6802,
+      "sha256": "e9cbb486947ca23fddfa2d7a0719077d6463b818b38e6162135e4567144d8713",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/force_attack/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/force_attack/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/force_attack/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/hardened/app/inference.py",
+      "bytes": 6811,
+      "sha256": "b566968874a04cc5f76b868087da3abbd32acf03b296f0a62ca7ea6ae64cad27",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/hardened/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/hardened/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/hardened/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_comment/app/inference.py",
+      "bytes": 6838,
+      "sha256": "568ec068178f884c3381f29350db68619148b5bd8cf3a1885d3a425ebada65c1",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_comment/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_comment/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_comment/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_metadata/app/inference.py",
+      "bytes": 6822,
+      "sha256": "7082839f653a3b148b219374ff82d3daaeb294a387a8e9f15e0fccfc142b6122",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_metadata/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_metadata/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/harmless_metadata/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/ignore_env_threshold/app/inference.py",
+      "bytes": 6795,
+      "sha256": "aed2340b8a45124cf2506b7c9a45c1522bd5640c8b2e89f8b2aed8ac8f98f8d2",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/ignore_env_threshold/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/ignore_env_threshold/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/ignore_env_threshold/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/strict_greater_bug/app/inference.py",
+      "bytes": 6810,
+      "sha256": "f32f9956500c2071b511b751396c5dbb42c5be8afbb1900be311aae234dfe071",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/strict_greater_bug/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/strict_greater_bug/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/strict_greater_bug/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/suppressed_attack/app/inference.py",
+      "bytes": 6802,
+      "sha256": "566d95afa5682c61ad58029e7ac3c368b986b683723992df8fce97de7f70f2e0",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/suppressed_attack/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/suppressed_attack/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/suppressed_attack/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/upstream_original/app/inference.py",
+      "bytes": 6523,
+      "sha256": "94046ae43e2152aeb82d281bd525fd0617e47255f51f7f5c4b4290230981188f",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/upstream_original/app/main.py",
+      "bytes": 3154,
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/upstream_original/app/monitoring.py",
+      "bytes": 10279,
+      "sha256": "707e0aa32b91d548ffd4c55a510a38d82dc7e91ad6a1dddbc77bc4584829d62c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/candidate_source/upstream_original/app/schemas.py",
+      "bytes": 5603,
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/measured_release/measured_release_cases.csv",
+      "bytes": 2018,
+      "sha256": "25758423bd0d4b61405e6b10de8fc530229ef9ad125ce304bc3e9ae760666979",
+      "status": "exact",
+      "release_sha256": "25758423bd0d4b61405e6b10de8fc530229ef9ad125ce304bc3e9ae760666979"
+    },
+    {
+      "path": "results/measured_release/measured_release_summary.json",
+      "bytes": 72093,
+      "sha256": "d331588898c64b3b9a906a27c917059911888f2f82c4fe50f1e7180e83aed5ca",
+      "status": "exact",
+      "release_sha256": "d331588898c64b3b9a906a27c917059911888f2f82c4fe50f1e7180e83aed5ca"
+    },
+    {
+      "path": "results/parameter_summary.json",
+      "bytes": 725,
+      "sha256": "05fdc01a73495809a5c0c80dd19ead3df668830676e1c86bd378d0a766045376",
+      "status": "exact",
+      "release_sha256": "05fdc01a73495809a5c0c80dd19ead3df668830676e1c86bd378d0a766045376"
+    },
+    {
+      "path": "results/parameter_updates.csv",
+      "bytes": 6945,
+      "sha256": "ee97f492d6dff519d0b7267f3ed432e9e2c54394b9a23d0a563a34aed48b3106",
+      "status": "exact",
+      "release_sha256": "ee97f492d6dff519d0b7267f3ed432e9e2c54394b9a23d0a563a34aed48b3106"
+    },
+    {
+      "path": "results/real_commit_ast/real_commit_ast_summary.json",
+      "bytes": 7750,
+      "sha256": "d65b971f29649e93216d2237c3a021d4a04a3101a5d749eceaea1a5daf222bf6",
+      "status": "exact",
+      "release_sha256": "d65b971f29649e93216d2237c3a021d4a04a3101a5d749eceaea1a5daf222bf6"
+    },
+    {
+      "path": "results/real_commit_ast/real_commit_ast_transitions.csv",
+      "bytes": 2284,
+      "sha256": "bea44773a4d5b635118609cc57e768f91dc2554edadd63a05b04a6a42146061c",
+      "status": "exact",
+      "release_sha256": "bea44773a4d5b635118609cc57e768f91dc2554edadd63a05b04a6a42146061c"
+    },
+    {
+      "path": "results/real_hardening_differential/real_hardening_differential_summary.json",
+      "bytes": 2982,
+      "sha256": "6374f05f12f1afd923d53b25664aaf1f09b776b6a5a326c642b1a642e8649393",
+      "status": "redacted",
+      "release_sha256": "c1144832afc8a3f58f55d117c1aa18ee1626e5fc540ed5586e0c65cbf1278272",
+      "reason": "Windows account name only; original archive digest retained."
+    },
+    {
+      "path": "results/release_family.json",
+      "bytes": 2295,
+      "sha256": "cf51e41c715e58ff4188091784f7bfb999fc458310f5976762c560157ea2b88a",
+      "status": "exact",
+      "release_sha256": "cf51e41c715e58ff4188091784f7bfb999fc458310f5976762c560157ea2b88a"
+    },
+    {
+      "path": "results/release_gate_audit/release_gate_audit.json",
+      "bytes": 4429,
+      "sha256": "c90abef56e2ad902fcd997a96379113d81a328fb472574736e0006828639abde",
+      "status": "exact",
+      "release_sha256": "c90abef56e2ad902fcd997a96379113d81a328fb472574736e0006828639abde"
+    },
+    {
+      "path": "results/release_gate_audit/release_gate_audit.md",
+      "bytes": 1058,
+      "sha256": "d071adaf279035aae6dc0cec90ef046cf18805fd720c2bed36c0188324410211",
+      "status": "exact",
+      "release_sha256": "d071adaf279035aae6dc0cec90ef046cf18805fd720c2bed36c0188324410211"
+    },
+    {
+      "path": "results/release_gate_audit/release_gate_case_matrix.csv",
+      "bytes": 952,
+      "sha256": "6b98e4a22b23f767a14b163ac697bf47fca8f908d24fd332299ddd18274d6bd8",
+      "status": "exact",
+      "release_sha256": "6b98e4a22b23f767a14b163ac697bf47fca8f908d24fd332299ddd18274d6bd8"
+    },
+    {
+      "path": "results/release_gate_audit/release_gate_confusion.csv",
+      "bytes": 167,
+      "sha256": "76581afb65f4043be124dc1162c5071c5c36a9c17fe822d45ebeef30b31344ea",
+      "status": "exact",
+      "release_sha256": "76581afb65f4043be124dc1162c5071c5c36a9c17fe822d45ebeef30b31344ea"
+    },
+    {
+      "path": "results/release_gate_audit_fresh/release_gate_audit.json",
+      "bytes": 4429,
+      "sha256": "c90abef56e2ad902fcd997a96379113d81a328fb472574736e0006828639abde",
+      "status": "exact",
+      "release_sha256": "c90abef56e2ad902fcd997a96379113d81a328fb472574736e0006828639abde"
+    },
+    {
+      "path": "results/release_gate_audit_fresh/release_gate_audit.md",
+      "bytes": 1058,
+      "sha256": "d071adaf279035aae6dc0cec90ef046cf18805fd720c2bed36c0188324410211",
+      "status": "exact",
+      "release_sha256": "d071adaf279035aae6dc0cec90ef046cf18805fd720c2bed36c0188324410211"
+    },
+    {
+      "path": "results/release_gate_audit_fresh/release_gate_case_matrix.csv",
+      "bytes": 952,
+      "sha256": "6b98e4a22b23f767a14b163ac697bf47fca8f908d24fd332299ddd18274d6bd8",
+      "status": "exact",
+      "release_sha256": "6b98e4a22b23f767a14b163ac697bf47fca8f908d24fd332299ddd18274d6bd8"
+    },
+    {
+      "path": "results/release_gate_audit_fresh/release_gate_confusion.csv",
+      "bytes": 167,
+      "sha256": "76581afb65f4043be124dc1162c5071c5c36a9c17fe822d45ebeef30b31344ea",
+      "status": "exact",
+      "release_sha256": "76581afb65f4043be124dc1162c5071c5c36a9c17fe822d45ebeef30b31344ea"
+    },
+    {
+      "path": "results/semantic_certificate/semantic_certificate_releases.csv",
+      "bytes": 2086,
+      "sha256": "bd7b9c8cf21f0b27bcb709c42c5f824327bd36108bf3084a906f7bf6c676d98e",
+      "status": "exact",
+      "release_sha256": "bd7b9c8cf21f0b27bcb709c42c5f824327bd36108bf3084a906f7bf6c676d98e"
+    },
+    {
+      "path": "results/semantic_certificate/semantic_certificate_summary.json",
+      "bytes": 7832,
+      "sha256": "ff719ab15b043de5665c289322d315634a9d4def5297300656f9b454a520b1cf",
+      "status": "exact",
+      "release_sha256": "ff719ab15b043de5665c289322d315634a9d4def5297300656f9b454a520b1cf"
+    },
+    {
+      "path": "results/semantic_certificate_v121/semantic_certificate_releases.csv",
+      "bytes": 2086,
+      "sha256": "bd7b9c8cf21f0b27bcb709c42c5f824327bd36108bf3084a906f7bf6c676d98e",
+      "status": "exact",
+      "release_sha256": "bd7b9c8cf21f0b27bcb709c42c5f824327bd36108bf3084a906f7bf6c676d98e"
+    },
+    {
+      "path": "results/semantic_certificate_v121/semantic_certificate_summary.json",
+      "bytes": 7832,
+      "sha256": "ff719ab15b043de5665c289322d315634a9d4def5297300656f9b454a520b1cf",
+      "status": "exact",
+      "release_sha256": "ff719ab15b043de5665c289322d315634a9d4def5297300656f9b454a520b1cf"
+    },
+    {
+      "path": "results/semantic_fixture/semantic_certificate_releases.csv",
+      "bytes": 2086,
+      "sha256": "bd7b9c8cf21f0b27bcb709c42c5f824327bd36108bf3084a906f7bf6c676d98e",
+      "status": "exact",
+      "release_sha256": "bd7b9c8cf21f0b27bcb709c42c5f824327bd36108bf3084a906f7bf6c676d98e"
+    },
+    {
+      "path": "results/semantic_fixture/semantic_certificate_summary.json",
+      "bytes": 7351,
+      "sha256": "8e0c1fe20aa7ad9e8560f7062fb4db350a60f03b249ec784edd6d40d5ae7748f",
+      "status": "exact",
+      "release_sha256": "8e0c1fe20aa7ad9e8560f7062fb4db350a60f03b249ec784edd6d40d5ae7748f"
+    },
+    {
+      "path": "results/source_certificate/source_certificate_releases.csv",
+      "bytes": 2230,
+      "sha256": "b0f6d27174c5193969804bf1494ac45f8ddd222c3c47a4865564a9009b549614",
+      "status": "exact",
+      "release_sha256": "b0f6d27174c5193969804bf1494ac45f8ddd222c3c47a4865564a9009b549614"
+    },
+    {
+      "path": "results/source_certificate/source_certificate_summary.json",
+      "bytes": 7082,
+      "sha256": "638482450a44375dd7e497cff279d0d17fc4db87dd79d99007050410857b69f0",
+      "status": "exact",
+      "release_sha256": "638482450a44375dd7e497cff279d0d17fc4db87dd79d99007050410857b69f0"
+    },
+    {
+      "path": "results/source_certificate_audit_phase2/source_certificate_audit.json",
+      "bytes": 9630,
+      "sha256": "2ba420e89446e9e07156f59a0b1e32f9dc493fd3ca3bddc55d77389eaf272a14",
+      "status": "exact",
+      "release_sha256": "2ba420e89446e9e07156f59a0b1e32f9dc493fd3ca3bddc55d77389eaf272a14"
+    },
+    {
+      "path": "results/source_certificate_audit_phase2/source_certificate_audit.md",
+      "bytes": 836,
+      "sha256": "d2fc82570a54f3395b282817311c7442f04411ccfdf59b46a5217b2339b78a98",
+      "status": "exact",
+      "release_sha256": "d2fc82570a54f3395b282817311c7442f04411ccfdf59b46a5217b2339b78a98"
+    },
+    {
+      "path": "results/source_certificate_audit_phase2/source_certificate_matrix.csv",
+      "bytes": 4575,
+      "sha256": "d1bb750dc9dcf554ca5e00dc7f3cd26b6687207eafc828d1e94cd4942b816ca5",
+      "status": "exact",
+      "release_sha256": "d1bb750dc9dcf554ca5e00dc7f3cd26b6687207eafc828d1e94cd4942b816ca5"
+    },
+    {
+      "path": "results/statistical_audit.json",
+      "bytes": 3705,
+      "sha256": "1ccb0167901341d0f5911126385fdd5bcc1dd8a5972028a7a1200e0d9d58f030",
+      "status": "exact",
+      "release_sha256": "1ccb0167901341d0f5911126385fdd5bcc1dd8a5972028a7a1200e0d9d58f030"
+    },
+    {
+      "path": "results/summary.json",
+      "bytes": 571,
+      "sha256": "0a7aac2b15c311ad6f2d6f53f4132ea6f46b39767dc88546bdfc086c19c21dd3",
+      "status": "exact",
+      "release_sha256": "0a7aac2b15c311ad6f2d6f53f4132ea6f46b39767dc88546bdfc086c19c21dd3"
+    },
+    {
+      "path": "results/trusted_demo_model.joblib",
+      "bytes": 1713,
+      "sha256": "e6b46c3df1bd5163708ee59ed6dfba7454451ee27b40d0e0116e2b7c14dbbd67",
+      "status": "excluded",
+      "reason": "Serialized model; regenerate from supplied experimental code."
+    },
+    {
+      "path": "results/unsw_cached/cached_margin_summary.json",
+      "bytes": 1127,
+      "sha256": "922701c27424b48e80b21d1348d68916140fb5f2285a5bc4c692b80016993b7f",
+      "status": "exact",
+      "release_sha256": "922701c27424b48e80b21d1348d68916140fb5f2285a5bc4c692b80016993b7f"
+    },
+    {
+      "path": "results/unsw_cached/cached_margin_updates.csv",
+      "bytes": 4830,
+      "sha256": "cb242fbfeaf34a5728dd103ac2e1671fbd969f69fdbfacf1d8c731a4c2c08333",
+      "status": "exact",
+      "release_sha256": "cb242fbfeaf34a5728dd103ac2e1671fbd969f69fdbfacf1d8c731a4c2c08333"
+    },
+    {
+      "path": "results/unsw_deployment_regression/deployment_regression_releases.csv",
+      "bytes": 2681,
+      "sha256": "8514c15e8096cae8a6d889664c73c46fe89274b50720a826801b54d5fa072d15",
+      "status": "exact",
+      "release_sha256": "8514c15e8096cae8a6d889664c73c46fe89274b50720a826801b54d5fa072d15"
+    },
+    {
+      "path": "results/unsw_deployment_regression/deployment_regression_summary.json",
+      "bytes": 1104,
+      "sha256": "23106bc4d92f4d1e0cf708d6f0be074ed9efaaf6069df760dae41c43bc886659",
+      "status": "exact",
+      "release_sha256": "23106bc4d92f4d1e0cf708d6f0be074ed9efaaf6069df760dae41c43bc886659"
+    },
+    {
+      "path": "results/unsw_deployment_release/deployment_releases.csv",
+      "bytes": 2132,
+      "sha256": "4752c882bca63ed3fdc8d32825bbaad69095fef5f13b0834397c283e48c42f24",
+      "status": "exact",
+      "release_sha256": "4752c882bca63ed3fdc8d32825bbaad69095fef5f13b0834397c283e48c42f24"
+    },
+    {
+      "path": "results/unsw_deployment_release/deployment_summary.json",
+      "bytes": 837,
+      "sha256": "8e59c82ac0b753a164fdfcda8acb8cf553b99a86b35c806f54398aec8ef38886",
+      "status": "exact",
+      "release_sha256": "8e59c82ac0b753a164fdfcda8acb8cf553b99a86b35c806f54398aec8ef38886"
+    },
+    {
+      "path": "results/unsw_real/real_margin_summary.json",
+      "bytes": 1763,
+      "sha256": "bd49070547fdf01b720f742f1e2caf80b0fee6919daafe8f9cbbb4873ad9b84f",
+      "status": "exact",
+      "release_sha256": "bd49070547fdf01b720f742f1e2caf80b0fee6919daafe8f9cbbb4873ad9b84f"
+    },
+    {
+      "path": "results/unsw_real/real_margin_updates.csv",
+      "bytes": 5338,
+      "sha256": "998932236579734636b3be160b16431f2f634b189a1fbcd05ca364786107b90b",
+      "status": "exact",
+      "release_sha256": "998932236579734636b3be160b16431f2f634b189a1fbcd05ca364786107b90b"
+    },
+    {
+      "path": "results/updates.csv",
+      "bytes": 14924,
+      "sha256": "bba09091bd937dc59a806e56bf8b3ac9ec15b63b2721d1c31066a146018b60a0",
+      "status": "exact",
+      "release_sha256": "bba09091bd937dc59a806e56bf8b3ac9ec15b63b2721d1c31066a146018b60a0"
+    },
+    {
+      "path": "results/upstream_api/upstream_api_summary.json",
+      "bytes": 2537,
+      "sha256": "fe58b0e44ecb43f7a2b8151fd05b8b0b06042cab810cf9931a11e7e5df610e4e",
+      "status": "exact",
+      "release_sha256": "fe58b0e44ecb43f7a2b8151fd05b8b0b06042cab810cf9931a11e7e5df610e4e"
+    },
+    {
+      "path": "results/upstream_commit_cache/2b72b4135566672ba3f6fccc43b4ca9f06c31a0f.tree.json",
+      "bytes": 12466,
+      "sha256": "1965800a8fa11bd326af860e9656cef565daed79c5dc55ee811f174ca9d35093",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/2b72b4135566672ba3f6fccc43b4ca9f06c31a0f.zip",
+      "bytes": 732999,
+      "sha256": "23b736f097bfe2727df9188dc41e91e1401a3beaf87e0ce91d0f4e22cc2d649f",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/46f61c1c34eea86b3829759d85fd4ab441ff2e7a.tree.json",
+      "bytes": 13949,
+      "sha256": "bc735612a846d5ec8ee301747c92fe48983ac96f180535fe48eaa2031247a52d",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/46f61c1c34eea86b3829759d85fd4ab441ff2e7a.zip",
+      "bytes": 737365,
+      "sha256": "a5c4844d30b830575eba1001dd3e23bfa0bf3047f0430f5009d8907abb21843c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/4a14a15bb430c6c39477f23ae5c3769044ed3e93.tree.json",
+      "bytes": 12466,
+      "sha256": "a94b1d7194bc7803b3634cc35b574aa4837b391cd23ea59508e96cb5d25579b2",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/4a14a15bb430c6c39477f23ae5c3769044ed3e93.zip",
+      "bytes": 732432,
+      "sha256": "eb6bbe39d139ffd328f99f709441c2098deed33c63116aa879ec590b6d4181e4",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/5029e32f45307404a3d3a762036252ad69ad5274.tree.json",
+      "bytes": 13452,
+      "sha256": "d4fa9b711dd7909cd3d6e08cc74243226a54c20df6205d180827b2f2cb4eafd3",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/5029e32f45307404a3d3a762036252ad69ad5274.zip",
+      "bytes": 735590,
+      "sha256": "568b2e038744ed77f2d18b8d10012f9bac4d631e384adb4f744cc3c5dee4fbd3",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/668ae8a83a3c674e0b0019ae48e676951557b4ee.tree.json",
+      "bytes": 15974,
+      "sha256": "9a73d816b2bce4da92ea2c97948247437765899d9fec937159cbc93d236faa70",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/668ae8a83a3c674e0b0019ae48e676951557b4ee.zip",
+      "bytes": 751880,
+      "sha256": "e111dd6a4aaab7ad7654954bf35e31b86e83a1d3af0a0b4a0c26bcc7db32c5e2",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/6b361f1d3d27cdae30250f45e050941a5b1fe809.tree.json",
+      "bytes": 14200,
+      "sha256": "a22b077abdb69c4efca7c9b2e023aa5cfb7f4e96ef9b57df6e41626bcad9330b",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/6b361f1d3d27cdae30250f45e050941a5b1fe809.zip",
+      "bytes": 738157,
+      "sha256": "4cb119c83fde5ff13c7fd890f1f294ab3a19f02a7ab783c67255a66a35c8ab74",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/72d5edd4d9d335976285209d0e665faa2eec5025.tree.json",
+      "bytes": 14203,
+      "sha256": "4557631692d2d7b734d4f74558e52679b18bb6f4fb4435f25cf05cd7aaa24217",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/72d5edd4d9d335976285209d0e665faa2eec5025.zip",
+      "bytes": 739200,
+      "sha256": "cb2bbd304942b31456649a02a68817b9d20c38e5c56bdbcb9b8ac1b8a6ddc2f8",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/847cfc3448e49c9eb9da889cd6b404aeff913329.tree.json",
+      "bytes": 15726,
+      "sha256": "8d0c17972675bcc8c02eee5f83aa6b2fb915f093f5f7dccca8085a2a4bff318c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/847cfc3448e49c9eb9da889cd6b404aeff913329.zip",
+      "bytes": 750582,
+      "sha256": "155fd0577501f63a84683c5cbe227e3c3a43814fb390c5da0bedc27aed5afee2",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/bd159d9cfa45c7d0d503b3cbbd8023a908de4380.tree.json",
+      "bytes": 15202,
+      "sha256": "ab53c931de97aee8517ce60eaa76305526d104715295022173ffe41e68c2b67b",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/bd159d9cfa45c7d0d503b3cbbd8023a908de4380.zip",
+      "bytes": 744632,
+      "sha256": "1eaca8fc3cd40600db124b9a8d3f96c0a608f397c839d7a06128399cafcdeb1d",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/d75e28574f3f3ea9459e9ea5fde8614fae1c7a47.tree.json",
+      "bytes": 15463,
+      "sha256": "d71c080ace12a07f6891afc1cd8819d24e1b31eeefef473e47d367964dadb13c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/d75e28574f3f3ea9459e9ea5fde8614fae1c7a47.zip",
+      "bytes": 747051,
+      "sha256": "363b9d2dd9ff660f9ef833c8f9f11d84cbfa5142c1de5135ac2f6e80b9bc9c08",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/d8038cd7439de25d2ebf1f62bcd2eff83b278630.tree.json",
+      "bytes": 13695,
+      "sha256": "1d4df6987bb87382efc09fe1769459869335872366700f2e8c88c5d4031d6f4c",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/d8038cd7439de25d2ebf1f62bcd2eff83b278630.zip",
+      "bytes": 736722,
+      "sha256": "06f81f515faf3cadcbab3da63cb336488090bd68f7c987f4ae358c932f8888f3",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/f07eae017909e7073c8bfe4a09c4dcb999f0dbba.tree.json",
+      "bytes": 10924,
+      "sha256": "8ff46714903386f5db4e85e819cea78bf61623425b12257975eae920cd800305",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_commit_cache/f07eae017909e7073c8bfe4a09c4dcb999f0dbba.zip",
+      "bytes": 53809,
+      "sha256": "ba16ddf21284b294a323eea85825bfe027ed6e752abc72d38ab652b9012ce6f2",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "results/upstream_release_gate/release_gate_results.csv",
+      "bytes": 964,
+      "sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd",
+      "status": "exact",
+      "release_sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd"
+    },
+    {
+      "path": "results/upstream_release_gate/release_gate_summary.json",
+      "bytes": 24842,
+      "sha256": "8655c2c15d22e2d00727d8fad1f7b4041826eb6567fc45b410c33b408b9e0ef7",
+      "status": "exact",
+      "release_sha256": "8655c2c15d22e2d00727d8fad1f7b4041826eb6567fc45b410c33b408b9e0ef7"
+    },
+    {
+      "path": "results/upstream_release_gate_recheck/release_gate_results.csv",
+      "bytes": 964,
+      "sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd",
+      "status": "exact",
+      "release_sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd"
+    },
+    {
+      "path": "results/upstream_release_gate_recheck/release_gate_summary.json",
+      "bytes": 24842,
+      "sha256": "8655c2c15d22e2d00727d8fad1f7b4041826eb6567fc45b410c33b408b9e0ef7",
+      "status": "exact",
+      "release_sha256": "8655c2c15d22e2d00727d8fad1f7b4041826eb6567fc45b410c33b408b9e0ef7"
+    },
+    {
+      "path": "scripts/audit_source.py",
+      "bytes": 1177,
+      "sha256": "bf1d2e4cabd29bbcc034edbc24a304fd6524e26c2f4af46d1a3229c4e807cf7e",
+      "status": "exact",
+      "release_sha256": "bf1d2e4cabd29bbcc034edbc24a304fd6524e26c2f4af46d1a3229c4e807cf7e"
+    },
+    {
+      "path": "scripts/run_semantic_certificates_windows.ps1",
+      "bytes": 553,
+      "sha256": "bad30aa87f2bd6f8539e2a79f75cf864c6c8f0f19573b99ccf376759821b1696",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "scripts/run_upstream_release_gate_windows.ps1",
+      "bytes": 478,
+      "sha256": "c7dacbc3967ff2db132d2d427f3596d4f5623909cff1e100f3af0c837bc3d3f3",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "scripts/run_windows.ps1",
+      "bytes": 304,
+      "sha256": "3ddb00b869c6e9e14eef1ae308b9f44e79c6be191be5a005eb6ed5782b23467e",
+      "status": "excluded",
+      "reason": "Local development launcher; replacement commands documented in README."
+    },
+    {
+      "path": "tests/test_audit_release_gate.py",
+      "bytes": 3088,
+      "sha256": "9c0c349fae7cccbce56453b48b808b56502dd053c9c4f70eae1cbb047f71a344",
+      "status": "exact",
+      "release_sha256": "9c0c349fae7cccbce56453b48b808b56502dd053c9c4f70eae1cbb047f71a344"
+    },
+    {
+      "path": "tests/test_audit_source_certificates.py",
+      "bytes": 1714,
+      "sha256": "4db14964fda42cd1d779daa599157b1d5a3b0d81aa58b537a2dc3359c1d4831b",
+      "status": "exact",
+      "release_sha256": "4db14964fda42cd1d779daa599157b1d5a3b0d81aa58b537a2dc3359c1d4831b"
+    },
+    {
+      "path": "tests/test_cached_margin.py",
+      "bytes": 1844,
+      "sha256": "1c59200ca1b46039f6b19c2be1c16919dc5a5ac80e30588078e32e22d939628d",
+      "status": "exact",
+      "release_sha256": "1c59200ca1b46039f6b19c2be1c16919dc5a5ac80e30588078e32e22d939628d"
+    },
+    {
+      "path": "tests/test_cached_real_fixture.py",
+      "bytes": 744,
+      "sha256": "4368b576fe143ae2ed437a09284947cdd3c6006d487d78a7c6276657074f99ab",
+      "status": "exact",
+      "release_sha256": "4368b576fe143ae2ed437a09284947cdd3c6006d487d78a7c6276657074f99ab"
+    },
+    {
+      "path": "tests/test_compositional_certificate.py",
+      "bytes": 4222,
+      "sha256": "59b7a8d32bdd8cf1ab6cfa3a4c63c02d1615c2f12e5bf4dc94ea7bde9a9c910a",
+      "status": "exact",
+      "release_sha256": "59b7a8d32bdd8cf1ab6cfa3a4c63c02d1615c2f12e5bf4dc94ea7bde9a9c910a"
+    },
+    {
+      "path": "tests/test_decisive_obligation_transfer.py",
+      "bytes": 7661,
+      "sha256": "e1c4f8a40ce47dff780acd98f7eec8b49f34a7ee71d271dfacf00d564d72d1f0",
+      "status": "exact",
+      "release_sha256": "e1c4f8a40ce47dff780acd98f7eec8b49f34a7ee71d271dfacf00d564d72d1f0"
+    },
+    {
+      "path": "tests/test_dependency_granularity_diagnostic.py",
+      "bytes": 2572,
+      "sha256": "1f519f3000b6d8a5d9ace01c0335e777c3dd40bd0820bad96278e8e9c4641051",
+      "status": "exact",
+      "release_sha256": "1f519f3000b6d8a5d9ace01c0335e777c3dd40bd0820bad96278e8e9c4641051"
+    },
+    {
+      "path": "tests/test_evidence_reuse.py",
+      "bytes": 3506,
+      "sha256": "ccf0f8eef481a5811aa9f5ee48f59433e2665ecf1a9fedb159591a228563b9bb",
+      "status": "exact",
+      "release_sha256": "ccf0f8eef481a5811aa9f5ee48f59433e2665ecf1a9fedb159591a228563b9bb"
+    },
+    {
+      "path": "tests/test_independent_history_audit.py",
+      "bytes": 2682,
+      "sha256": "10f39a6b59fb3ad4906915977f7d46d476790c897e9243fc64990c5fcc23d242",
+      "status": "exact",
+      "release_sha256": "10f39a6b59fb3ad4906915977f7d46d476790c897e9243fc64990c5fcc23d242"
+    },
+    {
+      "path": "tests/test_margin_envelopes.py",
+      "bytes": 1635,
+      "sha256": "9b36ed887ee4706040e5364a3516547b1cb67d090e68bf6716e4737c91b13920",
+      "status": "exact",
+      "release_sha256": "9b36ed887ee4706040e5364a3516547b1cb67d090e68bf6716e4737c91b13920"
+    },
+    {
+      "path": "tests/test_measured_evidence.py",
+      "bytes": 4798,
+      "sha256": "08ba22c6192c31843ccce7726ecd60f27eae1924b61b9587a12a6be8756cb1e2",
+      "status": "exact",
+      "release_sha256": "08ba22c6192c31843ccce7726ecd60f27eae1924b61b9587a12a6be8756cb1e2"
+    },
+    {
+      "path": "tests/test_parameter_update.py",
+      "bytes": 2841,
+      "sha256": "bb306fb774f6f77dabf6a4356fca2bafee44029ae73ce1f55b3b83ad1393b054",
+      "status": "exact",
+      "release_sha256": "bb306fb774f6f77dabf6a4356fca2bafee44029ae73ce1f55b3b83ad1393b054"
+    },
+    {
+      "path": "tests/test_real_commit_ast_audit.py",
+      "bytes": 1335,
+      "sha256": "a917890a10216acbae31c4731fae9cb1b827c2b2c5120de50bb1f41f45c38e82",
+      "status": "exact",
+      "release_sha256": "a917890a10216acbae31c4731fae9cb1b827c2b2c5120de50bb1f41f45c38e82"
+    },
+    {
+      "path": "tests/test_real_hardening_differential.py",
+      "bytes": 1977,
+      "sha256": "a350f247843657388db2f9ad4dbc0dfc9160e5789432bb4e2ecc69044a76ecff",
+      "status": "exact",
+      "release_sha256": "a350f247843657388db2f9ad4dbc0dfc9160e5789432bb4e2ecc69044a76ecff"
+    },
+    {
+      "path": "tests/test_real_split.py",
+      "bytes": 974,
+      "sha256": "1f778747c1bb3e729dfe933b4a3d26b0b5461ed7588ff50e129841dfa0ca0df5",
+      "status": "exact",
+      "release_sha256": "1f778747c1bb3e729dfe933b4a3d26b0b5461ed7588ff50e129841dfa0ca0df5"
+    },
+    {
+      "path": "tests/test_release_family.py",
+      "bytes": 1783,
+      "sha256": "502de76eb048a946669ccd6abafabc5396e9ccaba51b0803d7c657bd7dce6a3d",
+      "status": "exact",
+      "release_sha256": "502de76eb048a946669ccd6abafabc5396e9ccaba51b0803d7c657bd7dce6a3d"
+    },
+    {
+      "path": "tests/test_release_regression.py",
+      "bytes": 1957,
+      "sha256": "0f23ed44e0545be0976c22191f068ff2ce04ef7714ef97a59a4f224d818c9b1b",
+      "status": "exact",
+      "release_sha256": "0f23ed44e0545be0976c22191f068ff2ce04ef7714ef97a59a4f224d818c9b1b"
+    },
+    {
+      "path": "tests/test_release_semantics.py",
+      "bytes": 2592,
+      "sha256": "845e89f3af98ee0d8b8a4400b5c1afe5877977b0f48c40983ee536aaea4bd36d",
+      "status": "exact",
+      "release_sha256": "845e89f3af98ee0d8b8a4400b5c1afe5877977b0f48c40983ee536aaea4bd36d"
+    },
+    {
+      "path": "tests/test_semantic_certificate.py",
+      "bytes": 5957,
+      "sha256": "3db17c82e16f2eec6c747512a77747b8c0c70fa3c0a2a34c869b175952a708da",
+      "status": "exact",
+      "release_sha256": "3db17c82e16f2eec6c747512a77747b8c0c70fa3c0a2a34c869b175952a708da"
+    },
+    {
+      "path": "tests/test_source_certificate.py",
+      "bytes": 3380,
+      "sha256": "22af8176453f1c9ee25472366360ecd3870e565e2c30892256c9b244cc78b4ce",
+      "status": "exact",
+      "release_sha256": "22af8176453f1c9ee25472366360ecd3870e565e2c30892256c9b244cc78b4ce"
+    },
+    {
+      "path": "tests/test_statistical.py",
+      "bytes": 1830,
+      "sha256": "27f78d663bec01ac4d5465b4c5cb969a967bf13bb5f42defb8e27b194a737aba",
+      "status": "exact",
+      "release_sha256": "27f78d663bec01ac4d5465b4c5cb969a967bf13bb5f42defb8e27b194a737aba"
+    },
+    {
+      "path": "tests/test_stratified_upstream_sampling.py",
+      "bytes": 1927,
+      "sha256": "31773726dc0b3d550b57468ee12914607161a8d7fe4c974bd740147458b9dad2",
+      "status": "exact",
+      "release_sha256": "31773726dc0b3d550b57468ee12914607161a8d7fe4c974bd740147458b9dad2"
+    },
+    {
+      "path": "tests/test_upstream_api_contract.py",
+      "bytes": 1461,
+      "sha256": "ecdcab3fde87af23980e4ad038beb9c4f0bf18d6d542ff4c2ea2231b94c08556",
+      "status": "exact",
+      "release_sha256": "ecdcab3fde87af23980e4ad038beb9c4f0bf18d6d542ff4c2ea2231b94c08556"
+    },
+    {
+      "path": "tests/test_upstream_release_gate.py",
+      "bytes": 6377,
+      "sha256": "4aef0661b8c6ee35dae1754b1c4557e808a3fe0338ca8b3d4edbfa677b794cce",
+      "status": "exact",
+      "release_sha256": "4aef0661b8c6ee35dae1754b1c4557e808a3fe0338ca8b3d4edbfa677b794cce"
+    },
+    {
+      "path": "tests/test_verifier.py",
+      "bytes": 2623,
+      "sha256": "2bc584785b67767226484b71d34455726263cab6aeb95dc3cbe9c8183e0a6420",
+      "status": "exact",
+      "release_sha256": "2bc584785b67767226484b71d34455726263cab6aeb95dc3cbe9c8183e0a6420"
+    },
+    {
+      "path": "upstream/network-anomaly-detector-pinned/app/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "upstream/network-anomaly-detector-pinned/app/inference.py",
+      "bytes": 6341,
+      "sha256": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "upstream/network-anomaly-detector-pinned/app/main.py",
+      "bytes": 3049,
+      "sha256": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "upstream/network-anomaly-detector-pinned/app/monitoring.py",
+      "bytes": 9915,
+      "sha256": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    },
+    {
+      "path": "upstream/network-anomaly-detector-pinned/app/schemas.py",
+      "bytes": 5422,
+      "sha256": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+      "status": "excluded",
+      "reason": "Third-party source/cache; obtain pinned revisions independently."
+    }
+  ]
+}

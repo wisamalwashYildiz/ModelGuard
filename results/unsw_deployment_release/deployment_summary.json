@@ -1,0 +1,23 @@
+{
+  "origin": "authentic UNSW-NB15 official split, trained numeric-feature logistic regression",
+  "rows": 82332,
+  "features": 39,
+  "release_scenarios": 12,
+  "contract": {
+    "min_recall": 0.6,
+    "max_fpr": 0.4,
+    "minimum_per_class": 20
+  },
+  "baseline_original_verdict": "REJECT",
+  "model_only_false_approvals": 0,
+  "release_accepts": 1,
+  "all_models_unchanged": true,
+  "nonperformance_violations": 3,
+  "limitations": [
+    "Fixed labeled rows; not a proof over all possible traffic",
+    "Declared contract is illustrative, not an authentic IDS operator policy",
+    "Synthetic release mutations, not actual code deployment history",
+    "Model-only baseline is a negative control, not IVAN or Olive",
+    "A source-code API integration and credible originality comparison are still required"
+  ]
+}

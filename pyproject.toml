@@ -1,0 +1,20 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="modelguard-research"
+version="1.5.0"
+description="Research prototype: change-aware empirical security contracts for IDS deployments"
+requires-python=">=3.10"
+dependencies=["numpy>=1.24", "scikit-learn>=1.2", "joblib>=1.2"]
+[project.optional-dependencies]
+test=["pytest>=7"]
+real=["pandas>=2.0"]
+api=["pandas>=2.0", "fastapi>=0.110", "httpx>=0.27", "pydantic>=2", "prometheus-client>=0.18"]
+[tool.pytest.ini_options]
+pythonpath=["."]
+
+[tool.setuptools]
+packages = ["modelguard", "experiments"]
+
+# Used only when running the authentic UNSW-NB15 experiment.

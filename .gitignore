@@ -1,0 +1,13 @@
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.idea/
+/data/
+/upstream/
+/results/upstream_commit_cache/
+/reruns/
+*.joblib
+.env
+.env.*

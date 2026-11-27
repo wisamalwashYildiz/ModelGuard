@@ -1,0 +1,25 @@
+{
+  "seed": 1701,
+  "updates": 240,
+  "anchor_cases": 3600,
+  "label_counts": {
+    "normal": 2514,
+    "attack": 1086
+  },
+  "errors_vs_full_oracle": 0,
+  "paths": {
+    "config_rejected": 80,
+    "fresh_scores": 80,
+    "reused_scores": 80
+  },
+  "scored_rows": 288000,
+  "full_reference_rows_if_valid_config": 576000,
+  "accepted": 14,
+  "limitations": [
+    "synthetic classifier data",
+    "fixed anchor set only",
+    "no real UNSW-NB15 traffic",
+    "no comparison to IVAN/Olive runtime",
+    "artifact behavior binding assumes trusted local deployment code"
+  ]
+}

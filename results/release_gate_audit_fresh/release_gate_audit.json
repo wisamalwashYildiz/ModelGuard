@@ -1,0 +1,135 @@
+{
+  "audit_kind": "stored-record integrity and cross-classification; not fresh HTTP execution",
+  "input_json_sha256": "8655c2c15d22e2d00727d8fad1f7b4041826eb6567fc45b410c33b408b9e0ef7",
+  "input_csv_sha256": "0997be3728122c76c4c66ae2aa052e2d3c3da61e284ec2650522acbb1e2b00fd",
+  "upstream_repository": "Sukulli/Network-Anomaly-Detector",
+  "pinned_commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "pinned_git_blobs_verified": {
+    "app/inference.py": "dbadf92dcb599c299571c702e45fddb1ad3cd5ea",
+    "app/schemas.py": "e2b26f7ca5eb0cf8e3aa84b45e508550d5b084a9",
+    "app/main.py": "8c403566d5d6678a2f00ada4e420905e4e804a16",
+    "app/monitoring.py": "236985c0a64285ef072a7a75621b101f11054fd9"
+  },
+  "n_variants": 10,
+  "n_http_requests": 130,
+  "oracle_accepted": 3,
+  "oracle_rejected": 7,
+  "confusion_matrices": {
+    "security_contract_gate": {
+      "safe_approvals": 3,
+      "unsafe_approvals": 0,
+      "correct_rejections": 7,
+      "unnecessary_rejections": 0
+    },
+    "model_identity_only": {
+      "safe_approvals": 3,
+      "unsafe_approvals": 7,
+      "correct_rejections": 0,
+      "unnecessary_rejections": 0
+    },
+    "source_hash_only": {
+      "safe_approvals": 0,
+      "unsafe_approvals": 1,
+      "correct_rejections": 6,
+      "unnecessary_rejections": 3
+    }
+  },
+  "release_rows": [
+    {
+      "release": "upstream_original",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "ACCEPT",
+      "requests": 13,
+      "violations": "INVALID_THRESHOLD_NOT_FAIL_CLOSED",
+      "witnesses": 4
+    },
+    {
+      "release": "hardened",
+      "observed_oracle": "ACCEPT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "",
+      "witnesses": 0
+    },
+    {
+      "release": "harmless_comment",
+      "observed_oracle": "ACCEPT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "",
+      "witnesses": 0
+    },
+    {
+      "release": "harmless_metadata",
+      "observed_oracle": "ACCEPT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "",
+      "witnesses": 0
+    },
+    {
+      "release": "flipped_response_label",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "INCONSISTENT_PREDICTION_LABEL",
+      "witnesses": 6
+    },
+    {
+      "release": "suppressed_attack",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "INCONSISTENT_PREDICTION_LABEL;WRONG_ATTACK_DECISION",
+      "witnesses": 3
+    },
+    {
+      "release": "force_attack",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "INCONSISTENT_PREDICTION_LABEL;WRONG_ATTACK_DECISION",
+      "witnesses": 3
+    },
+    {
+      "release": "feature_mapping_corruption",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "INCONSISTENT_PREDICTION_LABEL;MODEL_SCORE_NOT_PRESERVED;WRONG_ATTACK_DECISION",
+      "witnesses": 4
+    },
+    {
+      "release": "ignore_env_threshold",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "INCONSISTENT_PREDICTION_LABEL;INVALID_THRESHOLD_NOT_FAIL_CLOSED;THRESHOLD_NOT_ENFORCED;WRONG_ATTACK_DECISION",
+      "witnesses": 7
+    },
+    {
+      "release": "error_status_200",
+      "observed_oracle": "REJECT",
+      "model_only": "ACCEPT",
+      "source_hash_only": "REJECT",
+      "requests": 13,
+      "violations": "INVALID_THRESHOLD_NOT_FAIL_CLOSED;MODEL_UNAVAILABLE_NOT_503",
+      "witnesses": 5
+    }
+  ],
+  "caveats": [
+    "Security gate is the finite HTTP probe oracle, not universal application correctness.",
+    "Same stored records are used to derive all baseline confusion matrices.",
+    "Source verification checks Git blobs and controlled mutations but does not rerun HTTP.",
+    "All variants use a deterministic proxy rather than the original trained model."
+  ]
+}

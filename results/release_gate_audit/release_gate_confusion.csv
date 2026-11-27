@@ -1,0 +1,4 @@
+gate,safe_approvals,unsafe_approvals,correct_rejections,unnecessary_rejections
+security_contract_gate,3,0,7,0
+model_identity_only,3,7,0,0
+source_hash_only,0,1,6,3

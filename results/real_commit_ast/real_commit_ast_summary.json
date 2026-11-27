@@ -1,0 +1,185 @@
+{
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "upstream_author_transitions": 11,
+  "core_unchanged_byte_transitions": 9,
+  "real_core_changed_ast_identical_transitions": 1,
+  "real_core_changed_ast_modified_transitions": 1,
+  "full_deployment_equivalence_certificates": 0,
+  "approved_security_claims": 0,
+  "records": [
+    {
+      "from": "f07eae017909e7073c8bfe4a09c4dcb999f0dbba",
+      "to": "4a14a15bb430c6c39477f23ae5c3769044ed3e93",
+      "message": "Add README screenshots",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "4a14a15bb430c6c39477f23ae5c3769044ed3e93",
+      "to": "2b72b4135566672ba3f6fccc43b4ca9f06c31a0f",
+      "message": "Add UNSW-NB15 dataset citation",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "2b72b4135566672ba3f6fccc43b4ca9f06c31a0f",
+      "to": "5029e32f45307404a3d3a762036252ad69ad5274",
+      "message": "Add continuous integration workflow",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "5029e32f45307404a3d3a762036252ad69ad5274",
+      "to": "d8038cd7439de25d2ebf1f62bcd2eff83b278630",
+      "message": "Add MIT license",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "d8038cd7439de25d2ebf1f62bcd2eff83b278630",
+      "to": "46f61c1c34eea86b3829759d85fd4ab441ff2e7a",
+      "message": "Separate runtime and development dependencies",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [
+        "requirements-dev.txt",
+        "requirements.txt"
+      ],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "REVIEW_REQUIRED_DEPENDENCY_CHANGE",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "46f61c1c34eea86b3829759d85fd4ab441ff2e7a",
+      "to": "6b361f1d3d27cdae30250f45e050941a5b1fe809",
+      "message": "Add Ruff code quality checks",
+      "changed_core_files": [
+        "app/inference.py",
+        "app/monitoring.py"
+      ],
+      "changed_effective_dependency_files": [
+        "app/inference.py",
+        "app/monitoring.py",
+        "pyproject.toml",
+        "requirements-dev.txt",
+        "src/analyze_random_forest.py",
+        "src/data_loader.py",
+        "src/evaluate.py",
+        "src/train.py",
+        "src/visualize_results.py"
+      ],
+      "core_ast_comparison": {
+        "app/inference.py": "SAME_PYTHON_AST",
+        "app/monitoring.py": "SAME_PYTHON_AST"
+      },
+      "core_source_status": "CORE_AST_IDENTICAL_AFTER_SOURCE_EDIT",
+      "deployment_dependency_status": "REVIEW_REQUIRED_DEPENDENCY_CHANGE",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "6b361f1d3d27cdae30250f45e050941a5b1fe809",
+      "to": "72d5edd4d9d335976285209d0e665faa2eec5025",
+      "message": "Improve repository hygiene checks",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "72d5edd4d9d335976285209d0e665faa2eec5025",
+      "to": "bd159d9cfa45c7d0d503b3cbbd8023a908de4380",
+      "message": "Add project governance documentation",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "bd159d9cfa45c7d0d503b3cbbd8023a908de4380",
+      "to": "d75e28574f3f3ea9459e9ea5fde8614fae1c7a47",
+      "message": "Add synthetic ML pipeline tests",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "d75e28574f3f3ea9459e9ea5fde8614fae1c7a47",
+      "to": "847cfc3448e49c9eb9da889cd6b404aeff913329",
+      "message": "Harden FastAPI service behavior",
+      "changed_core_files": [
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "changed_effective_dependency_files": [
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "core_ast_comparison": {
+        "app/inference.py": "REVIEW_REQUIRED_AST_CHANGED",
+        "app/main.py": "REVIEW_REQUIRED_AST_CHANGED",
+        "app/monitoring.py": "REVIEW_REQUIRED_AST_CHANGED",
+        "app/schemas.py": "REVIEW_REQUIRED_AST_CHANGED"
+      },
+      "core_source_status": "REVIEW_REQUIRED_CORE_AST_CHANGED",
+      "deployment_dependency_status": "REVIEW_REQUIRED_DEPENDENCY_CHANGE",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    },
+    {
+      "from": "847cfc3448e49c9eb9da889cd6b404aeff913329",
+      "to": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+      "message": "Prepare v0.1.0 release packaging",
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "core_ast_comparison": {},
+      "core_source_status": "CORE_BYTES_IDENTICAL",
+      "deployment_dependency_status": "SCOPED_DEPENDENCY_BYTES_IDENTICAL",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "approved_end_to_end_security_claim": false
+    }
+  ],
+  "limitations": [
+    "AST equality ignores whitespace and comments, not changes in external dependencies",
+    "Same AST is not general runtime equivalence: comments used by tooling and environmental differences may matter",
+    "No approved baseline security contract or signed deployment attestation exists",
+    "The two core-changing commits are from one upstream author/repository",
+    "This is standard AST comparison, not a novel formal verification algorithm",
+    "Research literature remains frozen"
+  ]
+}

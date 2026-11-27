@@ -1,0 +1,288 @@
+{
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "history_commits": 12,
+  "real_adjacent_transitions": 11,
+  "whole_repo_exact_reuse": 0,
+  "core_byte_identity_reuse": 9,
+  "expanded_dependency_identity_reuse": 8,
+  "independent_source_modification_transitions": 2,
+  "verified_behavioral_equivalences": 0,
+  "approved_end_to_end_security_claims": 0,
+  "records": [
+    {
+      "from": "f07eae017909e7073c8bfe4a09c4dcb999f0dbba",
+      "to": "4a14a15bb430c6c39477f23ae5c3769044ed3e93",
+      "to_message": "Add README screenshots",
+      "changed_file_count": 5,
+      "changed_files": [
+        "README.md",
+        "docs/images/api-docs.png",
+        "docs/images/model-evaluation-report.png",
+        "docs/images/monitoring-dashboard.png",
+        "docs/images/predict-response.png"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "4a14a15bb430c6c39477f23ae5c3769044ed3e93",
+      "to": "2b72b4135566672ba3f6fccc43b4ca9f06c31a0f",
+      "to_message": "Add UNSW-NB15 dataset citation",
+      "changed_file_count": 1,
+      "changed_files": [
+        "README.md"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "2b72b4135566672ba3f6fccc43b4ca9f06c31a0f",
+      "to": "5029e32f45307404a3d3a762036252ad69ad5274",
+      "to_message": "Add continuous integration workflow",
+      "changed_file_count": 3,
+      "changed_files": [
+        ".github/workflows/ci.yml",
+        "README.md",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "5029e32f45307404a3d3a762036252ad69ad5274",
+      "to": "d8038cd7439de25d2ebf1f62bcd2eff83b278630",
+      "to_message": "Add MIT license",
+      "changed_file_count": 2,
+      "changed_files": [
+        "LICENSE",
+        "README.md"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "d8038cd7439de25d2ebf1f62bcd2eff83b278630",
+      "to": "46f61c1c34eea86b3829759d85fd4ab441ff2e7a",
+      "to_message": "Separate runtime and development dependencies",
+      "changed_file_count": 5,
+      "changed_files": [
+        ".github/workflows/ci.yml",
+        "README.md",
+        "requirements-dev.txt",
+        "requirements.txt",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [
+        "requirements-dev.txt",
+        "requirements.txt"
+      ],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REVIEW_REQUIRED",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "46f61c1c34eea86b3829759d85fd4ab441ff2e7a",
+      "to": "6b361f1d3d27cdae30250f45e050941a5b1fe809",
+      "to_message": "Add Ruff code quality checks",
+      "changed_file_count": 13,
+      "changed_files": [
+        ".github/workflows/ci.yml",
+        "README.md",
+        "app/inference.py",
+        "app/monitoring.py",
+        "pyproject.toml",
+        "requirements-dev.txt",
+        "src/analyze_random_forest.py",
+        "src/data_loader.py",
+        "src/evaluate.py",
+        "src/train.py",
+        "src/visualize_results.py",
+        "tests/test_api.py",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [
+        "app/inference.py",
+        "app/monitoring.py"
+      ],
+      "changed_effective_dependency_files": [
+        "app/inference.py",
+        "app/monitoring.py",
+        "pyproject.toml",
+        "requirements-dev.txt",
+        "src/analyze_random_forest.py",
+        "src/data_loader.py",
+        "src/evaluate.py",
+        "src/train.py",
+        "src/visualize_results.py"
+      ],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REVIEW_REQUIRED",
+      "expanded_dependency_identity": "REVIEW_REQUIRED",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "6b361f1d3d27cdae30250f45e050941a5b1fe809",
+      "to": "72d5edd4d9d335976285209d0e665faa2eec5025",
+      "to_message": "Improve repository hygiene checks",
+      "changed_file_count": 4,
+      "changed_files": [
+        ".dockerignore",
+        ".gitignore",
+        "notebooks/02_baseline.ipynb",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "72d5edd4d9d335976285209d0e665faa2eec5025",
+      "to": "bd159d9cfa45c7d0d503b3cbbd8023a908de4380",
+      "to_message": "Add project governance documentation",
+      "changed_file_count": 6,
+      "changed_files": [
+        "CITATION.cff",
+        "CONTRIBUTING.md",
+        "README.md",
+        "RESPONSIBLE_USE.md",
+        "SECURITY.md",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "bd159d9cfa45c7d0d503b3cbbd8023a908de4380",
+      "to": "d75e28574f3f3ea9459e9ea5fde8614fae1c7a47",
+      "to_message": "Add synthetic ML pipeline tests",
+      "changed_file_count": 2,
+      "changed_files": [
+        "README.md",
+        "tests/test_ml_pipeline.py"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "d75e28574f3f3ea9459e9ea5fde8614fae1c7a47",
+      "to": "847cfc3448e49c9eb9da889cd6b404aeff913329",
+      "to_message": "Harden FastAPI service behavior",
+      "changed_file_count": 7,
+      "changed_files": [
+        "README.md",
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py",
+        "tests/test_api_hardening.py",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "changed_effective_dependency_files": [
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REVIEW_REQUIRED",
+      "expanded_dependency_identity": "REVIEW_REQUIRED",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    },
+    {
+      "from": "847cfc3448e49c9eb9da889cd6b404aeff913329",
+      "to": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+      "to_message": "Prepare v0.1.0 release packaging",
+      "changed_file_count": 4,
+      "changed_files": [
+        "CHANGELOG.md",
+        "CITATION.cff",
+        "README.md",
+        "tests/test_contracts.py"
+      ],
+      "changed_core_files": [],
+      "changed_effective_dependency_files": [],
+      "missing_core_files": [],
+      "whole_repo_hash_baseline": "CHANGE_DETECTED",
+      "core_byte_identity": "REUSE_SCOPED_SOURCE_IDENTITY",
+      "expanded_dependency_identity": "REUSE_SCOPED_DEPENDENCY_IDENTITY",
+      "security_contract_approved": "NOT_ESTABLISHED",
+      "behavioral_equivalence": "NOT_ESTABLISHED",
+      "real_upstream_commit": true
+    }
+  ],
+  "limitations": [
+    "Real upstream author commits, not independent organizations or a large release population",
+    "GitHub HTTPS and Git blob hashing do not independently authenticate the repository author",
+    "Core identity transport is byte identity of four files only, not full service safety",
+    "Expanded dependency list is an explicitly scoped conservative heuristic, not a full build dependency proof",
+    "Upstream historical model binaries and approval attestations are unavailable",
+    "No safety claim is inferred for modified inference or routing code",
+    "No full-vs-incremental verifier execution-time superiority is claimed",
+    "Frozen literature, no new article or comparison introduced"
+  ]
+}

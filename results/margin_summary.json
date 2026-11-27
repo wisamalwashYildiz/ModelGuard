@@ -1,0 +1,46 @@
+{
+  "seed": 1701,
+  "updates": 180,
+  "anchor_cases": 3600,
+  "feature_count": 12,
+  "methods": {
+    "global": {
+      "rescored_rows": 226322,
+      "bound_multiplies": 0,
+      "errors_vs_full": 0,
+      "total_elapsed_ms": 105.857
+    },
+    "partial_2": {
+      "rescored_rows": 152016,
+      "bound_multiplies": 1296000,
+      "errors_vs_full": 0,
+      "total_elapsed_ms": 91.373
+    },
+    "partial_4": {
+      "rescored_rows": 94835,
+      "bound_multiplies": 2592000,
+      "errors_vs_full": 0,
+      "total_elapsed_ms": 85.935
+    },
+    "partial_8": {
+      "rescored_rows": 22269,
+      "bound_multiplies": 5184000,
+      "errors_vs_full": 0,
+      "total_elapsed_ms": 73.414
+    },
+    "full": {
+      "rescored_rows": 648000,
+      "bound_multiplies": 0,
+      "errors_vs_full": 0,
+      "total_elapsed_ms": 88.835
+    }
+  },
+  "limitations": [
+    "synthetic data",
+    "fixed StandardScaler",
+    "logistic regression only",
+    "observed runtime depends on hardware and BLAS",
+    "not formal comparison with IVAN/Olive",
+    "standard interval bounds; no novelty established"
+  ]
+}

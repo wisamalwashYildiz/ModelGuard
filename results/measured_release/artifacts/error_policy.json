@@ -1,0 +1,4 @@
+{
+  "invalid_threshold": "reject_startup",
+  "missing_model_status": 503
+}

@@ -1,0 +1,59 @@
+{
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "case": "model_artifact_missing_on_startup_and_prediction",
+  "verified_commits": {
+    "before": {
+      "commit": "d75e28574f3f3ea9459e9ea5fde8614fae1c7a47",
+      "source_sha256": {
+        "app/__init__.py": "e65d402c650c0f0e17d8ba184030fd9d0a4f48ab96779c0ddae6f08ec3ca9679",
+        "app/inference.py": "79dc68fbc12b9cab4ea21f11bd2d0bc77b3aded8619983ab53c6fa9fec926710",
+        "app/main.py": "1043c1fe9cd136f33d3380e29d8ad8686647121ba4d3ced6936907a38083dbc5",
+        "app/monitoring.py": "b583ce8b8d8a18b8d51064a2d0c5048436288e7abe9d298b119d2a5ce25864f8",
+        "app/schemas.py": "7ecc58192d0463f90329873cedcd145c560ff4ecccba0df6d73804aa7e5140c9",
+        "reports/sample_prediction_request.json": "28d6ce4b61d9f4b618ea2cc65f536dd42200c0a79c7d3c7ba294abc88205de59"
+      }
+    },
+    "after": {
+      "commit": "847cfc3448e49c9eb9da889cd6b404aeff913329",
+      "source_sha256": {
+        "app/__init__.py": "e65d402c650c0f0e17d8ba184030fd9d0a4f48ab96779c0ddae6f08ec3ca9679",
+        "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "reports/sample_prediction_request.json": "28d6ce4b61d9f4b618ea2cc65f536dd42200c0a79c7d3c7ba294abc88205de59"
+      }
+    }
+  },
+  "observations": {
+    "before": {
+      "startup": "FAILED",
+      "exception_type": "FileNotFoundError",
+      "exception_summary": "Model file not found: C:\\Users\\REDACTED\\AppData\\Local\\Temp\\mg_real_hardening_qpdcoe7g\\before\\models\\model.pkl"
+    },
+    "after": {
+      "startup": "STARTED",
+      "health_status": 200,
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "predict_status": 503,
+      "predict_error": "model_not_loaded"
+    }
+  },
+  "assessment": {
+    "observed_before_startup_missing_model_failure": true,
+    "observed_after_degraded_health_and_503": true,
+    "genuine_hardening_behavior_observed": true,
+    "full_end_to_end_security_approved": false,
+    "general_behavioral_equivalence": "NOT_CLAIMED_INTENTIONAL_BEHAVIOR_CHANGE"
+  },
+  "limitations": [
+    "One upstream real hardening commit from one author and one codebase",
+    "No upstream model artifact available; both processes intentionally test absent model",
+    "The two versions are intentionally not equivalent on this failure path",
+    "No proof for normal inference, authentication, threshold validation or unseen attack traffic",
+    "Does not approve security baseline or claim a new formal verification algorithm",
+    "Observed behavior depends on local pinned Python and installed library versions",
+    "Literature remains frozen"
+  ]
+}

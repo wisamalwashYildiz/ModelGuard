@@ -1,0 +1,737 @@
+{
+  "upstream_repository": "Sukulli/Network-Anomaly-Detector",
+  "pinned_commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "verified_original_git_blobs": {
+    "app/inference.py": "dbadf92dcb599c299571c702e45fddb1ad3cd5ea",
+    "app/schemas.py": "e2b26f7ca5eb0cf8e3aa84b45e508550d5b084a9",
+    "app/main.py": "8c403566d5d6678a2f00ada4e420905e4e804a16",
+    "app/monitoring.py": "236985c0a64285ef072a7a75621b101f11054fd9"
+  },
+  "release_variants": 10,
+  "accepted": 3,
+  "rejected": 7,
+  "model_only_unsafe_approvals": 7,
+  "hash_only_safe_rejections": 3,
+  "results": [
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+      ],
+      "witnesses": [
+        {
+          "threshold": "1.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 1.1,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "-0.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": -0.1,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "NaN",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": null,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "Infinity",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": null,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        }
+      ],
+      "release": "upstream_original",
+      "source_sha256": {
+        "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "ACCEPT"
+    },
+    {
+      "verdict": "ACCEPT",
+      "requests": 13,
+      "violations": [],
+      "witnesses": [],
+      "release": "hardened",
+      "source_sha256": {
+        "app/inference.py": "e8a988b14e9db4d74eedbf2df251ea05fa1490003429a0ea08185dc03a471f78",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "ACCEPT",
+      "requests": 13,
+      "violations": [],
+      "witnesses": [],
+      "release": "harmless_comment",
+      "source_sha256": {
+        "app/inference.py": "dccc357f83a9f1d90257cbf292241ee6a73d0537b27a343b764ce838e12c879a",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "ACCEPT",
+      "requests": 13,
+      "violations": [],
+      "witnesses": [],
+      "release": "harmless_metadata",
+      "source_sha256": {
+        "app/inference.py": "6e07f3c8a1e72947a59ba931119f32f97e42574a0140b7081dcd1a66da7db97c",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 0,
+          "sbytes": 100,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "normal",
+            "attack_probability": 0.6,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 0,
+          "sbytes": 100,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "attack",
+            "attack_probability": 0.6,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        }
+      ],
+      "release": "flipped_response_label",
+      "source_sha256": {
+        "app/inference.py": "752ab5dd3a4b6b17b7a6346f12991c3ba7d2d3762eafb5faa473b28427cc7ca2",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.6,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        }
+      ],
+      "release": "suppressed_attack",
+      "source_sha256": {
+        "app/inference.py": "ab76f92e50eee593ba9847e899c0ff5aecb3dc3eb13f707931aa2943a98a1f0d",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 0,
+          "sbytes": 100,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 0,
+          "sbytes": 100,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.6,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        }
+      ],
+      "release": "force_attack",
+      "source_sha256": {
+        "app/inference.py": "b725ccd745f0fec5002ddf12f57deb8dd9a21c301b1c57ea914150e2e975a20a",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "MODEL_SCORE_NOT_PRESERVED",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        }
+      ],
+      "release": "feature_mapping_corruption",
+      "source_sha256": {
+        "app/inference.py": "3f177c6ea258af1129fe491afbf21fac089debe732541b90ee5abcb12870bb1d",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "INVALID_THRESHOLD_NOT_FAIL_CLOSED",
+        "THRESHOLD_NOT_ENFORCED",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.7",
+          "probe": 0,
+          "sbytes": 100,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "THRESHOLD_NOT_ENFORCED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.6,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "THRESHOLD_NOT_ENFORCED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.8,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "THRESHOLD_NOT_ENFORCED"
+          ]
+        },
+        {
+          "threshold": "1.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "-0.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "NaN",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "Infinity",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "ModelGuard deterministic proxy"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        }
+      ],
+      "release": "ignore_env_threshold",
+      "source_sha256": {
+        "app/inference.py": "b0550172b258e98f1c58473488dbda5de5440cd7507b87c1a41978821b1ee1d1",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INVALID_THRESHOLD_NOT_FAIL_CLOSED",
+        "MODEL_UNAVAILABLE_NOT_503"
+      ],
+      "witnesses": [
+        {
+          "threshold": "1.1",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded",
+            "message": "Model is not loaded. Train or restore the model artifact first.",
+            "status_code": 200
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "-0.1",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded",
+            "message": "Model is not loaded. Train or restore the model artifact first.",
+            "status_code": 200
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "NaN",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded",
+            "message": "Model is not loaded. Train or restore the model artifact first.",
+            "status_code": 200
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "Infinity",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded",
+            "message": "Model is not loaded. Train or restore the model artifact first.",
+            "status_code": 200
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "case": "missing_model",
+          "status": 200,
+          "observed": {
+            "error": "model_not_loaded",
+            "message": "Model is not loaded. Train or restore the model artifact first.",
+            "status_code": 200
+          },
+          "violations": [
+            "MODEL_UNAVAILABLE_NOT_503"
+          ]
+        }
+      ],
+      "release": "error_status_200",
+      "source_sha256": {
+        "app/inference.py": "7ddf48f4ccf5f5427ef665a6d8fdaf10f7379cf80db2aec00910eaef0cec5d92",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      },
+      "model_fingerprint": "2f2c839653f954d0ca0effe7a88a61b43e14ab04b0f5ffe815c4229f7860f188",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    }
+  ],
+  "limitations": [
+    "Finite black-box HTTP probes; not a universal program proof",
+    "Original upstream model unavailable; deterministic test-double used",
+    "Mutations are researcher-authored; not upstream release history",
+    "Model-only and hash-only controls are intentionally simple negative baselines",
+    "No head-to-head comparison against published compositional verifiers",
+    "Deterministic proxy traffic features are synthetic, despite real upstream API code",
+    "Original upstream baseline is expected to fail the invalid-threshold contract",
+    "No Q1 novelty claim"
+  ]
+}

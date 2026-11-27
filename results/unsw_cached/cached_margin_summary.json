@@ -1,0 +1,33 @@
+{
+  "dataset": "UNSW-NB15 official CSV train/test partitions",
+  "train_rows": 175341,
+  "test_rows": 82332,
+  "feature_count": 39,
+  "updates": 30,
+  "model": "numeric-only StandardScaler + LogisticRegression",
+  "cache_sha256": "d0ae672fe7708d85a4c9bfafc1803041178e5d91a50cab4ec326ee451c636ee2",
+  "methods": {
+    "optimized_full": {
+      "total_elapsed_ms": 15.351,
+      "rescored_rows": 2469960,
+      "errors_vs_optimized_full": 0
+    },
+    "cached_global": {
+      "total_elapsed_ms": 90.817,
+      "rescored_rows": 739002,
+      "errors_vs_optimized_full": 0
+    },
+    "sparse_exact_delta": {
+      "total_elapsed_ms": 198.685,
+      "rescored_rows": 0,
+      "errors_vs_optimized_full": 0
+    }
+  },
+  "limitations": [
+    "in-process warm-cache timing, no uncertainty intervals",
+    "fixed test rows, no out-of-distribution guarantees",
+    "coefficient perturbations are controlled, not real software releases",
+    "sparse delta still evaluates linear contributions for all reference rows",
+    "these are classical linear algebra and interval bounds, not original theory"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "origin": "synthetic CI fixture",
+  "test_rows": 2500,
+  "features": 12,
+  "release_scenarios": 12,
+  "absolute_contract": {
+    "min_recall": 0.6,
+    "max_fpr": 0.4
+  },
+  "baseline_absolute_verdict": "ACCEPT",
+  "baseline_absolute_reason": "EMPIRICAL_CONTRACT_MET",
+  "baseline_metrics": {
+    "recall": 0.8187650360866079,
+    "fpr": 0.16839584996009577
+  },
+  "relative_contract": {
+    "max_recall_drop": 0.03,
+    "max_fpr_increase": 0.03
+  },
+  "relative_rejected": 8,
+  "relative_passed": 4,
+  "unchanged_relative_verdict": "PASS_RELATIVE_NONREGRESSION",
+  "negative_control_unsafe_approvals": 8,
+  "limitations": [
+    "No guarantee on unseen network traffic",
+    "Baseline-relative PASS does not imply absolute security",
+    "Regressions use fixed test set and declared 3 percentage-point tolerances",
+    "All release mutations simulated, not deployed code",
+    "Model-only control is intentionally incomplete, not a published systems verifier",
+    "No credible Q1 originality finding yet"
+  ]
+}

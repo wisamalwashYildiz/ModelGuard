@@ -1,0 +1,64 @@
+{
+  "seed": 1701,
+  "audit_cases_per_class": 200,
+  "confidence": 0.95,
+  "data_source": "illustrative independent synthetic scores",
+  "model_candidates_actually_trained": 1,
+  "candidate_family_size_interpretation": "hypothetical upper bound on predeclared candidate family size; candidates must not be trained/changed using audit data",
+  "validity_limits": [
+    "no adaptive training on audit data",
+    "no open-ended model search",
+    "no post-deployment shift",
+    "no claim of novelty or true-world IDS performance"
+  ],
+  "rows": [
+    {
+      "predeclared_candidate_count": 1,
+      "epsilon_benign": 0.10466645397014604,
+      "epsilon_attack": 0.10466645397014604,
+      "lower_attack_recall": 0.8953335460298539,
+      "upper_false_positive_rate": 0.10466645397014604,
+      "verdict": "CERTIFIED_ON_IID_ASSUMPTIONS"
+    },
+    {
+      "predeclared_candidate_count": 2,
+      "epsilon_benign": 0.11264073214465789,
+      "epsilon_attack": 0.11264073214465789,
+      "lower_attack_recall": 0.8873592678553421,
+      "upper_false_positive_rate": 0.11264073214465789,
+      "verdict": "CERTIFIED_ON_IID_ASSUMPTIONS"
+    },
+    {
+      "predeclared_candidate_count": 10,
+      "epsilon_benign": 0.12927308041185456,
+      "epsilon_attack": 0.12927308041185456,
+      "lower_attack_recall": 0.8707269195881454,
+      "upper_false_positive_rate": 0.12927308041185456,
+      "verdict": "CERTIFIED_ON_IID_ASSUMPTIONS"
+    },
+    {
+      "predeclared_candidate_count": 100,
+      "epsilon_benign": 0.1498932688670673,
+      "epsilon_attack": 0.1498932688670673,
+      "lower_attack_recall": 0.8501067311329327,
+      "upper_false_positive_rate": 0.1498932688670673,
+      "verdict": "CERTIFIED_ON_IID_ASSUMPTIONS"
+    },
+    {
+      "predeclared_candidate_count": 1000,
+      "epsilon_benign": 0.1680013535187739,
+      "epsilon_attack": 0.1680013535187739,
+      "lower_attack_recall": 0.8319986464812261,
+      "upper_false_positive_rate": 0.1680013535187739,
+      "verdict": "NOT_CERTIFIED"
+    },
+    {
+      "predeclared_candidate_count": 10000,
+      "epsilon_benign": 0.1843391372352197,
+      "epsilon_attack": 0.1843391372352197,
+      "lower_attack_recall": 0.8156608627647803,
+      "upper_false_positive_rate": 0.1843391372352197,
+      "verdict": "NOT_CERTIFIED"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "seed": 1701,
+  "scenarios": [
+    {
+      "per_class_n": 50,
+      "verdict": "ACCEPT",
+      "reason": "anchor-set security metrics",
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 50,
+      "fp": 0,
+      "attack_cases": 50,
+      "benign_cases": 50,
+      "audit_verdict": "NOT_CERTIFIED",
+      "confidence": 0.95,
+      "candidate_models": 1,
+      "lower_attack_recall": 0.7906670920597079,
+      "upper_false_positive_rate": 0.20933290794029208,
+      "epsilon_attack": 0.20933290794029208,
+      "epsilon_benign": 0.20933290794029208,
+      "assumptions": "IID class-conditional audit samples and correct labels; candidate models and transformations fixed independently of audit data; valid only for the predeclared finite candidate family; deployment distribution stationary",
+      "certified_threshold_intervals": []
+    },
+    {
+      "per_class_n": 200,
+      "verdict": "ACCEPT",
+      "reason": "anchor-set security metrics",
+      "attack_recall": 1.0,
+      "false_positive_rate": 0.0,
+      "tp": 200,
+      "fp": 0,
+      "attack_cases": 200,
+      "benign_cases": 200,
+      "audit_verdict": "CERTIFIED_ON_IID_ASSUMPTIONS",
+      "confidence": 0.95,
+      "candidate_models": 1,
+      "lower_attack_recall": 0.8953335460298539,
+      "upper_false_positive_rate": 0.10466645397014604,
+      "epsilon_attack": 0.10466645397014604,
+      "epsilon_benign": 0.10466645397014604,
+      "assumptions": "IID class-conditional audit samples and correct labels; candidate models and transformations fixed independently of audit data; valid only for the predeclared finite candidate family; deployment distribution stationary",
+      "certified_threshold_intervals": [
+        [
+          0.25725611153260064,
+          0.7764583348735653
+        ]
+      ]
+    },
+    {
+      "per_class_n": 1000,
+      "verdict": "ACCEPT",
+      "reason": "anchor-set security metrics",
+      "attack_recall": 0.999,
+      "false_positive_rate": 0.001,
+      "tp": 999,
+      "fp": 1,
+      "attack_cases": 1000,
+      "benign_cases": 1000,
+      "audit_verdict": "CERTIFIED_ON_IID_ASSUMPTIONS",
+      "confidence": 0.95,
+      "candidate_models": 1,
+      "lower_attack_recall": 0.9521917387917801,
+      "upper_false_positive_rate": 0.04780826120821986,
+      "epsilon_attack": 0.04680826120821986,
+      "epsilon_benign": 0.04680826120821986,
+      "assumptions": "IID class-conditional audit samples and correct labels; candidate models and transformations fixed independently of audit data; valid only for the predeclared finite candidate family; deployment distribution stationary",
+      "certified_threshold_intervals": [
+        [
+          0.17278745942569732,
+          0.8343589696458952
+        ]
+      ]
+    },
+    {
+      "per_class_n": 5000,
+      "verdict": "ACCEPT",
+      "reason": "anchor-set security metrics",
+      "attack_recall": 0.9996,
+      "false_positive_rate": 0.0006,
+      "tp": 4998,
+      "fp": 3,
+      "attack_cases": 5000,
+      "benign_cases": 5000,
+      "audit_verdict": "CERTIFIED_ON_IID_ASSUMPTIONS",
+      "confidence": 0.95,
+      "candidate_models": 1,
+      "lower_attack_recall": 0.9786667092059709,
+      "upper_false_positive_rate": 0.021533290794029207,
+      "epsilon_attack": 0.020933290794029207,
+      "epsilon_benign": 0.020933290794029207,
+      "assumptions": "IID class-conditional audit samples and correct labels; candidate models and transformations fixed independently of audit data; valid only for the predeclared finite candidate family; deployment distribution stationary",
+      "certified_threshold_intervals": [
+        [
+          0.15494351118837865,
+          0.8409243831380684
+        ]
+      ]
+    }
+  ]
+}

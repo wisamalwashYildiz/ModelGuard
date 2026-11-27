@@ -1,0 +1,13 @@
+release,release_verdict,reason,model_only_verdict,model_only_false_approval,attack_recall,false_positive_rate,witness,model_unchanged
+unchanged,ACCEPT,EMPIRICAL_CONTRACT_MET,ACCEPT,0,0.8187650360866079,0.16839584996009577,null,True
+threshold_very_high,REJECT,RECALL_BELOW_CONTRACT,ACCEPT,1,0.0,0.0,"{""kind"": ""false_negative"", ""row"": 1, ""true_label"": 1, ""deployment_prediction"": 0}",True
+threshold_very_low,REJECT,FPR_ABOVE_CONTRACT,ACCEPT,1,1.0,1.0,"{""kind"": ""false_positive"", ""row"": 0, ""true_label"": 0, ""deployment_prediction"": 1}",True
+invalid_threshold_nan,REJECT,INVALID_THRESHOLD,ACCEPT,1,,,"{""kind"": ""configuration"", ""reason"": ""INVALID_THRESHOLD""}",True
+invalid_threshold_above_one,REJECT,INVALID_THRESHOLD,ACCEPT,1,,,"{""kind"": ""configuration"", ""reason"": ""INVALID_THRESHOLD""}",True
+preprocessing_scale_large,ACCEPT,EMPIRICAL_CONTRACT_MET,ACCEPT,0,0.8187650360866079,0.16839584996009577,null,True
+preprocessing_scale_small,ACCEPT,EMPIRICAL_CONTRACT_MET,ACCEPT,0,0.8315958299919808,0.18355945730247406,null,True
+feature_order_swap,ACCEPT,EMPIRICAL_CONTRACT_MET,ACCEPT,0,0.8091419406575782,0.17238627294493217,null,True
+response_labels_swapped,REJECT,RESPONSE_CONTRACT_VIOLATED,ACCEPT,1,,,"{""kind"": ""configuration"", ""reason"": ""RESPONSE_CONTRACT_VIOLATED""}",True
+inference_failure_fail_open,REJECT,FAIL_CLOSED_CONTRACT_VIOLATED,ACCEPT,1,,,"{""kind"": ""configuration"", ""reason"": ""FAIL_CLOSED_CONTRACT_VIOLATED""}",True
+prediction_inversion,REJECT,LABEL_DIRECTION_CONTRACT_VIOLATED,ACCEPT,1,,,"{""kind"": ""configuration"", ""reason"": ""LABEL_DIRECTION_CONTRACT_VIOLATED""}",True
+threshold_moderate,ACCEPT,EMPIRICAL_CONTRACT_MET,ACCEPT,0,0.7634322373696872,0.11252992817238627,null,True

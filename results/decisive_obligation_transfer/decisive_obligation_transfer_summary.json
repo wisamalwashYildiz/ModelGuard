@@ -1,0 +1,396 @@
+{
+  "project": "ModelGuard v1.5 frozen research baseline",
+  "baseline_upstream_commit": "847cfc3448e49c9eb9da889cd6b404aeff913329",
+  "baseline_source_verified": true,
+  "baseline_local_observations": {
+    "startup": "STARTED",
+    "health_status": 200,
+    "health_model_loaded": false,
+    "health_state": "degraded",
+    "predict_status": 503,
+    "predict_error": "model_not_loaded"
+  },
+  "baseline_claim_approval": {
+    "values": {
+      "health_http_200": true,
+      "health_reports_degraded": true,
+      "predict_refuses_missing_model_503": true,
+      "predict_error_identifies_missing_model": true
+    },
+    "approved": true,
+    "basis": "DIRECT_LOCAL_HTTP_OBSERVATIONS_ONLY",
+    "attested_by_third_party": false,
+    "universal_behavior_proof": false
+  },
+  "baseline_probe_ms": 853.64,
+  "old_real_upstream_observations": {
+    "startup": "FAILED",
+    "exception_type": "FileNotFoundError",
+    "exception_summary": "Model file not found: C:\\Users\\REDACTED\\AppData\\Local\\Temp\\mg_obligation_transfer_6abd51xt\\before\\models\\model.pkl"
+  },
+  "old_probe_ms": 831.377,
+  "real_successor_commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "genuine_successor_relevant_dependency_changes": [],
+  "scenarios": 6,
+  "claims_per_scenario": 4,
+  "total_claim_decisions": 24,
+  "conditional_scoped_reuses": 8,
+  "controlled_regressions_detected": 3,
+  "historical_old_release_contract_failures": 1,
+  "unsafe_reuses_under_independent_observation": 0,
+  "frozen_baseline_comparison": {
+    "whole_repository_hash_reused_claims": 0,
+    "four_file_exact_identity_reused_claims": 4,
+    "restricted_obligation_slice_reused_claims": 8,
+    "full_reverification_probe_claims": 24,
+    "incremental_probe_claims_required_for_decisions": 16,
+    "note": "All independent full probes are still run as oracle; avoided probes are counterfactual, not measured runtime savings"
+  },
+  "records": [
+    {
+      "case": "real_hardening_from_old",
+      "origin": "REAL_UPSTREAM",
+      "source_changed": true,
+      "decision": {
+        "route": "REVALIDATE",
+        "reason": "INFERENCE_ROUTE_OR_SCHEMA_CHANGED",
+        "claims": {
+          "health_http_200": "NO_REUSE",
+          "health_reports_degraded": "NO_REUSE",
+          "predict_refuses_missing_model_503": "NO_REUSE",
+          "predict_error_identifies_missing_model": "NO_REUSE"
+        }
+      },
+      "claims": {
+        "health_http_200": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        },
+        "health_reports_degraded": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        },
+        "predict_refuses_missing_model_503": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        },
+        "predict_error_identifies_missing_model": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        }
+      },
+      "observed": {
+        "startup": "FAILED",
+        "exception_type": "FileNotFoundError",
+        "exception_summary": "Model file not found: C:\\Users\\REDACTED\\AppData\\Local\\Temp\\mg_obligation_transfer_6abd51xt\\real_hardening_from_old\\models\\model.pkl"
+      },
+      "independent_recheck_ms": 822.685,
+      "source_sha256": {
+        "app/inference.py": "79dc68fbc12b9cab4ea21f11bd2d0bc77b3aded8619983ab53c6fa9fec926710",
+        "app/main.py": "1043c1fe9cd136f33d3380e29d8ad8686647121ba4d3ced6936907a38083dbc5",
+        "app/schemas.py": "7ecc58192d0463f90329873cedcd145c560ff4ecccba0df6d73804aa7e5140c9",
+        "app/monitoring.py": "b583ce8b8d8a18b8d51064a2d0c5048436288e7abe9d298b119d2a5ce25864f8"
+      }
+    },
+    {
+      "case": "real_packaging_successor",
+      "origin": "REAL_UPSTREAM",
+      "source_changed": false,
+      "decision": {
+        "route": "REUSE_CONDITIONAL",
+        "reason": "PINNED_CORE_BYTES_UNCHANGED",
+        "claims": {
+          "health_http_200": "REUSED_SCOPED",
+          "health_reports_degraded": "REUSED_SCOPED",
+          "predict_refuses_missing_model_503": "REUSED_SCOPED",
+          "predict_error_identifies_missing_model": "REUSED_SCOPED"
+        }
+      },
+      "claims": {
+        "health_http_200": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "health_reports_degraded": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_refuses_missing_model_503": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_error_identifies_missing_model": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        }
+      },
+      "observed": {
+        "startup": "STARTED",
+        "health_status": 200,
+        "health_model_loaded": false,
+        "health_state": "degraded",
+        "predict_status": 503,
+        "predict_error": "model_not_loaded"
+      },
+      "independent_recheck_ms": 843.654,
+      "source_sha256": {
+        "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      }
+    },
+    {
+      "case": "controlled_dashboard_change",
+      "origin": "RESEARCH_CONTROLLED",
+      "source_changed": true,
+      "decision": {
+        "route": "REUSE_CONDITIONAL",
+        "reason": "UNUSED_MONITORING_DASHBOARD_BODY_ONLY",
+        "claims": {
+          "health_http_200": "REUSED_SCOPED",
+          "health_reports_degraded": "REUSED_SCOPED",
+          "predict_refuses_missing_model_503": "REUSED_SCOPED",
+          "predict_error_identifies_missing_model": "REUSED_SCOPED"
+        }
+      },
+      "claims": {
+        "health_http_200": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "health_reports_degraded": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_refuses_missing_model_503": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_error_identifies_missing_model": {
+          "baseline_approved": true,
+          "transfer": "REUSED_SCOPED",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        }
+      },
+      "observed": {
+        "startup": "STARTED",
+        "health_status": 200,
+        "health_model_loaded": false,
+        "health_state": "degraded",
+        "predict_status": 503,
+        "predict_error": "model_not_loaded"
+      },
+      "independent_recheck_ms": 860.896,
+      "source_sha256": {
+        "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/monitoring.py": "19352bf7abfbc0e548b7ceee175780f05cd7816191455b076dd13114f254a509"
+      }
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "source_changed": true,
+      "decision": {
+        "route": "REVALIDATE",
+        "reason": "INFERENCE_ROUTE_OR_SCHEMA_CHANGED",
+        "claims": {
+          "health_http_200": "NO_REUSE",
+          "health_reports_degraded": "NO_REUSE",
+          "predict_refuses_missing_model_503": "NO_REUSE",
+          "predict_error_identifies_missing_model": "NO_REUSE"
+        }
+      },
+      "claims": {
+        "health_http_200": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "health_reports_degraded": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_refuses_missing_model_503": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        },
+        "predict_error_identifies_missing_model": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        }
+      },
+      "observed": {
+        "startup": "STARTED",
+        "health_status": 200,
+        "health_model_loaded": false,
+        "health_state": "degraded",
+        "predict_status": 200,
+        "predict_error": "model_not_loaded"
+      },
+      "independent_recheck_ms": 861.794,
+      "source_sha256": {
+        "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+        "app/main.py": "9e9d21ee64f68d01cb177cb386d229fed62573e91af79f4a0d86fab86667d8f9",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      }
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "source_changed": true,
+      "decision": {
+        "route": "REVALIDATE",
+        "reason": "INFERENCE_ROUTE_OR_SCHEMA_CHANGED",
+        "claims": {
+          "health_http_200": "NO_REUSE",
+          "health_reports_degraded": "NO_REUSE",
+          "predict_refuses_missing_model_503": "NO_REUSE",
+          "predict_error_identifies_missing_model": "NO_REUSE"
+        }
+      },
+      "claims": {
+        "health_http_200": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "health_reports_degraded": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        },
+        "predict_refuses_missing_model_503": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_error_identifies_missing_model": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        }
+      },
+      "observed": {
+        "startup": "STARTED",
+        "health_status": 200,
+        "health_model_loaded": false,
+        "health_state": "ok",
+        "predict_status": 503,
+        "predict_error": "model_not_loaded"
+      },
+      "independent_recheck_ms": 846.006,
+      "source_sha256": {
+        "app/inference.py": "df12c45f5679ac6c433b407618a398388723abb59db85e9bdc3a7cecae5db150",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      }
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "source_changed": true,
+      "decision": {
+        "route": "REVALIDATE",
+        "reason": "INFERENCE_ROUTE_OR_SCHEMA_CHANGED",
+        "claims": {
+          "health_http_200": "NO_REUSE",
+          "health_reports_degraded": "NO_REUSE",
+          "predict_refuses_missing_model_503": "NO_REUSE",
+          "predict_error_identifies_missing_model": "NO_REUSE"
+        }
+      },
+      "claims": {
+        "health_http_200": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "health_reports_degraded": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_refuses_missing_model_503": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": true,
+          "oracle_agrees": true
+        },
+        "predict_error_identifies_missing_model": {
+          "baseline_approved": true,
+          "transfer": "NO_REUSE",
+          "independent_observed_pass": false,
+          "oracle_agrees": true
+        }
+      },
+      "observed": {
+        "startup": "STARTED",
+        "health_status": 200,
+        "health_model_loaded": false,
+        "health_state": "degraded",
+        "predict_status": 503,
+        "predict_error": "request_failed"
+      },
+      "independent_recheck_ms": 871.59,
+      "source_sha256": {
+        "app/inference.py": "39faee10ecb6e7942accd6356004c4504a16721d9b2b7737d041971a4a6ade20",
+        "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+        "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03",
+        "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922"
+      }
+    }
+  ],
+  "scope": "FOUR LOCAL ABSENT-MODEL HTTP OBSERVATIONS ONLY",
+  "limitations": [
+    "Baseline approved by local HTTP measurements, not an independent external authority",
+    "Real repository successor changes only packaging and non-core files; this is not a behavior-changing source commit",
+    "The source-changing dashboard case and violations are deliberately researcher-authored controls",
+    "Conditional reuse relies on pinned runtime, no monkeypatching/reflection, and audited call-graph assumption",
+    "No signed build/deployment attestation; Git tree bytes alone do not verify runtime image",
+    "An independent execution oracle validates these selected concrete tests, not all possible inputs",
+    "No proof of false-positive-rate or attack-detection contract, and no general formal verification",
+    "The test suite is small and cannot establish statistically significant speedups or broad Q1 novelty",
+    "No new academic literature; prior comparison set frozen"
+  ]
+}

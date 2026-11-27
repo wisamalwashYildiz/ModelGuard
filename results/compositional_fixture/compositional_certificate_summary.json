@@ -1,0 +1,531 @@
+{
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "source_blobs": {
+    "fixture": "local_pinned_shape"
+  },
+  "variants": 20,
+  "compositional_certified": 9,
+  "semantic_certified": 6,
+  "syntactic_certified": 3,
+  "counterexamples": 5,
+  "review_required": 6,
+  "results": [
+    {
+      "release": "upstream_original",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE"
+    },
+    {
+      "release": "hardened",
+      "syntactic": "CERTIFIED_RELATIVE",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "DIRECT_DUMP",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "harmless_comment",
+      "syntactic": "CERTIFIED_RELATIVE",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "DIRECT_DUMP",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "3d3fc7386c2c6d9980fee6bfed10ceddb0deb4e2f4d87a2dd32ea11bda12f0ba",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "harmless_metadata",
+      "syntactic": "CERTIFIED_RELATIVE",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "DIRECT_DUMP",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "e2046bf24648cd5c78cb5e89d18e0c313ddade8903c2668b8b5e1c145fb7c7f2",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "flipped_response_label",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "witness": {
+        "attack_probability": 0.25,
+        "threshold": 0.75,
+        "reference": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "attack"
+        }
+      }
+    },
+    {
+      "release": "suppressed_attack",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "witness": {
+        "attack_probability": 0.5,
+        "threshold": 0.5,
+        "reference": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        }
+      }
+    },
+    {
+      "release": "force_attack",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "witness": {
+        "attack_probability": 0.25,
+        "threshold": 0.75,
+        "reference": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        },
+        "candidate": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        }
+      }
+    },
+    {
+      "release": "feature_mapping_corruption",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE"
+    },
+    {
+      "release": "ignore_env_threshold",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE"
+    },
+    {
+      "release": "error_status_200",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE"
+    },
+    {
+      "release": "equivalent_ternary",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "DIRECT_DUMP",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "5c687c5e853f97b78f51233ae1201dc6b98857254b2c9aeb88247fa2444b3c83",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "equivalent_complement",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "DIRECT_DUMP",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "29223f1ccbcaf8287dd4dfc6468ce596e44bd7e5fef860a8cff68ebdc26bb476",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "equivalent_boundary",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "CERTIFIED_SEMANTIC_RELATIVE",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "DIRECT_DUMP",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "d80f4988bf746bd5163f1949dca4f97376b0b2aa035e907d760b2a5ece709489",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "strict_greater_bug",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "COUNTEREXAMPLE",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "witness": {
+        "attack_probability": 0.5,
+        "threshold": 0.5,
+        "reference": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        }
+      }
+    },
+    {
+      "release": "feature_dict_unpack",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "SHALLOW_DICT_UNPACK",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "bc7b2d3e237354219e09d4575fa9ac62be3ba9d07675c1b73028cb3223ed473a",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "feature_dict_copy",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "SHALLOW_DICT_COPY",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "fb75bb9678ea02730dc666e20e014813e7236380e7034ed16ed6603ba5165195",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "feature_and_decision_rewrite",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+      "reason": "FEATURE_VALUE_PRESERVATION_AND_DECISION_ORDERING_EQUIVALENCE",
+      "feature_reference": "DIRECT_DUMP",
+      "feature_candidate": "SHALLOW_DICT_UNPACK",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "verified_components": [
+        "feature_mapping",
+        "prediction",
+        "response_label"
+      ],
+      "sealed_dependencies": [
+        "threshold_validation",
+        "model_call",
+        "feature_schema",
+        "http_route",
+        "error_status",
+        "monitoring",
+        "remaining_source"
+      ],
+      "reference_source_digest": "b304f83487e271f9095c97b58fe24095751eef29d6a518a5a2bbe5a376065829",
+      "candidate_source_digest": "5ff2376c1cd6efa7ffab3c213654fd7dc4637af2ca77807d59ac892349f97019",
+      "scope": "Relative application output equivalence for supported pure rewrites and pinned source/dependencies; no general Python or unseen-traffic proof",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "feature_and_boundary_bug",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_OR_LABEL_CHANGED",
+      "witness": {
+        "attack_probability": 0.5,
+        "threshold": 0.5,
+        "reference": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        }
+      }
+    },
+    {
+      "release": "feature_wrong_key",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNPROVEN_DEPENDENCY_OR_COMPONENT_CHANGE"
+    },
+    {
+      "release": "feature_substitute_value",
+      "syntactic": "REVIEW_REQUIRED",
+      "semantic": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "UNSUPPORTED_COMPONENT_SOURCE",
+      "detail": "Unrecognized or potentially mutating feature mapping"
+    }
+  ],
+  "limitations": [
+    "Research-authored release changes; not real upstream commit history",
+    "Feature rewrites assume model_dump returns a plain dict and preserved model input values",
+    "No guarantee for allocation failure, object identity observation, reflection, or monkey patching",
+    "Threshold validation, HTTP routing, errors, model call, and schema remain sealed",
+    "Finite-real score orderings only; no nonfinite score guarantee",
+    "No evidence this approach is original relative to all existing research",
+    "No new literature included: frozen review policy"
+  ]
+}

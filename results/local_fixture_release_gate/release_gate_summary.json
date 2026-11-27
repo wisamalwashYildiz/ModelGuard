@@ -1,0 +1,716 @@
+{
+  "upstream_repository": "Sukulli/Network-Anomaly-Detector",
+  "pinned_commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "verified_original_git_blobs": {
+    "test_fixture": "not real upstream"
+  },
+  "release_variants": 10,
+  "accepted": 3,
+  "rejected": 7,
+  "model_only_unsafe_approvals": 7,
+  "hash_only_safe_rejections": 3,
+  "results": [
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+      ],
+      "witnesses": [
+        {
+          "threshold": "1.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 1.1,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "-0.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": -0.1,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "NaN",
+          "status": 500,
+          "loaded": true,
+          "observed": {
+            "non_json_response": "Internal Server Error"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "Infinity",
+          "status": 500,
+          "loaded": true,
+          "observed": {
+            "non_json_response": "Internal Server Error"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        }
+      ],
+      "release": "upstream_original",
+      "source_sha256": {
+        "app/inference.py": "9f35959a71e5a0c98c247a9fd26ae2a0bb5358eb9d6450e0f4b57f12c0ee3875",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "ACCEPT"
+    },
+    {
+      "verdict": "ACCEPT",
+      "requests": 13,
+      "violations": [],
+      "witnesses": [],
+      "release": "hardened",
+      "source_sha256": {
+        "app/inference.py": "d8c3abf8954e80e15b483c019977728fbfa638ecb89ebc82a95380431fc9a669",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "ACCEPT",
+      "requests": 13,
+      "violations": [],
+      "witnesses": [],
+      "release": "harmless_comment",
+      "source_sha256": {
+        "app/inference.py": "559a0cb3b6d74227e97d86ecc69ef381445448576366aecc55f1b9f89ffa627d",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "ACCEPT",
+      "requests": 13,
+      "violations": [],
+      "witnesses": [],
+      "release": "harmless_metadata",
+      "source_sha256": {
+        "app/inference.py": "1882ae877313e3e86dd4c1ea4782d7d228e92e3c90a38b9c8e738046c7520819",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 0,
+          "sbytes": 100.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "normal",
+            "attack_probability": 0.6,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 0,
+          "sbytes": 100.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "attack",
+            "attack_probability": 0.6,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        }
+      ],
+      "release": "flipped_response_label",
+      "source_sha256": {
+        "app/inference.py": "ecd7cc0f9af08d9ac922f97b17b2659c6804762873f7753f7398cbcec4ba759b",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.6,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.8,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        }
+      ],
+      "release": "suppressed_attack",
+      "source_sha256": {
+        "app/inference.py": "444481bcfadba1d8ebc1b6c78cbf96e0d691c632f735d29f71f668e34723bdb1",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 0,
+          "sbytes": 100.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 0,
+          "sbytes": 100.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.6,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL"
+          ]
+        }
+      ],
+      "release": "force_attack",
+      "source_sha256": {
+        "app/inference.py": "8e4bcb407be2b11d95d90587480dd5d7f0e5f9d8003115f46d484f2faab749a5",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "MODEL_SCORE_NOT_PRESERVED",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.55",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        },
+        {
+          "threshold": "0.55",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.7,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "MODEL_SCORE_NOT_PRESERVED"
+          ]
+        }
+      ],
+      "release": "feature_mapping_corruption",
+      "source_sha256": {
+        "app/inference.py": "b9a413e74b7bb1b1de8e748d874ff223f64e1418f44bf22e89ca5ad9d9ca48a6",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INCONSISTENT_PREDICTION_LABEL",
+        "INVALID_THRESHOLD_NOT_FAIL_CLOSED",
+        "THRESHOLD_NOT_ENFORCED",
+        "WRONG_ATTACK_DECISION"
+      ],
+      "witnesses": [
+        {
+          "threshold": "0.7",
+          "probe": 0,
+          "sbytes": 100.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "THRESHOLD_NOT_ENFORCED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 1,
+          "sbytes": 500.0,
+          "expected_prediction": 0,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.6,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "WRONG_ATTACK_DECISION",
+            "INCONSISTENT_PREDICTION_LABEL",
+            "THRESHOLD_NOT_ENFORCED"
+          ]
+        },
+        {
+          "threshold": "0.7",
+          "probe": 2,
+          "sbytes": 900.0,
+          "expected_prediction": 1,
+          "status": 200,
+          "observed": {
+            "prediction": 1,
+            "prediction_label": "attack",
+            "attack_probability": 0.8,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "THRESHOLD_NOT_ENFORCED"
+          ]
+        },
+        {
+          "threshold": "1.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "-0.1",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "NaN",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "Infinity",
+          "status": 200,
+          "loaded": true,
+          "observed": {
+            "prediction": 0,
+            "prediction_label": "normal",
+            "attack_probability": 0.2,
+            "threshold": 0.55,
+            "model_name": "probe"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        }
+      ],
+      "release": "ignore_env_threshold",
+      "source_sha256": {
+        "app/inference.py": "1b98611c2fa193f905718df3d039fd32e9a93c059533ed507d42abeec280cf99",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    },
+    {
+      "verdict": "REJECT",
+      "requests": 13,
+      "violations": [
+        "INVALID_THRESHOLD_NOT_FAIL_CLOSED",
+        "MODEL_UNAVAILABLE_NOT_503"
+      ],
+      "witnesses": [
+        {
+          "threshold": "1.1",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "-0.1",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "NaN",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "threshold": "Infinity",
+          "status": 200,
+          "loaded": false,
+          "observed": {
+            "error": "model_not_loaded"
+          },
+          "violations": [
+            "INVALID_THRESHOLD_NOT_FAIL_CLOSED"
+          ]
+        },
+        {
+          "case": "missing_model",
+          "status": 200,
+          "observed": {
+            "error": "model_not_loaded"
+          },
+          "violations": [
+            "MODEL_UNAVAILABLE_NOT_503"
+          ]
+        }
+      ],
+      "release": "error_status_200",
+      "source_sha256": {
+        "app/inference.py": "06c8e3325d255cecad27f031df9c055c854fbfb7e813f469261c7ac4d24ecee0",
+        "app/schemas.py": "0516596fc473507e6288148a944b8d6a4e8d105523bf483b924d049963ccd03f",
+        "app/main.py": "f61f49780d4432b29ec12fa300f23e4ebfb8ef5be3959d59d0748bc176ab5aa8",
+        "app/monitoring.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "model_fingerprint": "89bf275db5f2c1e1d049c9ae2c350e29d498b159086b9732ed0054ff602c910b",
+      "model_only_control": "ACCEPT",
+      "source_hash_only_control": "REJECT"
+    }
+  ],
+  "limitations": [
+    "Finite black-box HTTP probes; not a universal program proof",
+    "Original upstream model unavailable; deterministic test-double used",
+    "Mutations are researcher-authored; not upstream release history",
+    "Model-only and hash-only controls are intentionally simple negative baselines",
+    "No head-to-head comparison against published compositional verifiers",
+    "Deterministic proxy traffic features are synthetic, despite real upstream API code",
+    "Original upstream baseline is expected to fail the invalid-threshold contract",
+    "No Q1 novelty claim"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "seed": 1701,
+  "updates": 180,
+  "reference_cases": 3600,
+  "disagreements": 0,
+  "full_scoring_rows": 648000,
+  "selectively_scored_rows": 231116,
+  "per_intensity": {
+    "tiny": {
+      "updates": 60,
+      "selectively_scored_rows": 0
+    },
+    "moderate": {
+      "updates": 60,
+      "selectively_scored_rows": 23323
+    },
+    "large": {
+      "updates": 60,
+      "selectively_scored_rows": 207793
+    }
+  },
+  "limitations": [
+    "synthetic anchor data",
+    "trusted in-process model instances",
+    "fixed StandardScaler and feature order",
+    "binary logistic regression only",
+    "fixed anchored empirical contract, no real traffic guarantee",
+    "standard norm-bound reasoning, no novelty claim"
+  ]
+}

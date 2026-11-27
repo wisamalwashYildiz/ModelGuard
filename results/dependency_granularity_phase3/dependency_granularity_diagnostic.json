@@ -1,0 +1,609 @@
+{
+  "phase": "dependency-granularity-diagnostic-only",
+  "basis": "replay of original 24 HTTP-obligation records; source AST changes reconstructed offline",
+  "metrics": {
+    "total": 24,
+    "oracle_pass": 17,
+    "oracle_fail": 7,
+    "reused": 8,
+    "unsafe_reuses": 0,
+    "withheld_passing": 9,
+    "withheld_failing": 7
+  },
+  "case_source_differences": {
+    "real_hardening_from_old": [
+      {
+        "module": "app/inference.py",
+        "byte_changed": true,
+        "skeleton_changed": true,
+        "changed_functions": [
+          "ModelService.__init__",
+          "ModelService._load_metadata",
+          "ModelService._load_threshold",
+          "ModelService.health",
+          "ModelService.load",
+          "ModelService.metadata_summary",
+          "ModelService.predict",
+          "ModelServiceError.__init__"
+        ],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/main.py",
+        "byte_changed": true,
+        "skeleton_changed": true,
+        "changed_functions": [
+          "create_app",
+          "error_response",
+          "health",
+          "lifespan",
+          "metrics",
+          "monitoring",
+          "monitoring_snapshot_json",
+          "predict"
+        ],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/schemas.py",
+        "byte_changed": true,
+        "skeleton_changed": true,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/monitoring.py",
+        "byte_changed": true,
+        "skeleton_changed": false,
+        "changed_functions": [
+          "monitoring_dashboard_response"
+        ],
+        "ast_parse_error": false
+      }
+    ],
+    "real_packaging_successor": [
+      {
+        "module": "app/inference.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/main.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/schemas.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/monitoring.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      }
+    ],
+    "controlled_dashboard_change": [
+      {
+        "module": "app/inference.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/main.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/schemas.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/monitoring.py",
+        "byte_changed": true,
+        "skeleton_changed": false,
+        "changed_functions": [
+          "monitoring_dashboard_response"
+        ],
+        "ast_parse_error": false
+      }
+    ],
+    "controlled_http_status_bug": [
+      {
+        "module": "app/inference.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/main.py",
+        "byte_changed": true,
+        "skeleton_changed": false,
+        "changed_functions": [
+          "error_response"
+        ],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/schemas.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/monitoring.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      }
+    ],
+    "controlled_health_state_bug": [
+      {
+        "module": "app/inference.py",
+        "byte_changed": true,
+        "skeleton_changed": false,
+        "changed_functions": [
+          "ModelService.health"
+        ],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/main.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/schemas.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/monitoring.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      }
+    ],
+    "controlled_error_code_bug": [
+      {
+        "module": "app/inference.py",
+        "byte_changed": true,
+        "skeleton_changed": true,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/main.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/schemas.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      },
+      {
+        "module": "app/monitoring.py",
+        "byte_changed": false,
+        "skeleton_changed": false,
+        "changed_functions": [],
+        "ast_parse_error": false
+      }
+    ]
+  },
+  "withheld_passing_opportunities": [
+    {
+      "case": "controlled_http_status_bug",
+      "claim": "health_http_200",
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "claim": "health_reports_degraded",
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "claim": "predict_error_identifies_missing_model",
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "claim": "health_http_200",
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "claim": "predict_refuses_missing_model_503",
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "claim": "predict_error_identifies_missing_model",
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "claim": "health_http_200",
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "claim": "health_reports_degraded",
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "claim": "predict_refuses_missing_model_503",
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true
+    }
+  ],
+  "rows": [
+    {
+      "case": "real_hardening_from_old",
+      "origin": "REAL_UPSTREAM",
+      "claim": "health_http_200",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py;app/main.py;app/schemas.py;app/monitoring.py",
+      "changed_functions": "app/inference.py::ModelService.__init__;app/inference.py::ModelService._load_metadata;app/inference.py::ModelService._load_threshold;app/inference.py::ModelService.health;app/inference.py::ModelService.load;app/inference.py::ModelService.metadata_summary;app/inference.py::ModelService.predict;app/inference.py::ModelServiceError.__init__;app/main.py::create_app;app/main.py::error_response;app/main.py::health;app/main.py::lifespan;app/main.py::metrics;app/main.py::monitoring;app/main.py::monitoring_snapshot_json;app/main.py::predict;app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_hardening_from_old",
+      "origin": "REAL_UPSTREAM",
+      "claim": "health_reports_degraded",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py;app/main.py;app/schemas.py;app/monitoring.py",
+      "changed_functions": "app/inference.py::ModelService.__init__;app/inference.py::ModelService._load_metadata;app/inference.py::ModelService._load_threshold;app/inference.py::ModelService.health;app/inference.py::ModelService.load;app/inference.py::ModelService.metadata_summary;app/inference.py::ModelService.predict;app/inference.py::ModelServiceError.__init__;app/main.py::create_app;app/main.py::error_response;app/main.py::health;app/main.py::lifespan;app/main.py::metrics;app/main.py::monitoring;app/main.py::monitoring_snapshot_json;app/main.py::predict;app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_hardening_from_old",
+      "origin": "REAL_UPSTREAM",
+      "claim": "predict_refuses_missing_model_503",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py;app/main.py;app/schemas.py;app/monitoring.py",
+      "changed_functions": "app/inference.py::ModelService.__init__;app/inference.py::ModelService._load_metadata;app/inference.py::ModelService._load_threshold;app/inference.py::ModelService.health;app/inference.py::ModelService.load;app/inference.py::ModelService.metadata_summary;app/inference.py::ModelService.predict;app/inference.py::ModelServiceError.__init__;app/main.py::create_app;app/main.py::error_response;app/main.py::health;app/main.py::lifespan;app/main.py::metrics;app/main.py::monitoring;app/main.py::monitoring_snapshot_json;app/main.py::predict;app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_hardening_from_old",
+      "origin": "REAL_UPSTREAM",
+      "claim": "predict_error_identifies_missing_model",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py;app/main.py;app/schemas.py;app/monitoring.py",
+      "changed_functions": "app/inference.py::ModelService.__init__;app/inference.py::ModelService._load_metadata;app/inference.py::ModelService._load_threshold;app/inference.py::ModelService.health;app/inference.py::ModelService.load;app/inference.py::ModelService.metadata_summary;app/inference.py::ModelService.predict;app/inference.py::ModelServiceError.__init__;app/main.py::create_app;app/main.py::error_response;app/main.py::health;app/main.py::lifespan;app/main.py::metrics;app/main.py::monitoring;app/main.py::monitoring_snapshot_json;app/main.py::predict;app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_packaging_successor",
+      "origin": "REAL_UPSTREAM",
+      "claim": "health_http_200",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "",
+      "changed_functions": "",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_packaging_successor",
+      "origin": "REAL_UPSTREAM",
+      "claim": "health_reports_degraded",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "",
+      "changed_functions": "",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_packaging_successor",
+      "origin": "REAL_UPSTREAM",
+      "claim": "predict_refuses_missing_model_503",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "",
+      "changed_functions": "",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "real_packaging_successor",
+      "origin": "REAL_UPSTREAM",
+      "claim": "predict_error_identifies_missing_model",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "",
+      "changed_functions": "",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_dashboard_change",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_http_200",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/monitoring.py",
+      "changed_functions": "app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_dashboard_change",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_reports_degraded",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/monitoring.py",
+      "changed_functions": "app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_dashboard_change",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_refuses_missing_model_503",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/monitoring.py",
+      "changed_functions": "app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_dashboard_change",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_error_identifies_missing_model",
+      "observed_pass": true,
+      "original_reused": true,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/monitoring.py",
+      "changed_functions": "app/monitoring.py::monitoring_dashboard_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_http_200",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_reports_degraded",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_refuses_missing_model_503",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_http_status_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_error_identifies_missing_model",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/main.py",
+      "changed_functions": "app/main.py::error_response",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_http_200",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_reports_degraded",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_refuses_missing_model_503",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_health_state_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_error_identifies_missing_model",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "app/inference.py::ModelService.health",
+      "nonfunction_ast_changed": false,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_http_200",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "health_reports_degraded",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_refuses_missing_model_503",
+      "observed_pass": true,
+      "original_reused": false,
+      "unnecessary_reassessment": true,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    },
+    {
+      "case": "controlled_error_code_bug",
+      "origin": "RESEARCH_CONTROLLED",
+      "claim": "predict_error_identifies_missing_model",
+      "observed_pass": false,
+      "original_reused": false,
+      "unnecessary_reassessment": false,
+      "unsafe_reuse": false,
+      "changed_modules": "app/inference.py",
+      "changed_functions": "",
+      "nonfunction_ast_changed": true,
+      "ast_parse_error": false
+    }
+  ],
+  "limitations": [
+    "Recorded oracle outcomes are used for evaluation only; no transfer policy uses oracle labels",
+    "AST function-body changes and nonfunction changes do not constitute semantic equivalence",
+    "A finer-grained certifier requires sound dependency/assumption validation and a new independent HTTP campaign",
+    "Upper bound of nine recoverable passing obligations is hindsight, NOT newly reusable evidence",
+    "All tests derive from one pinned upstream repository and three controlled regressions"
+  ],
+  "source_reconstruction_mismatches": [],
+  "fully_verified_source_reconstruction": true
+}

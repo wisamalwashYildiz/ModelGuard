@@ -1,0 +1,254 @@
+{
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "source_blobs": {
+    "fixture": "test_local_source_only"
+  },
+  "variants": 14,
+  "semantic_certified": 6,
+  "semantic_counterexamples": 4,
+  "review_required": 4,
+  "syntactic_certified": 3,
+  "results": [
+    {
+      "release": "upstream_original",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "NON_DECISION_SOURCE_CHANGE"
+    },
+    {
+      "release": "hardened",
+      "syntactic_status": "CERTIFIED_RELATIVE",
+      "status": "CERTIFIED_SEMANTIC_RELATIVE",
+      "reason": "COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "scope": "Only supported pure prediction and label expressions; finite scores and thresholds; sealed remaining source and frozen dependencies",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "harmless_comment",
+      "syntactic_status": "CERTIFIED_RELATIVE",
+      "status": "CERTIFIED_SEMANTIC_RELATIVE",
+      "reason": "COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "scope": "Only supported pure prediction and label expressions; finite scores and thresholds; sealed remaining source and frozen dependencies",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "harmless_metadata",
+      "syntactic_status": "CERTIFIED_RELATIVE",
+      "status": "CERTIFIED_SEMANTIC_RELATIVE",
+      "reason": "COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "scope": "Only supported pure prediction and label expressions; finite scores and thresholds; sealed remaining source and frozen dependencies",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "flipped_response_label",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_SEMANTICS_CHANGED",
+      "witness": {
+        "attack_probability": 0.25,
+        "threshold": 0.75,
+        "reference": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "attack"
+        }
+      },
+      "scope": "Supported pure decision expressions; all finite probability/threshold orderings"
+    },
+    {
+      "release": "suppressed_attack",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_SEMANTICS_CHANGED",
+      "witness": {
+        "attack_probability": 0.5,
+        "threshold": 0.5,
+        "reference": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        }
+      },
+      "scope": "Supported pure decision expressions; all finite probability/threshold orderings"
+    },
+    {
+      "release": "force_attack",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_SEMANTICS_CHANGED",
+      "witness": {
+        "attack_probability": 0.25,
+        "threshold": 0.75,
+        "reference": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        },
+        "candidate": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        }
+      },
+      "scope": "Supported pure decision expressions; all finite probability/threshold orderings"
+    },
+    {
+      "release": "feature_mapping_corruption",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "NON_DECISION_SOURCE_CHANGE"
+    },
+    {
+      "release": "ignore_env_threshold",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "NON_DECISION_SOURCE_CHANGE"
+    },
+    {
+      "release": "error_status_200",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "REVIEW_REQUIRED",
+      "reason": "NON_DECISION_SOURCE_CHANGE"
+    },
+    {
+      "release": "equivalent_ternary",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_SEMANTIC_RELATIVE",
+      "reason": "COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "scope": "Only supported pure prediction and label expressions; finite scores and thresholds; sealed remaining source and frozen dependencies",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "equivalent_complement",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_SEMANTIC_RELATIVE",
+      "reason": "COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "scope": "Only supported pure prediction and label expressions; finite scores and thresholds; sealed remaining source and frozen dependencies",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "equivalent_boundary",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "CERTIFIED_SEMANTIC_RELATIVE",
+      "reason": "COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE",
+      "ordering_signatures": [
+        [
+          0,
+          "normal"
+        ],
+        [
+          1,
+          "attack"
+        ],
+        [
+          1,
+          "attack"
+        ]
+      ],
+      "scope": "Only supported pure prediction and label expressions; finite scores and thresholds; sealed remaining source and frozen dependencies",
+      "reference_is_secure": "NOT_ESTABLISHED"
+    },
+    {
+      "release": "strict_greater_bug",
+      "syntactic_status": "REVIEW_REQUIRED",
+      "status": "COUNTEREXAMPLE",
+      "reason": "DECISION_SEMANTICS_CHANGED",
+      "witness": {
+        "attack_probability": 0.5,
+        "threshold": 0.5,
+        "reference": {
+          "prediction": 1,
+          "prediction_label": "attack"
+        },
+        "candidate": {
+          "prediction": 0,
+          "prediction_label": "normal"
+        }
+      },
+      "scope": "Supported pure decision expressions; all finite probability/threshold orderings"
+    }
+  ],
+  "limitations": [
+    "Only two pure prediction/label expressions may differ",
+    "Reference approval not proved; all other application code and dependencies sealed",
+    "No NaN/infinite scores; no numeric threshold validation changes permitted",
+    "Finite three-way comparison abstraction is complete only for allowlisted syntax",
+    "Not a new mathematical theorem or demonstration of originality",
+    "No direct published state-of-the-art verifier comparison"
+  ]
+}

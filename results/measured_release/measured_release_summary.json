@@ -1,0 +1,1719 @@
+{
+  "baseline_approvals": {
+    "attack_decision_equivalence": false,
+    "feature_input_integrity": false,
+    "http_response_contract": false,
+    "model_artifact_identity": true,
+    "reference_set_security_metrics": false
+  },
+  "baseline_dependency_measurements": {
+    "error_policy": {
+      "path": "D:\\Articles\\ModelGuard\\ModelGuard-Project\\results\\measured_release\\artifacts\\error_policy.json",
+      "sha256": "4ce2d161242317004361bc409907e9e632991e4ea231b396fd06cdc0cd122d6f",
+      "size": 77
+    },
+    "feature_schema": {
+      "path": "D:\\Articles\\ModelGuard\\ModelGuard-Project\\results\\measured_release\\approved_reference_source\\app\\schemas.py",
+      "sha256": "1e9b6d646c9a0cecb256720e888aed44bd3dbac7677bcf8f1f76caf8109faf50",
+      "size": 5603
+    },
+    "http_policy": {
+      "path": "D:\\Articles\\ModelGuard\\ModelGuard-Project\\results\\measured_release\\approved_reference_source\\app\\main.py",
+      "sha256": "1cba3a2eadabaa3ad9c7b5ea64bd94e3cd867d956064100a55ec1890d21c8a55",
+      "size": 3154
+    },
+    "label_policy": {
+      "path": "D:\\Articles\\ModelGuard\\ModelGuard-Project\\results\\measured_release\\artifacts\\label_policy.json",
+      "sha256": "74f44fceb834cc4af97d10bb35fdb914ddaf41dd0aec8448a636e5b65867129b",
+      "size": 72
+    },
+    "model_artifact": {
+      "path": "D:\\Articles\\ModelGuard\\ModelGuard-Project\\results\\measured_release\\artifacts\\fitted_numeric_ids_pipeline.joblib",
+      "sha256": "554cb05a2e2082f335a415cc304d889f1eba36d8ffaf8eb11785cdd8ccede91f",
+      "size": 3443
+    },
+    "reference_set": {
+      "path": "D:\\Articles\\ModelGuard\\ModelGuard-Project\\data\\UNSW_NB15_testing-set.csv",
+      "sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+      "size": 15380800
+    }
+  },
+  "baseline_effective_threshold": 0.55,
+  "cases": 28,
+  "claim_decisions": 140,
+  "dataset_measurement": {
+    "absolute_thresholds": {
+      "max_fpr": 0.4,
+      "min_recall": 0.6
+    },
+    "attack_rows": 45332,
+    "data_origin": "VERIFIED_UNSW_NB15_ORIGINAL_CSV_SPLIT",
+    "features": 39,
+    "illustrative_absolute_policy_pass": false,
+    "model_note": "The measured joblib artifact includes train-fitted median imputation values, StandardScaler and LogisticRegression; only load from trusted local provenance.",
+    "normal_rows": 37000,
+    "observed_fpr": 0.4154054054054054,
+    "observed_recall": 0.9258801729462631,
+    "official_dataset_checksums_verified": true,
+    "sampling": "full original testing partition; model fitted only on supplied training CSV",
+    "test_rows": 82332,
+    "threshold": 0.55,
+    "train_rows": 175341
+  },
+  "evidence_approval_mode": "MODEL_BYTE_IDENTITY_ONLY",
+  "invalidated": 2,
+  "limitations": [
+    "Candidate software mutations are authored for this study, not upstream release history",
+    "No source-independent baseline approval of attack performance or HTTP safety is supplied",
+    "Measurements bind to local files and observed runtime, not deployed executable attestation",
+    "A changed source or dependency may be harmless yet conservatively invalidate a claim",
+    "The stored numeric IDS pipeline still excludes categorical features and is not the upstream model",
+    "Official dataset provenance is claimed only if both pinned SHA256 digests and record counts match",
+    "No general program proof, unseen traffic guarantee or original theorem",
+    "Only comparison to frozen project baselines; no new literature search performed"
+  ],
+  "model_artifact_sha256": "554cb05a2e2082f335a415cc304d889f1eba36d8ffaf8eb11785cdd8ccede91f",
+  "not_approved": 112,
+  "obligations_per_case": 5,
+  "pinned_commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "records": [
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 53.022,
+      "release": "upstream_original",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "REVIEW_REQUIRED",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 55.469,
+      "release": "hardened",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 56.591,
+      "release": "harmless_comment",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 55.464,
+      "release": "harmless_metadata",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 57.297,
+      "release": "flipped_response_label",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "COUNTEREXAMPLE",
+        "source_witness": {
+          "attack_probability": 0.25,
+          "candidate": {
+            "prediction": 0,
+            "prediction_label": "attack"
+          },
+          "reference": {
+            "prediction": 0,
+            "prediction_label": "normal"
+          },
+          "threshold": 0.75
+        },
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 55.35,
+      "release": "suppressed_attack",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "COUNTEREXAMPLE",
+        "source_witness": {
+          "attack_probability": 0.5,
+          "candidate": {
+            "prediction": 0,
+            "prediction_label": "normal"
+          },
+          "reference": {
+            "prediction": 1,
+            "prediction_label": "attack"
+          },
+          "threshold": 0.5
+        },
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 54.831,
+      "release": "force_attack",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "COUNTEREXAMPLE",
+        "source_witness": {
+          "attack_probability": 0.25,
+          "candidate": {
+            "prediction": 1,
+            "prediction_label": "attack"
+          },
+          "reference": {
+            "prediction": 0,
+            "prediction_label": "normal"
+          },
+          "threshold": 0.75
+        },
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 54.872,
+      "release": "feature_mapping_corruption",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "REVIEW_REQUIRED",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 53.517,
+      "release": "ignore_env_threshold",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "REVIEW_REQUIRED",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 73.497,
+      "release": "error_status_200",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "REVIEW_REQUIRED",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 57.347,
+      "release": "equivalent_ternary",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 55.588,
+      "release": "equivalent_complement",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 52.948,
+      "release": "equivalent_boundary",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 52.749,
+      "release": "strict_greater_bug",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "COUNTEREXAMPLE",
+        "source_witness": {
+          "attack_probability": 0.5,
+          "candidate": {
+            "prediction": 0,
+            "prediction_label": "normal"
+          },
+          "reference": {
+            "prediction": 1,
+            "prediction_label": "attack"
+          },
+          "threshold": 0.5
+        },
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 52.035,
+      "release": "feature_dict_unpack",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 52.95,
+      "release": "feature_dict_copy",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 50.87,
+      "release": "feature_and_decision_rewrite",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 53.034,
+      "release": "feature_and_boundary_bug",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "COUNTEREXAMPLE",
+        "source_witness": {
+          "attack_probability": 0.5,
+          "candidate": {
+            "prediction": 0,
+            "prediction_label": "normal"
+          },
+          "reference": {
+            "prediction": 1,
+            "prediction_label": "attack"
+          },
+          "threshold": 0.5
+        },
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 55.248,
+      "release": "feature_wrong_key",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "REVIEW_REQUIRED",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [],
+      "elapsed_ms": 49.262,
+      "release": "feature_substitute_value",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "REVIEW_REQUIRED",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "model_artifact"
+      ],
+      "elapsed_ms": 58.01,
+      "release": "change_model_bytes",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "7e912802982c5673763d338014d17c7b2699a9a052a92d01a4ba9808b25f1c60",
+        "invalidated": 1,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [
+              "model_artifact"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [
+              "model_artifact"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [
+              "model_artifact"
+            ],
+            "reason": "Changed claim dependency",
+            "status": "INVALIDATED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [
+              "model_artifact"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 0,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "feature_schema"
+      ],
+      "elapsed_ms": 51.875,
+      "release": "change_schema_bytes",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "25deec8e541ffe0c0f80f6ef826055174b491efc650e810d42fd691de3aed9df",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [
+              "feature_schema"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [
+              "feature_schema"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [
+              "feature_schema"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [
+              "feature_schema"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "threshold"
+      ],
+      "elapsed_ms": 52.34,
+      "release": "change_threshold_effective",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "ed5a0a9495f6ceb1d4887ac5a0bfe8ea40e8a091df2fc5b924a020a368661160",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [
+              "threshold"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [
+              "threshold"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [
+              "threshold"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "http_policy"
+      ],
+      "elapsed_ms": 52.157,
+      "release": "change_http_source",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "0bb26187179a89dc8ab13fd8df1d227a5103daf87701dbe199cfb76d7d7915f4",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [
+              "http_policy"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "error_policy"
+      ],
+      "elapsed_ms": 54.997,
+      "release": "change_error_policy_file",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "25ef283b1182ac76a8dea42f24e6a841c434464d8790fa8ec767a9a575c56560",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [
+              "error_policy"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "reference_set"
+      ],
+      "elapsed_ms": 31.994,
+      "release": "change_reference_file",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "b58605364dc03b149122c66e839d7ad72e56ef88a487f278d5c6e3c0c1643055",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [
+              "reference_set"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "label_policy"
+      ],
+      "elapsed_ms": 57.998,
+      "release": "change_label_policy_file",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "c3e5000aa59066d6af7662b63cf2b61512d34c66da9be8583dc2994117f1b618",
+        "invalidated": 0,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [],
+            "reason": "All bound dependencies preserved and applicable proof valid",
+            "status": "REUSED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [
+              "label_policy"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 1,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    },
+    {
+      "changed_measured_dependencies": [
+        "model_artifact",
+        "reference_set",
+        "threshold"
+      ],
+      "elapsed_ms": 32.06,
+      "release": "coordinated_model_threshold_reference",
+      "report": {
+        "baseline_approval_independent": "REQUIRED",
+        "candidate_context_hash": "c07b49113c43f70c73bd120b8e73a52bff01dd888220383cb0165340ba6a1b28",
+        "invalidated": 1,
+        "limitations": [
+          "Relative to separately approved baseline evidence only",
+          "Context identities must be trusted, complete, and derived from effective deployed artifacts",
+          "No attestation/signature; JSON is not a trust anchor",
+          "Restricted source equivalence excludes configuration and dependency changes",
+          "Reuse means identical scoped claim, not universal IDS safety"
+        ],
+        "measured_dependencies": true,
+        "not_approved": 4,
+        "obligations": {
+          "attack_decision_equivalence": {
+            "changed_dependencies": [
+              "model_artifact",
+              "threshold"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "feature_input_integrity": {
+            "changed_dependencies": [],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "http_response_contract": {
+            "changed_dependencies": [
+              "model_artifact",
+              "threshold"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          },
+          "model_artifact_identity": {
+            "changed_dependencies": [
+              "model_artifact"
+            ],
+            "reason": "Changed claim dependency",
+            "status": "INVALIDATED"
+          },
+          "reference_set_security_metrics": {
+            "changed_dependencies": [
+              "model_artifact",
+              "reference_set",
+              "threshold"
+            ],
+            "reason": "Baseline obligation was not approved",
+            "status": "NOT_APPROVED"
+          }
+        },
+        "reference_context_hash": "898ef8a7ac7089292cc337a80d10a14ac6b68f3dd6dfb0b580a91630ff12e197",
+        "reference_evidence_anchor": "6e402f5f8a771ecf27b937a339392b71d5bb394ffea78b288642d03ed8cfa180",
+        "reused": 0,
+        "review_required": 0,
+        "source_proof": "CERTIFIED_COMPOSITIONAL_RELATIVE",
+        "source_witness": null,
+        "status": "COMPLETE"
+      },
+      "source_pinned_to_actual_files": true
+    }
+  ],
+  "repository": "Sukulli/Network-Anomaly-Detector",
+  "reused": 26,
+  "review_required": 0,
+  "test_set_sha256": "734fe6642edf758f7c94d7d9149426b49d202fe8e7bf0bef47392489c3c0a559",
+  "verified_original_source_blobs": {
+    "app/inference.py": "dbadf92dcb599c299571c702e45fddb1ad3cd5ea",
+    "app/main.py": "8c403566d5d6678a2f00ada4e420905e4e804a16",
+    "app/monitoring.py": "236985c0a64285ef072a7a75621b101f11054fd9",
+    "app/schemas.py": "e2b26f7ca5eb0cf8e3aa84b45e508550d5b084a9"
+  },
+  "version": "1.5.0"
+}

@@ -1,0 +1,15 @@
+release,status,reason,syntactic_status,witness
+upstream_original,REVIEW_REQUIRED,NON_DECISION_SOURCE_CHANGE,REVIEW_REQUIRED,
+hardened,CERTIFIED_SEMANTIC_RELATIVE,COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE,CERTIFIED_RELATIVE,
+harmless_comment,CERTIFIED_SEMANTIC_RELATIVE,COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE,CERTIFIED_RELATIVE,
+harmless_metadata,CERTIFIED_SEMANTIC_RELATIVE,COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE,CERTIFIED_RELATIVE,
+flipped_response_label,COUNTEREXAMPLE,DECISION_SEMANTICS_CHANGED,REVIEW_REQUIRED,"{""attack_probability"": 0.25, ""candidate"": {""prediction"": 0, ""prediction_label"": ""attack""}, ""reference"": {""prediction"": 0, ""prediction_label"": ""normal""}, ""threshold"": 0.75}"
+suppressed_attack,COUNTEREXAMPLE,DECISION_SEMANTICS_CHANGED,REVIEW_REQUIRED,"{""attack_probability"": 0.5, ""candidate"": {""prediction"": 0, ""prediction_label"": ""normal""}, ""reference"": {""prediction"": 1, ""prediction_label"": ""attack""}, ""threshold"": 0.5}"
+force_attack,COUNTEREXAMPLE,DECISION_SEMANTICS_CHANGED,REVIEW_REQUIRED,"{""attack_probability"": 0.25, ""candidate"": {""prediction"": 1, ""prediction_label"": ""attack""}, ""reference"": {""prediction"": 0, ""prediction_label"": ""normal""}, ""threshold"": 0.75}"
+feature_mapping_corruption,REVIEW_REQUIRED,NON_DECISION_SOURCE_CHANGE,REVIEW_REQUIRED,
+ignore_env_threshold,REVIEW_REQUIRED,NON_DECISION_SOURCE_CHANGE,REVIEW_REQUIRED,
+error_status_200,REVIEW_REQUIRED,NON_DECISION_SOURCE_CHANGE,REVIEW_REQUIRED,
+equivalent_ternary,CERTIFIED_SEMANTIC_RELATIVE,COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE,REVIEW_REQUIRED,
+equivalent_complement,CERTIFIED_SEMANTIC_RELATIVE,COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE,REVIEW_REQUIRED,
+equivalent_boundary,CERTIFIED_SEMANTIC_RELATIVE,COMPLETE_THREE_WAY_ORDERING_EQUIVALENCE,REVIEW_REQUIRED,
+strict_greater_bug,COUNTEREXAMPLE,DECISION_SEMANTICS_CHANGED,REVIEW_REQUIRED,"{""attack_probability"": 0.5, ""candidate"": {""prediction"": 0, ""prediction_label"": ""normal""}, ""reference"": {""prediction"": 1, ""prediction_label"": ""attack""}, ""threshold"": 0.5}"
