@@ -1,0 +1,66 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261217013803
+Username: MSI\wissa
+RunAs User: MSI\wissa
+Configuration Name: 
+Machine: MSI (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 28408
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is D:\Articles\ModelGuard\ModelGuard-Revision\results\revision_v16\r1_c7\20261217-013802-810\execution.log
+
+=== FOCUSED CHECKER VALIDATION ===
+======================================================================================================= test session starts =======================================================================================================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\Articles\ModelGuard\ModelGuard-Revision\.venv-revision\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Articles\ModelGuard\ModelGuard-Revision
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 25 items
+
+tests/test_numeric_domain_contract.py::test_finite_order_regions[int(attack_probability >= self.threshold)] PASSED                                                                                                           [  4%]
+tests/test_numeric_domain_contract.py::test_finite_order_regions[int(not (attack_probability < self.threshold))] PASSED                                                                                                      [  8%]
+tests/test_numeric_domain_contract.py::test_finite_order_regions[1 if attack_probability >= self.threshold else 0] PASSED                                                                                                    [ 12%]
+tests/test_numeric_domain_contract.py::test_finite_order_regions[int(self.threshold <= attack_probability)] PASSED                                                                                                           [ 16%]
+tests/test_numeric_domain_contract.py::test_finite_order_regions[int(attack_probability > self.threshold or attack_probability == self.threshold)] PASSED                                                                    [ 20%]
+tests/test_numeric_domain_contract.py::test_nan_exposes_domain_boundary[nan-0.5] PASSED                                                                                                                                      [ 24%]
+tests/test_numeric_domain_contract.py::test_nan_exposes_domain_boundary[0.5-nan] PASSED                                                                                                                                      [ 28%]
+tests/test_numeric_domain_contract.py::test_nan_exposes_domain_boundary[nan-nan] PASSED                                                                                                                                      [ 32%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(attack_probability)] PASSED                                                                                                                              [ 36%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(attack_probability == 0)] PASSED                                                                                                                         [ 40%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(attack_probability >= self.threshold + 0.1)] PASSED                                                                                                      [ 44%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(0 <= attack_probability <= self.threshold)] PASSED                                                                                                       [ 48%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(prediction == 1)] PASSED                                                                                                                                 [ 52%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(attack_probability >= self.threshold and attack_probability)] PASSED                                                                                     [ 56%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(float(attack_probability) >= self.threshold)] PASSED                                                                                                     [ 60%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[int(attack_probability >= 0.5)] PASSED                                                                                                                       [ 64%]
+tests/test_numeric_domain_contract.py::test_unsupported_grammar[1 if attack_probability >= self.threshold else False] PASSED                                                                                                 [ 68%]
+tests/test_numeric_domain_contract.py::test_equality_witness PASSED                                                                                                                                                          [ 72%]
+tests/test_numeric_domain_contract.py::test_feature_patterns[payload.model_dump()] PASSED                                                                                                                                    [ 76%]
+tests/test_numeric_domain_contract.py::test_feature_patterns[{**payload.model_dump()}] PASSED                                                                                                                                [ 80%]
+tests/test_numeric_domain_contract.py::test_feature_patterns[payload.model_dump().copy()] PASSED                                                                                                                             [ 84%]
+tests/test_numeric_domain_contract.py::test_changed_surrounding_source[app/inference.py] PASSED                                                                                                                              [ 88%]
+tests/test_numeric_domain_contract.py::test_changed_surrounding_source[app/schemas.py] PASSED                                                                                                                                [ 92%]
+tests/test_numeric_domain_contract.py::test_changed_surrounding_source[app/main.py] PASSED                                                                                                                                   [ 96%]
+tests/test_numeric_domain_contract.py::test_changed_surrounding_source[app/monitoring.py] PASSED                                                                                                                             [100%]
+
+------------------------------------------------- generated xml file: D:\Articles\ModelGuard\ModelGuard-Revision\results\revision_v16\r1_c7\20261217-013802-810\focused_tests.xml -------------------------------------------------
+======================================================================================================= 25 passed in 0.11s ========================================================================================================
+
+=== COMPLETE REGRESSION SUITE ===
+............................................................................................................................................................................................................................ [ 54%]
+.......................................................................................................................................................................................                                      [100%]
+403 passed in 33.92s
+**********************
+Windows PowerShell transcript end
+End time: 20261217013838
+**********************

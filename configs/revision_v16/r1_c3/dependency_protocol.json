@@ -1,0 +1,61 @@
+﻿{
+    "protocol_id":  "MG-V16-R1C3-P01",
+    "software_baseline":  "1.5.0",
+    "target_version":  "1.6.0",
+    "baseline_commit":  "8797064dac6da0edff0795d40ad19a8561510cea",
+    "upstream_commit":  "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+    "frozen_at_utc":  "2026-12-16T20:17:49.0324520Z",
+    "source_run":  "results\\revision_v16\\r1_c3\\runs\\20261216-231344-238",
+    "original_tests_passed":  342,
+    "new_tests_passed":  5,
+    "obligations":  [
+                        "health_http_200",
+                        "health_reports_degraded",
+                        "predict_refuses_missing_model_503",
+                        "predict_error_identifies_missing_model"
+                    ],
+    "inventory_methods":  [
+                              "original_manual",
+                              "static_import_closure",
+                              "hybrid_source_and_explicit_context"
+                          ],
+    "perturbation_classes":  [
+                                 "unchanged_inventory",
+                                 "single_omission",
+                                 "multiple_omissions",
+                                 "incorrect_assignment",
+                                 "overinclusive_inventory",
+                                 "unresolved_dependency"
+                             ],
+    "comparison_policies":  [
+                                "unchecked_inventory_identity",
+                                "static_consistency_assisted_identity",
+                                "conservative_coverage_required"
+                            ],
+    "metrics":  [
+                    "observed_passing",
+                    "observed_failing",
+                    "indeterminate_observations",
+                    "reuse_decisions",
+                    "contradicted_reuse",
+                    "passing_reused",
+                    "passing_withheld",
+                    "detected_omissions",
+                    "inventory_validation_overhead"
+                ],
+    "rules":  [
+                  "Original mutations are retrospective cases.",
+                  "Design new evaluation mutations after this freeze.",
+                  "Record candidate decisions before independent HTTP probes.",
+                  "Use the same oracle and candidates for all policies.",
+                  "Do not infer complete coverage from import closure.",
+                  "Context declarations are not measurements.",
+                  "Diagnostic identity policies are not security approvals.",
+                  "Unknown coverage requires conservative reassessment.",
+                  "Preserve unfavorable and indeterminate results.",
+                  "Record protocol amendments explicitly.",
+                  "Use null for rates with zero denominators."
+              ],
+    "coverage_established":  false,
+    "historical_pre_mutation_freeze_established":  false
+}

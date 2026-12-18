@@ -1,0 +1,5 @@
+2026-12-16T21:36:37.871287Z [warning  ] request complete               [app.middleware] latency_ms=0.13 method=POST path=/api/predict request_id=4690d465e60d status=400
+2026-12-16T21:36:37.871287Z [warning  ] request complete               [app.middleware] latency_ms=0.16 method=POST path=/api/batch request_id=1d347df315c1 status=400
+2026-12-16T21:36:37.871287Z [error    ] model not found                [app.routes] error='Model not found at D:\\Articles\\ModelGuard\\ModelGuard-External-Applications\\qualification\\20261216-234555-746\\runtime-20261216-235037-051\\PhishGuard\\intentionally_missing.joblib. Run: python scripts/train_pipeline.py' method=POST path=/api/predict request_id=6046d9595d52
+2026-12-16T21:36:37.871287Z [warning  ] request complete               [app.middleware] latency_ms=0.23 method=POST path=/api/predict request_id=6046d9595d52 status=503
+

@@ -1,0 +1,5762 @@
+[
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "case_assessment_ns": 16084275200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "case_assessment_ns": 15204174200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "case_assessment_ns": 5427006700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "case_assessment_ns": 15328530400,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "case_assessment_ns": 19613075000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "case_assessment_ns": 21357066000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "case_assessment_ns": 21295959500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "case_assessment_ns": 15061560600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 12845597700,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "case_assessment_ns": 17691706500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "case_assessment_ns": 18623204400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "case_assessment_ns": 13809171600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "ML-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "case_assessment_ns": 200989100,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "case_assessment_ns": 213441200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "case_assessment_ns": 265063700,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "case_assessment_ns": 237413200,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "case_assessment_ns": 313036400,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "case_assessment_ns": 541123200,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "case_assessment_ns": 248685000,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "case_assessment_ns": 214785600,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "case_assessment_ns": 293856900,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "case_assessment_ns": 280192500,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "case_assessment_ns": 578916000,
+    "conditional_preservation_eligible": true,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O1",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O2",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O3",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O4",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O5",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "full_executable_reassessment",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "whole_application_identity",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "dependency_based_selection",
+    "reuse": false
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "case_assessment_ns": 529865800,
+    "conditional_preservation_eligible": false,
+    "coverage_established": false,
+    "obligation": "PG-O6",
+    "policy": "modelguard_conditional_transfer",
+    "reuse": false
+  }
+]

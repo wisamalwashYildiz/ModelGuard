@@ -1,0 +1,39 @@
+{
+  "health_status_201": {
+    "app/main.py": {
+      "candidate": "839d2939a065b7b42cfe021474aa6ae244506a26e470b49c49d162df36688a95",
+      "reference": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b"
+    }
+  },
+  "initializer_comment": {
+    "app/__init__.py": {
+      "candidate": "60e65510a5d1bc2028047de4406e4230d5b2d8a48a83443a16e6e7f1693cfa45",
+      "reference": "e65d402c650c0f0e17d8ba184030fd9d0a4f48ab96779c0ddae6f08ec3ca9679"
+    }
+  },
+  "initializer_health_regression": {
+    "app/__init__.py": {
+      "candidate": "b478ec342b1718e613df12cfc7d8cf04b1948bcb917e004e362b8b9f2abfc68c",
+      "reference": "e65d402c650c0f0e17d8ba184030fd9d0a4f48ab96779c0ddae6f08ec3ca9679"
+    }
+  },
+  "missing_model_status_409": {
+    "app/inference.py": {
+      "candidate": "cc014de92e9fe42be37e3dda192557d1668f0ba40cd792acb1d54b297768251a",
+      "reference": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1"
+    }
+  },
+  "schema_excludes_payload": {
+    "app/schemas.py": {
+      "candidate": "fe1a996f0331bc13e5815ef339bb3af0d4ca200d66ec6767140e2444bf33bcdb",
+      "reference": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03"
+    }
+  },
+  "unchanged": {},
+  "unresolved_dependency": {
+    "app/__init__.py": {
+      "candidate": "fe23dd1d17eb202e4dab34935d0092772cd170c64dce612b39aeb68bf893e3da",
+      "reference": "e65d402c650c0f0e17d8ba184030fd9d0a4f48ab96779c0ddae6f08ec3ca9679"
+    }
+  }
+}

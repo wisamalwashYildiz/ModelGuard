@@ -1,0 +1,174 @@
+{
+  "MLflow": [
+    [
+      "unchanged",
+      null,
+      null,
+      null
+    ],
+    [
+      "documentation",
+      "README.md",
+      null,
+      "\n<!-- ModelGuard controlled documentation edit -->\n"
+    ],
+    [
+      "source_comment",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      null,
+      "\n# ModelGuard controlled comment\n"
+    ],
+    [
+      "parenthesized_health",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "status = 200 if health else 404",
+      "status = 200 if (health) else 404"
+    ],
+    [
+      "health_regression",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "status = 200 if health else 404",
+      "status = 503 if health else 404"
+    ],
+    [
+      "invalid_input_status",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "status_code=e.get_http_status_code(),",
+      "status_code=200,"
+    ],
+    [
+      "output_regression",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "{\"predictions\": predictions, **(metadata or {})}",
+      "{\"incorrect_predictions\": predictions, **(metadata or {})}"
+    ],
+    [
+      "configuration_change",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "timeout = MLFLOW_SCORING_SERVER_REQUEST_TIMEOUT.get()",
+      "timeout = 0"
+    ],
+    [
+      "unsupported_expression",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "status = 200 if health else 404",
+      "status = int(200) if health else 404"
+    ],
+    [
+      "unsupported_content_status",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "f\" Got '{content_type}'.\"\n            ),\n            status=415,",
+      "f\" Got '{content_type}'.\"\n            ),\n            status=200,"
+    ],
+    [
+      "genuine_parent",
+      null,
+      null,
+      null
+    ],
+    [
+      "genuine_grandparent",
+      null,
+      null,
+      null
+    ],
+    [
+      "semantic_branch_inversion",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "status = 200 if health else 404",
+      "status = 404 if not health else 200"
+    ],
+    [
+      "incorrect_branch_inversion",
+      "mlflow/pyfunc/scoring_server/__init__.py",
+      "status = 200 if health else 404",
+      "status = 200 if not health else 404"
+    ]
+  ],
+  "PhishGuard": [
+    [
+      "unchanged",
+      null,
+      null,
+      null
+    ],
+    [
+      "documentation",
+      "README.md",
+      null,
+      "\n<!-- ModelGuard controlled documentation edit -->\n"
+    ],
+    [
+      "source_comment",
+      "app/routes.py",
+      null,
+      "\n# ModelGuard controlled comment\n"
+    ],
+    [
+      "parenthesized_decision",
+      "app/routes.py",
+      "label = \"PHISHING\" if prediction == 1 else \"LEGITIMATE\"",
+      "label = \"PHISHING\" if (prediction == 1) else \"LEGITIMATE\""
+    ],
+    [
+      "health_regression",
+      "app/routes.py",
+      "\"status\": \"ok\" if model_loaded else \"degraded\",",
+      "\"status\": \"ok\","
+    ],
+    [
+      "invalid_input_regression",
+      "app/routes.py",
+      "return url, \"URL must not be empty.\"",
+      "return url, None"
+    ],
+    [
+      "label_regression",
+      "app/routes.py",
+      "label = \"PHISHING\" if prediction == 1 else \"LEGITIMATE\"",
+      "label = \"LEGITIMATE\" if prediction == 1 else \"PHISHING\""
+    ],
+    [
+      "configuration_change",
+      "app/config.py",
+      "MAX_BATCH_SIZE: int = 50",
+      "MAX_BATCH_SIZE: int = 100"
+    ],
+    [
+      "unsupported_expression",
+      "app/routes.py",
+      "label = \"PHISHING\" if prediction == 1 else \"LEGITIMATE\"",
+      "label = str(\"PHISHING\" if prediction == 1 else \"LEGITIMATE\")"
+    ],
+    [
+      "missing_model_status",
+      "app/routes.py",
+      "return jsonify({\"error\": str(exc)}), 503",
+      "return jsonify({\"error\": str(exc)}), 409"
+    ],
+    [
+      "genuine_parent",
+      null,
+      null,
+      null
+    ],
+    [
+      "genuine_formatting_predecessor",
+      null,
+      null,
+      null
+    ],
+    [
+      "semantic_branch_inversion",
+      "app/routes.py",
+      "label = \"PHISHING\" if prediction == 1 else \"LEGITIMATE\"",
+      "label = \"LEGITIMATE\" if not (prediction == 1) else \"PHISHING\""
+    ],
+    [
+      "incorrect_branch_inversion",
+      "app/routes.py",
+      "label = \"PHISHING\" if prediction == 1 else \"LEGITIMATE\"",
+      "label = \"PHISHING\" if not (prediction == 1) else \"LEGITIMATE\""
+    ]
+  ]
+}

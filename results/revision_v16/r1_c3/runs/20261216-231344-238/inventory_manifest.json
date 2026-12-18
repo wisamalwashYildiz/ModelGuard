@@ -1,0 +1,540 @@
+{
+  "inventories": [
+    {
+      "comparison": {
+        "additional_declared": [],
+        "coverage_established": false,
+        "decision": "REVIEW_REQUIRED",
+        "inventory_consistent_with_discovery": false,
+        "missing_context": [
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "metadata_bytes_or_absence",
+          "model_absence",
+          "request_environment",
+          "runtime_packages"
+        ],
+        "missing_static": [
+          "app/__init__.py"
+        ],
+        "unresolved": []
+      },
+      "hybrid_context": [
+        "runtime_packages",
+        "model_absence",
+        "metadata_bytes_or_absence",
+        "NETSHIELD_THRESHOLD",
+        "application_initialization",
+        "request_environment"
+      ],
+      "hybrid_files": [
+        "app/__init__.py",
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "manual": [
+        "app/inference.py",
+        "app/main.py",
+        "app/schemas.py",
+        "app/monitoring.py"
+      ],
+      "obligation": {
+        "context": [
+          "runtime_packages",
+          "model_absence",
+          "metadata_bytes_or_absence",
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "request_environment"
+        ],
+        "entry": "app.main:create_app.health",
+        "expected": "HTTP 200",
+        "name": "health_http_200",
+        "route": "GET /health"
+      },
+      "static": {
+        "coverage_established": false,
+        "entry": "app.main:create_app.health",
+        "entry_calls": [
+          "HealthResponse",
+          "api.get",
+          "service.health"
+        ],
+        "external_imports": [
+          "__future__",
+          "contextlib",
+          "dataclasses",
+          "fastapi",
+          "joblib",
+          "json",
+          "logging",
+          "os",
+          "pandas",
+          "pathlib",
+          "prometheus_client",
+          "pydantic",
+          "starlette.responses",
+          "threading",
+          "time",
+          "typing"
+        ],
+        "files": {
+          "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+          "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+          "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922",
+          "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03"
+        },
+        "import_edges": [
+          [
+            "app.inference",
+            "app"
+          ],
+          [
+            "app.inference",
+            "app.schemas"
+          ],
+          [
+            "app.main",
+            "app"
+          ],
+          [
+            "app.main",
+            "app.inference"
+          ],
+          [
+            "app.main",
+            "app.monitoring"
+          ],
+          [
+            "app.main",
+            "app.schemas"
+          ],
+          [
+            "app.monitoring",
+            "app"
+          ],
+          [
+            "app.schemas",
+            "app"
+          ]
+        ],
+        "limitations": [
+          "module-level closure, not a sound Python call graph",
+          "dynamic dispatch, framework callbacks, state and external context require review"
+        ],
+        "unresolved": []
+      }
+    },
+    {
+      "comparison": {
+        "additional_declared": [],
+        "coverage_established": false,
+        "decision": "REVIEW_REQUIRED",
+        "inventory_consistent_with_discovery": false,
+        "missing_context": [
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "metadata_bytes_or_absence",
+          "model_absence",
+          "request_environment",
+          "runtime_packages"
+        ],
+        "missing_static": [
+          "app/__init__.py"
+        ],
+        "unresolved": []
+      },
+      "hybrid_context": [
+        "runtime_packages",
+        "model_absence",
+        "metadata_bytes_or_absence",
+        "NETSHIELD_THRESHOLD",
+        "application_initialization",
+        "request_environment"
+      ],
+      "hybrid_files": [
+        "app/__init__.py",
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "manual": [
+        "app/inference.py",
+        "app/main.py",
+        "app/schemas.py",
+        "app/monitoring.py"
+      ],
+      "obligation": {
+        "context": [
+          "runtime_packages",
+          "model_absence",
+          "metadata_bytes_or_absence",
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "request_environment"
+        ],
+        "entry": "app.main:create_app.health",
+        "expected": "status == degraded",
+        "name": "health_reports_degraded",
+        "route": "GET /health"
+      },
+      "static": {
+        "coverage_established": false,
+        "entry": "app.main:create_app.health",
+        "entry_calls": [
+          "HealthResponse",
+          "api.get",
+          "service.health"
+        ],
+        "external_imports": [
+          "__future__",
+          "contextlib",
+          "dataclasses",
+          "fastapi",
+          "joblib",
+          "json",
+          "logging",
+          "os",
+          "pandas",
+          "pathlib",
+          "prometheus_client",
+          "pydantic",
+          "starlette.responses",
+          "threading",
+          "time",
+          "typing"
+        ],
+        "files": {
+          "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+          "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+          "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922",
+          "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03"
+        },
+        "import_edges": [
+          [
+            "app.inference",
+            "app"
+          ],
+          [
+            "app.inference",
+            "app.schemas"
+          ],
+          [
+            "app.main",
+            "app"
+          ],
+          [
+            "app.main",
+            "app.inference"
+          ],
+          [
+            "app.main",
+            "app.monitoring"
+          ],
+          [
+            "app.main",
+            "app.schemas"
+          ],
+          [
+            "app.monitoring",
+            "app"
+          ],
+          [
+            "app.schemas",
+            "app"
+          ]
+        ],
+        "limitations": [
+          "module-level closure, not a sound Python call graph",
+          "dynamic dispatch, framework callbacks, state and external context require review"
+        ],
+        "unresolved": []
+      }
+    },
+    {
+      "comparison": {
+        "additional_declared": [],
+        "coverage_established": false,
+        "decision": "REVIEW_REQUIRED",
+        "inventory_consistent_with_discovery": false,
+        "missing_context": [
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "metadata_bytes_or_absence",
+          "model_absence",
+          "request_environment",
+          "runtime_packages",
+          "valid_request_payload"
+        ],
+        "missing_static": [
+          "app/__init__.py"
+        ],
+        "unresolved": []
+      },
+      "hybrid_context": [
+        "runtime_packages",
+        "model_absence",
+        "metadata_bytes_or_absence",
+        "NETSHIELD_THRESHOLD",
+        "application_initialization",
+        "request_environment",
+        "valid_request_payload"
+      ],
+      "hybrid_files": [
+        "app/__init__.py",
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "manual": [
+        "app/inference.py",
+        "app/main.py",
+        "app/schemas.py",
+        "app/monitoring.py"
+      ],
+      "obligation": {
+        "context": [
+          "runtime_packages",
+          "model_absence",
+          "metadata_bytes_or_absence",
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "request_environment",
+          "valid_request_payload"
+        ],
+        "entry": "app.main:create_app.predict",
+        "expected": "HTTP 503",
+        "name": "predict_refuses_missing_model_503",
+        "route": "POST /predict"
+      },
+      "static": {
+        "coverage_established": false,
+        "entry": "app.main:create_app.predict",
+        "entry_calls": [
+          "PREDICTION_ERRORS.inc",
+          "PREDICTION_LATENCY.observe",
+          "PREDICTION_REQUESTS.inc",
+          "PredictionResponse",
+          "api.post",
+          "error_response",
+          "perf_counter",
+          "record_prediction",
+          "service.predict"
+        ],
+        "external_imports": [
+          "__future__",
+          "contextlib",
+          "dataclasses",
+          "fastapi",
+          "joblib",
+          "json",
+          "logging",
+          "os",
+          "pandas",
+          "pathlib",
+          "prometheus_client",
+          "pydantic",
+          "starlette.responses",
+          "threading",
+          "time",
+          "typing"
+        ],
+        "files": {
+          "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+          "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+          "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922",
+          "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03"
+        },
+        "import_edges": [
+          [
+            "app.inference",
+            "app"
+          ],
+          [
+            "app.inference",
+            "app.schemas"
+          ],
+          [
+            "app.main",
+            "app"
+          ],
+          [
+            "app.main",
+            "app.inference"
+          ],
+          [
+            "app.main",
+            "app.monitoring"
+          ],
+          [
+            "app.main",
+            "app.schemas"
+          ],
+          [
+            "app.monitoring",
+            "app"
+          ],
+          [
+            "app.schemas",
+            "app"
+          ]
+        ],
+        "limitations": [
+          "module-level closure, not a sound Python call graph",
+          "dynamic dispatch, framework callbacks, state and external context require review"
+        ],
+        "unresolved": []
+      }
+    },
+    {
+      "comparison": {
+        "additional_declared": [],
+        "coverage_established": false,
+        "decision": "REVIEW_REQUIRED",
+        "inventory_consistent_with_discovery": false,
+        "missing_context": [
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "metadata_bytes_or_absence",
+          "model_absence",
+          "request_environment",
+          "runtime_packages",
+          "valid_request_payload"
+        ],
+        "missing_static": [
+          "app/__init__.py"
+        ],
+        "unresolved": []
+      },
+      "hybrid_context": [
+        "runtime_packages",
+        "model_absence",
+        "metadata_bytes_or_absence",
+        "NETSHIELD_THRESHOLD",
+        "application_initialization",
+        "request_environment",
+        "valid_request_payload"
+      ],
+      "hybrid_files": [
+        "app/__init__.py",
+        "app/inference.py",
+        "app/main.py",
+        "app/monitoring.py",
+        "app/schemas.py"
+      ],
+      "manual": [
+        "app/inference.py",
+        "app/main.py",
+        "app/schemas.py",
+        "app/monitoring.py"
+      ],
+      "obligation": {
+        "context": [
+          "runtime_packages",
+          "model_absence",
+          "metadata_bytes_or_absence",
+          "NETSHIELD_THRESHOLD",
+          "application_initialization",
+          "request_environment",
+          "valid_request_payload"
+        ],
+        "entry": "app.main:create_app.predict",
+        "expected": "error == model_not_loaded",
+        "name": "predict_error_identifies_missing_model",
+        "route": "POST /predict"
+      },
+      "static": {
+        "coverage_established": false,
+        "entry": "app.main:create_app.predict",
+        "entry_calls": [
+          "PREDICTION_ERRORS.inc",
+          "PREDICTION_LATENCY.observe",
+          "PREDICTION_REQUESTS.inc",
+          "PredictionResponse",
+          "api.post",
+          "error_response",
+          "perf_counter",
+          "record_prediction",
+          "service.predict"
+        ],
+        "external_imports": [
+          "__future__",
+          "contextlib",
+          "dataclasses",
+          "fastapi",
+          "joblib",
+          "json",
+          "logging",
+          "os",
+          "pandas",
+          "pathlib",
+          "prometheus_client",
+          "pydantic",
+          "starlette.responses",
+          "threading",
+          "time",
+          "typing"
+        ],
+        "files": {
+          "app/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "app/inference.py": "136a79bafbcac926f16d90027a650852ac5f3bfb610f868aa54b3a480a4e06f1",
+          "app/main.py": "1dd3d9919fa878253b81e01a079300fd722bf01691c331adf08bc4b0d16b193b",
+          "app/monitoring.py": "e2722dc10b2bd5ee27409a7825d8b230931ac7f3e279cbf2ddc332485e8ca922",
+          "app/schemas.py": "3e2c07ffdabaeb22e691825a9d43835fc32cf8f9f1a57cdbd1079152c730ab03"
+        },
+        "import_edges": [
+          [
+            "app.inference",
+            "app"
+          ],
+          [
+            "app.inference",
+            "app.schemas"
+          ],
+          [
+            "app.main",
+            "app"
+          ],
+          [
+            "app.main",
+            "app.inference"
+          ],
+          [
+            "app.main",
+            "app.monitoring"
+          ],
+          [
+            "app.main",
+            "app.schemas"
+          ],
+          [
+            "app.monitoring",
+            "app"
+          ],
+          [
+            "app.schemas",
+            "app"
+          ]
+        ],
+        "limitations": [
+          "module-level closure, not a sound Python call graph",
+          "dynamic dispatch, framework callbacks, state and external context require review"
+        ],
+        "unresolved": []
+      }
+    }
+  ],
+  "pinned_blobs": {
+    "app/inference.py": "dbadf92dcb599c299571c702e45fddb1ad3cd5ea",
+    "app/main.py": "8c403566d5d6678a2f00ada4e420905e4e804a16",
+    "app/monitoring.py": "236985c0a64285ef072a7a75621b101f11054fd9",
+    "app/schemas.py": "e2b26f7ca5eb0cf8e3aa84b45e508550d5b084a9"
+  }
+}

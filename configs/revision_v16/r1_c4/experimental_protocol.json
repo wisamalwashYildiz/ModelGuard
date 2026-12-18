@@ -1,0 +1,49 @@
+﻿{
+    "protocol_id":  "MG-V16-R1C4-P01",
+    "frozen_at_utc":  "2026-12-16T20:56:07.6914593Z",
+    "modelguard_commit":  "ce5fbf7d3defd956b09e8f16815b54680ca16d89",
+    "application_count":  2,
+    "qualified_baseline_obligations":  12,
+    "planned_cases_per_application":  12,
+    "policies":  [
+                     "full_executable_reassessment",
+                     "whole_application_identity",
+                     "dependency_based_selection",
+                     "modelguard_conditional_transfer"
+                 ],
+    "required_change_classes":  [
+                                    "unchanged_control",
+                                    "nonfunctional_source_change",
+                                    "unrelated_component_change",
+                                    "supported_behavior_preserving_change",
+                                    "security_relevant_regression",
+                                    "configuration_change",
+                                    "unresolved_preservation_condition"
+                                ],
+    "metrics":  [
+                    "case_obligation_count",
+                    "observed_passing",
+                    "observed_failing",
+                    "indeterminate_observations",
+                    "reuse_decisions",
+                    "passing_reused",
+                    "passing_withheld",
+                    "contradicted_reuse",
+                    "required_reassessments",
+                    "assessment_overhead"
+                ],
+    "rules":  [
+                  "Use authentic pinned upstream application source.",
+                  "Use locally generated models and fixed probe inputs.",
+                  "Preserve original upstream repositories.",
+                  "Freeze exact dependencies before mutation design.",
+                  "Require qualifying baseline evidence.",
+                  "Record candidate decisions before behavioral observations.",
+                  "Apply identical obligations and cases across policies.",
+                  "Distinguish genuine upstream changes from controlled mutations.",
+                  "Do not certify unsupported semantic transformations.",
+                  "Retain unfavorable and indeterminate outcomes.",
+                  "Report protocol amendments explicitly.",
+                  "Do not treat repeated policy decisions as independent observations."
+              ]
+}

@@ -1,0 +1,5 @@
+obligation,manual_count,static_count,hybrid_count,additional_static,unresolved_flags,coverage_established
+health_http_200,4,5,5,app/__init__.py,0,False
+health_reports_degraded,4,5,5,app/__init__.py,0,False
+predict_refuses_missing_model_503,4,5,5,app/__init__.py,0,False
+predict_error_identifies_missing_model,4,5,5,app/__init__.py,0,False

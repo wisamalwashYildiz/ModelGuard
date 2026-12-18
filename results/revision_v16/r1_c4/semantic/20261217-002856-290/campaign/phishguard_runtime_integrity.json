@@ -1,0 +1,10 @@
+{
+  "after_verified": true,
+  "before": {
+    "base_executable_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+    "installed_file_count": 12992,
+    "installed_tree_sha256": "6e6de0ba60ce87410407fb0ee3f8ef22d51d6d9c7f731e1fbcd3cfe91cfffee2",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+  }
+}

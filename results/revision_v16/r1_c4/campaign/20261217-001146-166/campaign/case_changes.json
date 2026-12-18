@@ -1,0 +1,364 @@
+[
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "unchanged",
+    "context_model_unchanged": true,
+    "dependency_changes": [],
+    "repository_changes": [],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "documentation",
+    "context_model_unchanged": true,
+    "dependency_changes": [],
+    "repository_changes": [
+      "README.md"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "case": "source_comment",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "case": "parenthesized_health",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "health_regression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "invalid_input_status",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "output_regression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "configuration_change",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "unsupported_expression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "unsupported_content_status",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "repository_changes": [
+      "mlflow/pyfunc/scoring_server/__init__.py"
+    ],
+    "revision": "cfa1baec18f85ca415b6c073e5aa48848ca89f26"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "genuine_parent",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/genai/evaluation/base.py",
+      "mlflow/genai/simulators/simulator.py"
+    ],
+    "repository_changes": [
+      "mlflow/genai/evaluation/base.py",
+      "mlflow/genai/simulators/simulator.py",
+      "tests/genai/evaluate/test_evaluation.py",
+      "tests/genai/simulators/test_simulator.py"
+    ],
+    "revision": "67e9899de20335a1ad3d525bdb82448a94cf5a56"
+  },
+  {
+    "application": "MLflow",
+    "ast_equal_files": [],
+    "case": "genuine_grandparent",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "mlflow/genai/evaluation/base.py",
+      "mlflow/genai/judges/structured_judge.py",
+      "mlflow/genai/simulators/simulator.py"
+    ],
+    "repository_changes": [
+      "mlflow/genai/evaluation/base.py",
+      "mlflow/genai/judges/structured_judge.py",
+      "mlflow/genai/simulators/simulator.py",
+      "tests/genai/evaluate/test_evaluation.py",
+      "tests/genai/judges/test_make_judge.py",
+      "tests/genai/judges/test_structured_judge.py",
+      "tests/genai/simulators/test_simulator.py"
+    ],
+    "revision": "dd768fa1cb2873a2510c12eacee680bb0cb86e42"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "unchanged",
+    "context_model_unchanged": true,
+    "dependency_changes": [],
+    "repository_changes": [],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "documentation",
+    "context_model_unchanged": true,
+    "dependency_changes": [],
+    "repository_changes": [
+      "README.md"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [
+      "app/routes.py"
+    ],
+    "case": "source_comment",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [
+      "app/routes.py"
+    ],
+    "case": "parenthesized_decision",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "health_regression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "invalid_input_regression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "label_regression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "configuration_change",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/config.py"
+    ],
+    "repository_changes": [
+      "app/config.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "unsupported_expression",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "missing_model_status",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/routes.py"
+    ],
+    "repository_changes": [
+      "app/routes.py"
+    ],
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [],
+    "case": "genuine_parent",
+    "context_model_unchanged": true,
+    "dependency_changes": [],
+    "repository_changes": [
+      "README.md"
+    ],
+    "revision": "2574d7f3d68b01522737bf3a82ac69fc05a0cc36"
+  },
+  {
+    "application": "PhishGuard",
+    "ast_equal_files": [
+      "app/__init__.py",
+      "app/middleware.py",
+      "app/routes.py",
+      "src/phishguard/features/extractor.py",
+      "src/phishguard/logging_config.py",
+      "src/phishguard/models/trainer.py"
+    ],
+    "case": "genuine_formatting_predecessor",
+    "context_model_unchanged": true,
+    "dependency_changes": [
+      "app/__init__.py",
+      "app/middleware.py",
+      "app/routes.py",
+      "src/phishguard/data/downloader.py",
+      "src/phishguard/drift.py",
+      "src/phishguard/features/extractor.py",
+      "src/phishguard/logging_config.py",
+      "src/phishguard/metrics.py",
+      "src/phishguard/models/trainer.py"
+    ],
+    "repository_changes": [
+      ".github/workflows/ci.yml",
+      ".github/workflows/deploy-gcp.yml",
+      ".github/workflows/deploy-gcp.yml.disabled",
+      ".github/workflows/keep-alive.yml",
+      "README.md",
+      "app/__init__.py",
+      "app/middleware.py",
+      "app/routes.py",
+      "assets/screenshots/Screenshot 2026-07-10 at 11.49.30.png",
+      "assets/screenshots/Screenshot 2026-07-10 at 11.49.37.png",
+      "assets/screenshots/Screenshot 2026-07-10 at 11.50.19.png",
+      "deploy/DEPLOYMENT_GUIDE.md",
+      "render.yaml",
+      "scripts/train_pipeline.py",
+      "src/phishguard/data/downloader.py",
+      "src/phishguard/drift.py",
+      "src/phishguard/features/extractor.py",
+      "src/phishguard/logging_config.py",
+      "src/phishguard/metrics.py",
+      "src/phishguard/models/trainer.py",
+      "tests/conftest.py",
+      "tests/test_downloader.py",
+      "tests/test_extractor_coverage.py",
+      "tests/test_features.py",
+      "tests/test_integration_builder.py",
+      "tests/test_integration_trainer.py",
+      "tests/test_logging.py",
+      "tests/test_metrics.py",
+      "tests/test_routes.py",
+      "tests/test_routes_coverage.py"
+    ],
+    "revision": "32185dfe21de798490d954246a5c8c5b0b5cc3de"
+  }
+]

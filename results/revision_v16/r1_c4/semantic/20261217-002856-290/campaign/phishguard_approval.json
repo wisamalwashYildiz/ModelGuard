@@ -1,0 +1,79 @@
+{
+  "record": {
+    "application": "PhishGuard",
+    "approved_obligations": [
+      "PG-O1",
+      "PG-O2",
+      "PG-O3",
+      "PG-O4",
+      "PG-O5",
+      "PG-O6"
+    ],
+    "baseline_observation_sha256": "b6ecfc059d0da6783e5ac5bd33d8a682b9449e28d1a1dd49a5fc74d3ac4067d7",
+    "context": {
+      "environment_sha256": "f7495810fc4f49b5d06cb8affc5ec947b386008619a5967482cb5a0ae92c8572",
+      "interpreter_sha256": "0b471133e110cfb53a061cad528ce8e517d7b9ac41a0a396c39ad795a487fc14",
+      "model": {
+        "qualification_model.joblib": "3dc2ffd2346557a6f3bdbcf51fed28a0f85ae8af915ddf3f4a590f014b862f57"
+      },
+      "packages": [
+        "Flask==3.1.3",
+        "Jinja2==3.1.6",
+        "MarkupSafe==3.0.4",
+        "Pygments==2.21.0",
+        "Werkzeug==3.1.9",
+        "black==26.12.0",
+        "blinker==1.9.0",
+        "certifi==2026.11.20",
+        "charset-normalizer==3.5.3",
+        "click==8.5.1",
+        "cloudpickle==3.1.3",
+        "colorama==0.4.6",
+        "coverage==7.18.0",
+        "gunicorn==27.0.1",
+        "idna==3.22",
+        "iniconfig==2.3.1",
+        "itsdangerous==2.2.0",
+        "joblib==1.6.0",
+        "mypy_extensions==1.2.0",
+        "narwhals==2.31.0",
+        "numpy==2.5.5",
+        "packaging==26.4",
+        "pandas==3.1.2",
+        "pathspec==1.1.1",
+        "phishguard==0.1.0",
+        "pip==25.0.1",
+        "platformdirs==4.15.1",
+        "pluggy==1.7.0",
+        "prometheus_client==0.27.0",
+        "pytest-cov==7.1.0",
+        "pytest==9.2.0",
+        "python-dateutil==4.0.0",
+        "pytokens==0.4.1",
+        "requests==2.34.2",
+        "ruff==0.17.7",
+        "scikit-learn==1.10.0",
+        "scipy==1.18.1",
+        "structlog==26.1.0",
+        "threadpoolctl==3.8.0",
+        "tzdata==2026.6",
+        "urllib3==2.8.1"
+      ],
+      "probe_reference_sha256": "d53a65405a412a70a7c4dbf24fc8cb7b04e89e2e917bb3fd9e89680bf0938d55",
+      "runtime_fingerprint": {
+        "base_executable_sha256": "4d6f5f81a4bca11191c4c7c6b43632694d0a4ce74e068619d8fdc161d469859a",
+        "installed_file_count": 12992,
+        "installed_tree_sha256": "6e6de0ba60ce87410407fb0ee3f8ef22d51d6d9c7f731e1fbcd3cfe91cfffee2",
+        "platform": "Windows-11-10.0.26300-SP0",
+        "version": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]"
+      },
+      "special_entries": {},
+      "worker_sha256": "3a07ac27975b67cd668e2b370fbd535084bf12f4e5baf726d47272459b46c5cb"
+    },
+    "protocol": "MG-V16-R1C4-P02",
+    "repository_sha256": "0c49b5eaf6ddb1b8646ab1dec96033a3372fa0dd650b24b8659845feabb9a486",
+    "revision": "6346e3d05410414d953698ed5738c9d6b7ca1c2c",
+    "untraced_observation_sha256": "6dc03163e9eda7f6179ad2e8a567dbab236b606b4fd89eb4a6f2790c90911010"
+  },
+  "sha256": "704196647da1e291d91fb066c8fd3b9a2cc71601b1896f0516c64a43357aeee8"
+}

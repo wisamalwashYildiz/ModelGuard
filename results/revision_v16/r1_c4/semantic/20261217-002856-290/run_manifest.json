@@ -1,0 +1,11 @@
+﻿{
+    "protocol_id":  "MG-V16-R1C4-P02",
+    "prior_protocol":  "MG-V16-R1C4-P01",
+    "run_id":  "20261217-002856-290",
+    "revision_commit":  "fec2b0a2c059e4d1e39be1ef0e2cc6c94333cf49",
+    "expected_variants":  28,
+    "expected_observations":  168,
+    "expected_policy_decisions":  1176,
+    "campaign_completed":  true,
+    "regression_validation_passed":  true
+}

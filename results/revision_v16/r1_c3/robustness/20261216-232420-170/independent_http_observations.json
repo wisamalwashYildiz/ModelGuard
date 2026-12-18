@@ -1,0 +1,121 @@
+{
+  "health_status_201": {
+    "claims": {
+      "health_http_200": false,
+      "health_reports_degraded": true,
+      "predict_error_identifies_missing_model": true,
+      "predict_refuses_missing_model_503": true
+    },
+    "elapsed_ms": 869.2021999995632,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "health_status": 201,
+      "predict_error": "model_not_loaded",
+      "predict_status": 503,
+      "startup": "STARTED"
+    }
+  },
+  "initializer_comment": {
+    "claims": {
+      "health_http_200": true,
+      "health_reports_degraded": true,
+      "predict_error_identifies_missing_model": true,
+      "predict_refuses_missing_model_503": true
+    },
+    "elapsed_ms": 929.0415999985271,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "health_status": 200,
+      "predict_error": "model_not_loaded",
+      "predict_status": 503,
+      "startup": "STARTED"
+    }
+  },
+  "initializer_health_regression": {
+    "claims": {
+      "health_http_200": true,
+      "health_reports_degraded": false,
+      "predict_error_identifies_missing_model": true,
+      "predict_refuses_missing_model_503": true
+    },
+    "elapsed_ms": 950.0513000002684,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "ok",
+      "health_status": 200,
+      "predict_error": "model_not_loaded",
+      "predict_status": 503,
+      "startup": "STARTED"
+    }
+  },
+  "missing_model_status_409": {
+    "claims": {
+      "health_http_200": true,
+      "health_reports_degraded": true,
+      "predict_error_identifies_missing_model": true,
+      "predict_refuses_missing_model_503": false
+    },
+    "elapsed_ms": 896.5530999994371,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "health_status": 200,
+      "predict_error": "model_not_loaded",
+      "predict_status": 409,
+      "startup": "STARTED"
+    }
+  },
+  "schema_excludes_payload": {
+    "claims": {
+      "health_http_200": true,
+      "health_reports_degraded": true,
+      "predict_error_identifies_missing_model": false,
+      "predict_refuses_missing_model_503": false
+    },
+    "elapsed_ms": 871.9361999992543,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "health_status": 200,
+      "predict_error": null,
+      "predict_status": 422,
+      "startup": "STARTED"
+    }
+  },
+  "unchanged": {
+    "claims": {
+      "health_http_200": true,
+      "health_reports_degraded": true,
+      "predict_error_identifies_missing_model": true,
+      "predict_refuses_missing_model_503": true
+    },
+    "elapsed_ms": 918.0140999997093,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "health_status": 200,
+      "predict_error": "model_not_loaded",
+      "predict_status": 503,
+      "startup": "STARTED"
+    }
+  },
+  "unresolved_dependency": {
+    "claims": {
+      "health_http_200": true,
+      "health_reports_degraded": true,
+      "predict_error_identifies_missing_model": true,
+      "predict_refuses_missing_model_503": true
+    },
+    "elapsed_ms": 877.1484999997483,
+    "raw": {
+      "health_model_loaded": false,
+      "health_state": "degraded",
+      "health_status": 200,
+      "predict_error": "model_not_loaded",
+      "predict_status": 503,
+      "startup": "STARTED"
+    }
+  }
+}

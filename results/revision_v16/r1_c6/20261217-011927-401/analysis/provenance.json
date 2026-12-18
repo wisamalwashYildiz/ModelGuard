@@ -1,0 +1,52 @@
+{
+  "archive_sha256": "f49094226253914a42c0e2a6140aefc24320090ce68813e7575cb4983353b812",
+  "verified_manifest_entries": 83,
+  "counts": {
+    "full_executable_reassessment": [
+      168,
+      0
+    ],
+    "hybrid_observed_dependency_selection": [
+      168,
+      30
+    ],
+    "matched_scoped_byte_identity": [
+      168,
+      30
+    ],
+    "modelguard_scoped_semantic_transfer": [
+      168,
+      66
+    ]
+  },
+  "assumptions": {
+    "labor_usd_per_hour": 60,
+    "compute_usd_per_hour": 1,
+    "reassessment_machine_seconds": 10,
+    "policy_overhead_fixed_labor_minutes_per_batch": {
+      "full_executable_reassessment": 0,
+      "hybrid_observed_dependency_selection": 15,
+      "matched_scoped_byte_identity": 15,
+      "modelguard_scoped_semantic_transfer": 30
+    },
+    "policy_overhead_labor_minutes_per_item": {
+      "full_executable_reassessment": 0,
+      "hybrid_observed_dependency_selection": 0.1,
+      "matched_scoped_byte_identity": 0.1,
+      "modelguard_scoped_semantic_transfer": 0.25
+    },
+    "policy_overhead_fixed_machine_seconds": {
+      "full_executable_reassessment": 0,
+      "hybrid_observed_dependency_selection": 30,
+      "matched_scoped_byte_identity": 30,
+      "modelguard_scoped_semantic_transfer": 60
+    },
+    "policy_overhead_machine_seconds_per_item": {
+      "full_executable_reassessment": 0,
+      "hybrid_observed_dependency_selection": 0.1,
+      "matched_scoped_byte_identity": 0.1,
+      "modelguard_scoped_semantic_transfer": 0.2
+    }
+  },
+  "interpretation": "Expected workload equivalents; assumed cost inputs, not measured deployment data."
+}

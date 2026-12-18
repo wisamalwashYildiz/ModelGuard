@@ -1,0 +1,68 @@
+{
+  "mlflow_version": "3.18.2.dev0",
+  "mlflow_source": "D:\\Articles\\ModelGuard\\ModelGuard-External-Applications\\qualification\\20261216-234555-746\\MLflow\\mlflow\\__init__.py",
+  "ping": {
+    "status": 200,
+    "body": "\n"
+  },
+  "health": {
+    "status": 200,
+    "body": "\n"
+  },
+  "version": {
+    "status": 200,
+    "body": "3.18.2.dev0"
+  },
+  "prediction": {
+    "status": 200,
+    "body": {
+      "predictions": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "invalid_json": {
+    "status": 400,
+    "body": {
+      "error_code": "BAD_REQUEST",
+      "message": "Invalid input. Ensure that input is a valid JSON formatted string. Error: 'JSONDecodeError('Expecting property name enclosed in double quotes: line 1 column 2 (char 1)')'\nInput: \nb'{invalid-json'\n",
+      "sqlstate": "KAM00",
+      "error_class": "INVALID_PARAMETER_VALUE"
+    }
+  },
+  "invalid_schema": {
+    "status": 400,
+    "body": {
+      "error_code": "INVALID_PARAMETER_VALUE",
+      "message": "Failed to predict data '   unexpected_feature\n0                 1.0'. \nError: Failed to enforce schema of data '   unexpected_feature\n0                 1.0' with schema '['feature_a': double (required), 'feature_b': double (required)]'. Error: Model is missing inputs ['feature_a', 'feature_b']. Note that there were extra inputs: ['unexpected_feature'].",
+      "sqlstate": "KAM01",
+      "error_class": "SCHEMA_ENFORCEMENT_FAILED"
+    }
+  },
+  "unsupported_content_type": {
+    "status": 415,
+    "body": "This predictor only supports the following content types: Types: ['text/csv', 'application/json', 'application/vnd.apache.parquet']. Got 'text/plain'."
+  },
+  "direct_predictions": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1
+  ],
+  "checks": {
+    "ML-O1": true,
+    "ML-O2": true,
+    "ML-O3": true,
+    "ML-O4": true,
+    "ML-O5": true,
+    "ML-O6": true
+  },
+  "qualified": true
+}

@@ -1,0 +1,10 @@
+{
+  "amendment_id": "MG-V16-R1C3-P01-A01",
+  "discovery_unchanged_except_fingerprint": true,
+  "freeze_commit": "e49cbd06a2290ef0e4ea4ca2a9e68af302672a5f",
+  "frozen_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "path": "app/__init__.py",
+  "scope": "Reference correction after mutation design, before candidate HTTP observations; original freeze retained.",
+  "upstream_commit": "668ae8a83a3c674e0b0019ae48e676951557b4ee",
+  "verified_upstream_sha256": "e65d402c650c0f0e17d8ba184030fd9d0a4f48ab96779c0ddae6f08ec3ca9679"
+}

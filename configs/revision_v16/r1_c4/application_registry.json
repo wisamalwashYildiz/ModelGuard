@@ -1,0 +1,22 @@
+﻿[
+    {
+        "id":  "phishguard",
+        "repository":  "https://github.com/rahulkp-ai/phishguard",
+        "commit":  "6346e3d05410414d953698ed5738c9d6b7ca1c2c",
+        "tree":  "2897a63e780880f0678b0884bf1d6cc2dda9c72e",
+        "license":  "MIT",
+        "framework":  "Flask",
+        "model":  "locally_trained_random_forest",
+        "qualified_obligations":  6
+    },
+    {
+        "id":  "mlflow",
+        "repository":  "https://github.com/mlflow/mlflow",
+        "commit":  "cfa1baec18f85ca415b6c073e5aa48848ca89f26",
+        "tree":  "bebe3d4e6fda0d4ed72f934c8baf6d485d373aa6",
+        "license":  "Apache-2.0",
+        "framework":  "FastAPI",
+        "model":  "locally_trained_logistic_regression",
+        "qualified_obligations":  6
+    }
+]

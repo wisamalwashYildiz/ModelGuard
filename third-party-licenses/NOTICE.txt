@@ -1,0 +1,28 @@
+Third-party source attribution
+
+Network-Anomaly-Detector
+Copyright (c) 2026 Antonio Sukulli
+
+Upstream repository:
+https://github.com/Sukulli/Network-Anomaly-Detector
+
+MIT license text is supplied alongside this notice.
+
+Application-source copies and controlled modifications
+in this archive are retained for research reproducibility.
+
+Historical upstream license references:
+847cfc3448e49c9eb9da889cd6b404aeff913329
+668ae8a83a3c674e0b0019ae48e676951557b4ee
+
+See the original experimental provenance records for
+the source revision and transformations of each campaign.
+
+The upstream license is separate from the ModelGuard
+implementation license and does not grant rights over
+third-party datasets or external dependencies.
+
+The original archive members and experimental manifests
+are preserved byte-for-byte. The two attribution files
+are publication additions verified by the outer release
+integrity records.

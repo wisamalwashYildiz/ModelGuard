@@ -1,0 +1,82 @@
+{
+  "available_health": {
+    "body": {
+      "model_loaded": true,
+      "num_features": 28,
+      "status": "ok"
+    },
+    "status": 200
+  },
+  "checks": {
+    "PG-O1": true,
+    "PG-O2": true,
+    "PG-O3": true,
+    "PG-O4": true,
+    "PG-O5": true,
+    "PG-O6": true
+  },
+  "import_origins": {
+    "app": "app/__init__.py",
+    "app.config": "app/config.py",
+    "app.metrics_middleware": "app/metrics_middleware.py",
+    "app.middleware": "app/middleware.py",
+    "app.routes": "app/routes.py",
+    "phishguard": "src/phishguard/__init__.py",
+    "phishguard.drift": "src/phishguard/drift.py",
+    "phishguard.features": "src/phishguard/features/__init__.py",
+    "phishguard.features.extractor": "src/phishguard/features/extractor.py",
+    "phishguard.logging_config": "src/phishguard/logging_config.py",
+    "phishguard.metrics": "src/phishguard/metrics.py"
+  },
+  "invalid_url": {
+    "body": {
+      "error": "URL must not be empty."
+    },
+    "status": 400
+  },
+  "missing_health": {
+    "body": {
+      "model_loaded": false,
+      "num_features": 28,
+      "status": "degraded"
+    },
+    "status": 200
+  },
+  "missing_prediction": {
+    "body": {
+      "error": "Model not found at D:\\Articles\\ModelGuard\\ModelGuard-External-Applications\\qualification\\20261216-234555-746\\runtime-20261216-235037-051\\PhishGuard\\intentionally_missing.joblib. Run: python scripts/train_pipeline.py"
+    },
+    "status": 503
+  },
+  "oversized_batch": {
+    "body": {
+      "error": "Maximum 50 URLs per batch request"
+    },
+    "status": 400
+  },
+  "prediction": {
+    "body": {
+      "analysis_time_ms": 19.62,
+      "confidence": 60.0,
+      "features": {
+        "brand_in_subdomain": 0.0,
+        "encoded_chars": 0.0,
+        "has_at_symbol": 0.0,
+        "has_ip": 0.0,
+        "has_shortener": 0.0,
+        "hyphen_count": 0.0,
+        "non_standard_port": 0.0,
+        "suspicious_keywords": 0.0,
+        "suspicious_tld": 0.0,
+        "url_length": 0.0
+      },
+      "is_phishing": false,
+      "label": "LEGITIMATE",
+      "legit_pct": 60.0,
+      "phishing_pct": 40.0,
+      "risk_level": "LOW",
+      "url": "https://example.com"
+    },
+    "status": 200
+  }
+}

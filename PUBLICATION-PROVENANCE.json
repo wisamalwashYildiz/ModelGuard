@@ -1,0 +1,116 @@
+{
+  "research_snapshot_commit": "b3309525e62bd22861ae8a7fd1a5b8690530b67f",
+  "public_base_commit": "8797064dac6da0edff0795d40ad19a8561510cea",
+  "license": {
+    "upstream": "https://github.com/Sukulli/Network-Anomaly-Detector",
+    "copyright": "Copyright (c) 2026 Antonio Sukulli",
+    "license": "MIT",
+    "sha256": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+    "verified_license_revisions": [
+      "847cfc3448e49c9eb9da889cd6b404aeff913329",
+      "668ae8a83a3c674e0b0019ae48e676951557b4ee"
+    ]
+  },
+  "archive_changes": [
+    {
+      "path": "research/revision/R2C5/ModelGuard_R2C5_Experiment.zip",
+      "original_sha256": "64305dfecefb9788b47b144421ed7b1cf5a29dff0d5d40728da6b0f0e1b08c70",
+      "public_sha256": "f3243ebf11ab44efd0343cd8efccb897e553069b6bb2d8c1ce27d42c8d7ff9cf",
+      "original_bytes": 32871,
+      "public_bytes": 34353,
+      "source_entries": 5,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    },
+    {
+      "path": "research/revision/R2C5/ModelGuard_R2C5_Results_20261217-142500-850.zip",
+      "original_sha256": "3178dc58b4cd29f272410ecc903f81918f3d6444bb897a7b47bc1963338c1f59",
+      "public_sha256": "c59429a9106d0a8990e56e5b192241edad5d1b79bd42cd53d2df1c3164590e61",
+      "original_bytes": 180832,
+      "public_bytes": 182314,
+      "source_entries": 95,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    },
+    {
+      "path": "research/revision/R2C5/ModelGuard_R2C5_Results_Verified.zip",
+      "original_sha256": "553606521794e810705b90483a70f510e0ab3196f89076354ef5bf6598d4ca89",
+      "public_sha256": "85af6caf21ef2a87401ec3404fc3573cd1eecf8ec75618646f76ee1de80935cb",
+      "original_bytes": 192248,
+      "public_bytes": 193730,
+      "source_entries": 95,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    },
+    {
+      "path": "research/revision/R2C7/ModelGuard_R2C7_Experiment.zip",
+      "original_sha256": "dd6f15258b6fb8cedf9cf7e94ae60155453040cfaa72107a662a191931a27e6c",
+      "public_sha256": "9f12a14057c0a2366d8eddf487f5a5fbfc0ce354713123329ad838d06f793a54",
+      "original_bytes": 45028,
+      "public_bytes": 46510,
+      "source_entries": 5,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    },
+    {
+      "path": "research/revision/R2C8/ModelGuard_R2C8_Experiment.zip",
+      "original_sha256": "a613d7e26384fc9e881029b010fc4cb223fb000bea5d0168afbc41479c8e3fdb",
+      "public_sha256": "3afea08437a71111d3b5099d2fa5a0288b0cb9d626e7e02c26978bcd3732426d",
+      "original_bytes": 32875,
+      "public_bytes": 34357,
+      "source_entries": 5,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    },
+    {
+      "path": "research/revision/R2C8/ModelGuard_R2C8_Results_20261218-010911-427.zip",
+      "original_sha256": "945734185844c3badd761fdafb3b75db45b9f3fec863b140828997e686478fea",
+      "public_sha256": "d91059dbda20caa70a9b6f70b59532eacd378a38452aeda551eabe890fa63c7b",
+      "original_bytes": 52069,
+      "public_bytes": 53551,
+      "source_entries": 25,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    },
+    {
+      "path": "research/revision/R2C8/ModelGuard_R2C8_Results_Verified.zip",
+      "original_sha256": "5b29873415bf0e5c36a6ce2d921798f83d079268f32657f7e052439edd7594f8",
+      "public_sha256": "762471d0fe173adc24b28b72686c0ae6636c446b15bbfad9f89ca7cac840f8c4",
+      "original_bytes": 56258,
+      "public_bytes": 57740,
+      "source_entries": 25,
+      "original_members_preserved": true,
+      "added_members": {
+        "THIRD_PARTY_LICENSES/Network-Anomaly-Detector-MIT.txt": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+        "THIRD_PARTY_LICENSES/NOTICE.txt": "f74a3022b5bf9b85859ade9009383a804b59f07917265b706ec55bea1b86225d"
+      }
+    }
+  ],
+  "privacy_redaction": {
+    "path": "results/revision_v16/r1_c4/semantic/20261217-002856-290/execution.log",
+    "original_sha256": "56bc50da6e1f313a44e3d4aba5671cb560272b09107189d98171cf6c48b70e88",
+    "public_sha256": "ed6d0b6281606c35329e282846ceff4f37a9240d2dd6c0662ad383e8f359394c",
+    "redacted_occurrences": 1,
+    "campaign_manifest": "results/revision_v16/r1_c4/semantic/20261217-002856-290/ARTIFACT-SHA256.txt",
+    "original_campaign_manifest_sha256": "52107acc2b9b9e56a9a408dbe096e4b30f95b5001e4bb8bea1ecfc379265335f",
+    "public_campaign_manifest_sha256": "1104817bca17229b4911df58f289ba0e5b3ff9a945700cf50f962ab1168d0545"
+  }
+}

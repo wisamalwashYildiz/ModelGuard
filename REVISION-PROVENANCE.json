@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0",
+  "research_artifact_version": "1.1.0",
+  "python_package_version": "1.5.0",
+  "release_url": "https://github.com/wisamalwashYildiz/ModelGuard/releases/tag/v1.1.0",
+  "prepared_at_utc": "2026-12-18T12:27:27.501797+00:00",
+  "original_release": {
+    "tag": "v1.0.0",
+    "commit": "facbca1cab3cd315725973ab18be1ce3b14c0062"
+  },
+  "revision_research_commit": "b8bcc6a5ed69dff8138bfab50d13b4cc5653a4dd",
+  "revision_branch": "revision/ieee-access-2026-62703",
+  "original_provenance_sha256": "18a1238684c8e68e7c88a27413efa0509d3ed28c3a4b9a54dbfad005f580e0e4",
+  "root_regression_validation": {
+    "tests": 403,
+    "passed": 403,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "supplementary_archives": [
+    {
+      "path": "research/revision/R2C5/ModelGuard_R2C5_Experiment.zip",
+      "bytes": 34353,
+      "sha256": "f3243ebf11ab44efd0343cd8efccb897e553069b6bb2d8c1ce27d42c8d7ff9cf",
+      "original_research_sha256": "64305dfecefb9788b47b144421ed7b1cf5a29dff0d5d40728da6b0f0e1b08c70",
+      "original_research_bytes": 32871
+    },
+    {
+      "path": "research/revision/R2C5/ModelGuard_R2C5_Results_20261217-142500-850.zip",
+      "bytes": 182314,
+      "sha256": "c59429a9106d0a8990e56e5b192241edad5d1b79bd42cd53d2df1c3164590e61",
+      "original_research_sha256": "3178dc58b4cd29f272410ecc903f81918f3d6444bb897a7b47bc1963338c1f59",
+      "original_research_bytes": 180832
+    },
+    {
+      "path": "research/revision/R2C5/ModelGuard_R2C5_Results_Verified.zip",
+      "bytes": 193730,
+      "sha256": "85af6caf21ef2a87401ec3404fc3573cd1eecf8ec75618646f76ee1de80935cb",
+      "original_research_sha256": "553606521794e810705b90483a70f510e0ab3196f89076354ef5bf6598d4ca89",
+      "original_research_bytes": 192248
+    },
+    {
+      "path": "research/revision/R2C6/ModelGuard_R2C6_Experiment.zip",
+      "bytes": 11250,
+      "sha256": "99c85fd058071a34cbbb8689e1d232185e25c2e7d41bd61f0cd425ae2260567f"
+    },
+    {
+      "path": "research/revision/R2C6/ModelGuard_R2C6_Results_20261217-155725-858.zip",
+      "bytes": 9318,
+      "sha256": "6079f5c2bc67456de3e4efeae80ca07bd23af814de6340be3a123581f41d3f15"
+    },
+    {
+      "path": "research/revision/R2C6/ModelGuard_R2C6_Results_Verified.zip",
+      "bytes": 16925,
+      "sha256": "2232a7aaa1ca8d50609f31b6cb9e44ca3cb2a24c5f46a3b43d3be599af0d5783"
+    },
+    {
+      "path": "research/revision/R2C7/ModelGuard_R2C7_Experiment.zip",
+      "bytes": 46510,
+      "sha256": "9f12a14057c0a2366d8eddf487f5a5fbfc0ce354713123329ad838d06f793a54",
+      "original_research_sha256": "dd6f15258b6fb8cedf9cf7e94ae60155453040cfaa72107a662a191931a27e6c",
+      "original_research_bytes": 45028
+    },
+    {
+      "path": "research/revision/R2C7/ModelGuard_R2C7_Pilot_Results.zip",
+      "bytes": 18710,
+      "sha256": "d46668532a10d34805d234d4683d64ff11624bec74df4110d807bad5e7d007b0"
+    },
+    {
+      "path": "research/revision/R2C7/ModelGuard_R2C7_Results_20261217-185710-782.zip",
+      "bytes": 38150,
+      "sha256": "ed5ec6b1c0fce4ae272147897800ec0cc91c2fd47f35c7ca3266e94dc23717f5"
+    },
+    {
+      "path": "research/revision/R2C8/ModelGuard_R2C8_Experiment.zip",
+      "bytes": 34357,
+      "sha256": "3afea08437a71111d3b5099d2fa5a0288b0cb9d626e7e02c26978bcd3732426d",
+      "original_research_sha256": "a613d7e26384fc9e881029b010fc4cb223fb000bea5d0168afbc41479c8e3fdb",
+      "original_research_bytes": 32875
+    },
+    {
+      "path": "research/revision/R2C8/ModelGuard_R2C8_Results_20261218-010911-427.zip",
+      "bytes": 53551,
+      "sha256": "d91059dbda20caa70a9b6f70b59532eacd378a38452aeda551eabe890fa63c7b",
+      "original_research_sha256": "945734185844c3badd761fdafb3b75db45b9f3fec863b140828997e686478fea",
+      "original_research_bytes": 52069
+    },
+    {
+      "path": "research/revision/R2C8/ModelGuard_R2C8_Results_Verified.zip",
+      "bytes": 57740,
+      "sha256": "762471d0fe173adc24b28b72686c0ae6636c446b15bbfad9f89ca7cac840f8c4",
+      "original_research_sha256": "5b29873415bf0e5c36a6ce2d921798f83d079268f32657f7e052439edd7594f8",
+      "original_research_bytes": 56258
+    }
+  ],
+  "scope": "Research artifact accompanying the revised manuscript. Release version is distinct from implementation version.",
+  "publication_preparation": {
+    "prepared_at_utc": "2026-12-18T12:43:22.476827+00:00",
+    "research_snapshot_commit": "b3309525e62bd22861ae8a7fd1a5b8690530b67f",
+    "public_base_commit": "8797064dac6da0edff0795d40ad19a8561510cea",
+    "upstream_license_sha256": "0461742b5ea7f7dfe378872551d05946bb1c6109a5bc83f49d8b254b8bfe3e83",
+    "licensed_archives": 7,
+    "preserved_archive_source_entries": 255,
+    "privacy_redactions": 1,
+    "scientific_result_changes": 0,
+    "details": "PUBLICATION-PROVENANCE.json"
+  }
+}

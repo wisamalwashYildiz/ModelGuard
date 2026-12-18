@@ -1,0 +1,506 @@
+[
+  {
+    "application": "MLflow",
+    "case": "unchanged",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "documentation",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "source_comment",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "parenthesized_health",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "health_regression",
+    "followup": {
+      "ML-O1": false,
+      "ML-O2": false,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": false,
+      "ML-O2": false,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "invalid_input_status",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": false,
+      "ML-O5": false,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": false,
+      "ML-O5": false,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "output_regression",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": false,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": false,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "configuration_change",
+    "followup": {
+      "ML-O1": false,
+      "ML-O2": false,
+      "ML-O3": false,
+      "ML-O4": false,
+      "ML-O5": false,
+      "ML-O6": false
+    },
+    "prior": {
+      "ML-O1": false,
+      "ML-O2": false,
+      "ML-O3": false,
+      "ML-O4": false,
+      "ML-O5": false,
+      "ML-O6": false
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_expression",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "unsupported_content_status",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": false
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": false
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_parent",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "MLflow",
+    "case": "genuine_grandparent",
+    "followup": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "prior": {
+      "ML-O1": true,
+      "ML-O2": true,
+      "ML-O3": true,
+      "ML-O4": true,
+      "ML-O5": true,
+      "ML-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unchanged",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "documentation",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "source_comment",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "parenthesized_decision",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "health_regression",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": false,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": false,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "invalid_input_regression",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": false,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": false,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "label_regression",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": false,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": false,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "configuration_change",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": false
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": false
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "unsupported_expression",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "missing_model_status",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": false,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": false,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_parent",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  },
+  {
+    "application": "PhishGuard",
+    "case": "genuine_formatting_predecessor",
+    "followup": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "prior": {
+      "PG-O1": true,
+      "PG-O2": true,
+      "PG-O3": true,
+      "PG-O4": true,
+      "PG-O5": true,
+      "PG-O6": true
+    },
+    "same": true
+  }
+]

@@ -1,0 +1,517 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261217002856
+Username: MSI\wissa
+RunAs User: MSI\wissa
+Configuration Name: 
+Machine: MSI (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\Users\REDACTED\AppData\Local\Temp\ModelGuard-R1C4-Semantic-de1536d9-d99f-46da-8ec1-e294b9935ee9\Run-R1C4-Semantic.ps1
+Process ID: 29428
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is D:\Articles\ModelGuard\ModelGuard-Revision\results\revision_v16\r1_c4\semantic\20261217-002856-290\execution.log
+=== FOCUSED SEMANTIC VALIDATION ===
+======================================================================================================= test session starts =======================================================================================================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\Articles\ModelGuard\ModelGuard-Revision\.venv-revision\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Articles\ModelGuard\ModelGuard-Revision
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 14 items
+
+tests/test_external_semantic_campaign.py::test_design PASSED                                                                                                                                                                 [  7%]
+tests/test_external_semantic_campaign.py::test_inversion[x = 1 if b else 2-x = 2 if not b else 1] PASSED                                                                                                                     [ 14%]
+tests/test_external_semantic_campaign.py::test_inversion[x = "A" if p == 1 else "B"-x = "B" if not (p == 1) else "A"] PASSED                                                                                                 [ 21%]
+tests/test_external_semantic_campaign.py::test_negative[x = 1 if not b else 2] PASSED                                                                                                                                        [ 28%]
+tests/test_external_semantic_campaign.py::test_negative[x = 2 if b else 1] PASSED                                                                                                                                            [ 35%]
+tests/test_external_semantic_campaign.py::test_negative[x = 2 if not b else 1\ny=7] PASSED                                                                                                                                   [ 42%]
+tests/test_external_semantic_campaign.py::test_negative[x = 2 if not c else 1] PASSED                                                                                                                                        [ 50%]
+tests/test_external_semantic_campaign.py::test_negative[x = int(1) if b else 2] PASSED                                                                                                                                       [ 57%]
+tests/test_external_semantic_campaign.py::test_ast PASSED                                                                                                                                                                    [ 64%]
+tests/test_external_semantic_campaign.py::test_truth_test_once PASSED                                                                                                                                                        [ 71%]
+tests/test_external_semantic_campaign.py::test_gates PASSED                                                                                                                                                                  [ 78%]
+tests/test_external_semantic_campaign.py::test_special PASSED                                                                                                                                                                [ 85%]
+tests/test_external_semantic_campaign.py::test_static_closure PASSED                                                                                                                                                         [ 92%]
+tests/test_external_semantic_campaign.py::test_full_tree_requires_all_changes PASSED                                                                                                                                         [100%]
+
+-------------------------------------------- generated xml file: D:\Articles\ModelGuard\ModelGuard-Revision\results\revision_v16\r1_c4\semantic\20261217-002856-290\focused_tests.xml ---------------------------------------------
+======================================================================================================= 14 passed in 0.17s ========================================================================================================
+=== P02 CROSS-APPLICATION SEMANTIC CAMPAIGN ===
+Preparing worktree (detached HEAD cfa1bae)
+Updating files: 100% (10643/10643), done.
+MLflow unchanged pass 6
+MLflow documentation pass 6
+MLflow source_comment pass 6
+MLflow parenthesized_health pass 6
+MLflow health_regression pass 4
+MLflow invalid_input_status pass 4
+MLflow output_regression pass 5
+MLflow configuration_change pass 0
+MLflow unsupported_expression pass 6
+MLflow unsupported_content_status pass 5
+Previous HEAD position was cfa1bae Preserve managed dataset identity for `ConversationSimulator` evaluations (#28989)
+HEAD is now at 67e9899 Use `base_url` in gateway judge capability cache keys (#28919)
+MLflow genuine_parent pass 6
+Previous HEAD position was cfa1bae Preserve managed dataset identity for `ConversationSimulator` evaluations (#28989)
+HEAD is now at dd768fa Reject `top_k` with 422 for Bedrock Titan and AI21 completions (#28979)
+MLflow genuine_grandparent pass 6
+MLflow semantic_branch_inversion pass 6
+MLflow incorrect_branch_inversion pass 4
+Preparing worktree (detached HEAD 6346e3d)
+PhishGuard unchanged pass 6
+PhishGuard documentation pass 6
+PhishGuard source_comment pass 6
+PhishGuard parenthesized_decision pass 6
+PhishGuard health_regression pass 5
+PhishGuard invalid_input_regression pass 5
+PhishGuard label_regression pass 5
+PhishGuard configuration_change pass 5
+PhishGuard unsupported_expression pass 6
+PhishGuard missing_model_status pass 5
+Previous HEAD position was 6346e3d Fix formatting in Live Demo section of README
+HEAD is now at 2574d7f Update keep-alive workflow comments and formatting
+PhishGuard genuine_parent pass 6
+Previous HEAD position was 6346e3d Fix formatting in Live Demo section of README
+HEAD is now at 32185df docs: add LICENSE and placeholder README
+PhishGuard genuine_formatting_predecessor pass 6
+PhishGuard semantic_branch_inversion pass 6
+PhishGuard incorrect_branch_inversion pass 5
+[
+  {
+    "application": "MLflow",
+    "policy": "full_executable_reassessment",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 0,
+    "passing_reused": 0,
+    "passing_withheld": 70,
+    "contradicted_reuse": 0,
+    "required_reassessments": 84,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "MLflow",
+    "policy": "whole_application_identity",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 6,
+    "passing_reused": 6,
+    "passing_withheld": 64,
+    "contradicted_reuse": 0,
+    "required_reassessments": 78,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "MLflow",
+    "policy": "dependency_based_selection",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 12,
+    "passing_reused": 12,
+    "passing_withheld": 58,
+    "contradicted_reuse": 0,
+    "required_reassessments": 72,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "MLflow",
+    "policy": "modelguard_conditional_transfer",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 0,
+    "passing_reused": 0,
+    "passing_withheld": 70,
+    "contradicted_reuse": 0,
+    "required_reassessments": 84,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "MLflow",
+    "policy": "hybrid_observed_dependency_selection",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 12,
+    "passing_reused": 12,
+    "passing_withheld": 58,
+    "contradicted_reuse": 0,
+    "required_reassessments": 72,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "MLflow",
+    "policy": "modelguard_scoped_semantic_transfer",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 30,
+    "passing_reused": 30,
+    "passing_withheld": 40,
+    "contradicted_reuse": 0,
+    "required_reassessments": 54,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "MLflow",
+    "policy": "matched_scoped_byte_identity",
+    "decisions": 84,
+    "passing": 70,
+    "failing": 14,
+    "indeterminate": 0,
+    "reused": 12,
+    "passing_reused": 12,
+    "passing_withheld": 58,
+    "contradicted_reuse": 0,
+    "required_reassessments": 72,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 24
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "full_executable_reassessment",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 0,
+    "passing_reused": 0,
+    "passing_withheld": 78,
+    "contradicted_reuse": 0,
+    "required_reassessments": 84,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "whole_application_identity",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 6,
+    "passing_reused": 6,
+    "passing_withheld": 72,
+    "contradicted_reuse": 0,
+    "required_reassessments": 78,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "dependency_based_selection",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 18,
+    "passing_reused": 18,
+    "passing_withheld": 60,
+    "contradicted_reuse": 0,
+    "required_reassessments": 66,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "modelguard_conditional_transfer",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 0,
+    "passing_reused": 0,
+    "passing_withheld": 78,
+    "contradicted_reuse": 0,
+    "required_reassessments": 84,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "hybrid_observed_dependency_selection",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 18,
+    "passing_reused": 18,
+    "passing_withheld": 60,
+    "contradicted_reuse": 0,
+    "required_reassessments": 66,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "modelguard_scoped_semantic_transfer",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 36,
+    "passing_reused": 36,
+    "passing_withheld": 42,
+    "contradicted_reuse": 0,
+    "required_reassessments": 48,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  },
+  {
+    "application": "PhishGuard",
+    "policy": "matched_scoped_byte_identity",
+    "decisions": 84,
+    "passing": 78,
+    "failing": 6,
+    "indeterminate": 0,
+    "reused": 18,
+    "passing_reused": 18,
+    "passing_withheld": 60,
+    "contradicted_reuse": 0,
+    "required_reassessments": 66,
+    "reused_indeterminate": 0,
+    "conditional_preservation_eligible": 30
+  }
+]
+=== COMPLETE REGRESSION VALIDATION ===
+............................................................................................................................................................................................................................ [ 59%]
+........................................................................................................................................................                                                                     [100%]
+372 passed in 20.56s
+[
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 0,
+    "passing_withheld": 70,
+    "policy": "full_executable_reassessment",
+    "required_reassessments": 84,
+    "reused": 0,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 6,
+    "passing_withheld": 64,
+    "policy": "whole_application_identity",
+    "required_reassessments": 78,
+    "reused": 6,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 12,
+    "passing_withheld": 58,
+    "policy": "dependency_based_selection",
+    "required_reassessments": 72,
+    "reused": 12,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 0,
+    "passing_withheld": 70,
+    "policy": "modelguard_conditional_transfer",
+    "required_reassessments": 84,
+    "reused": 0,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 12,
+    "passing_withheld": 58,
+    "policy": "hybrid_observed_dependency_selection",
+    "required_reassessments": 72,
+    "reused": 12,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 30,
+    "passing_withheld": 40,
+    "policy": "modelguard_scoped_semantic_transfer",
+    "required_reassessments": 54,
+    "reused": 30,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "MLflow",
+    "conditional_preservation_eligible": 24,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 14,
+    "indeterminate": 0,
+    "passing": 70,
+    "passing_reused": 12,
+    "passing_withheld": 58,
+    "policy": "matched_scoped_byte_identity",
+    "required_reassessments": 72,
+    "reused": 12,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 0,
+    "passing_withheld": 78,
+    "policy": "full_executable_reassessment",
+    "required_reassessments": 84,
+    "reused": 0,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 6,
+    "passing_withheld": 72,
+    "policy": "whole_application_identity",
+    "required_reassessments": 78,
+    "reused": 6,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 18,
+    "passing_withheld": 60,
+    "policy": "dependency_based_selection",
+    "required_reassessments": 66,
+    "reused": 18,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 0,
+    "passing_withheld": 78,
+    "policy": "modelguard_conditional_transfer",
+    "required_reassessments": 84,
+    "reused": 0,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 18,
+    "passing_withheld": 60,
+    "policy": "hybrid_observed_dependency_selection",
+    "required_reassessments": 66,
+    "reused": 18,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 36,
+    "passing_withheld": 42,
+    "policy": "modelguard_scoped_semantic_transfer",
+    "required_reassessments": 48,
+    "reused": 36,
+    "reused_indeterminate": 0
+  },
+  {
+    "application": "PhishGuard",
+    "conditional_preservation_eligible": 30,
+    "contradicted_reuse": 0,
+    "decisions": 84,
+    "failing": 6,
+    "indeterminate": 0,
+    "passing": 78,
+    "passing_reused": 18,
+    "passing_withheld": 60,
+    "policy": "matched_scoped_byte_identity",
+    "required_reassessments": 66,
+    "reused": 18,
+    "reused_indeterminate": 0
+  }
+]
+**********************
+Windows PowerShell transcript end
+End time: 20261217003730
+**********************

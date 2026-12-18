@@ -1,0 +1,54 @@
+﻿**********************
+Windows PowerShell transcript start
+Start time: 20261217011927
+Username: MSI\wissa
+RunAs User: MSI\wissa
+Configuration Name: 
+Machine: MSI (Microsoft Windows NT 10.0.26300.0)
+Host Application: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+Process ID: 31204
+PSVersion: 5.1.26100.9818
+PSEdition: Desktop
+PSCompatibleVersions: 1.0, 2.0, 3.0, 4.0, 5.0, 5.1.26100.9818
+BuildVersion: 10.0.26100.9818
+CLRVersion: 4.0.30319.42000
+WSManStackVersion: 3.0
+PSRemotingProtocolVersion: 2.3
+SerializationVersion: 1.1.0.1
+**********************
+Transcript started, output file is D:\Articles\ModelGuard\ModelGuard-Revision\results\revision_v16\r1_c6\20261217-011927-401\execution.log
+
+=== FOCUSED VALIDATION ===
+======================================================================================================= test session starts =======================================================================================================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0 -- D:\Articles\ModelGuard\ModelGuard-Revision\.venv-revision\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: D:\Articles\ModelGuard\ModelGuard-Revision
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collected 6 items
+
+tests/test_operational_cost_analysis.py::CostTests::test_cheap_negative PASSED                                                                                                                                               [ 16%]
+tests/test_operational_cost_analysis.py::CostTests::test_conservation PASSED                                                                                                                                                 [ 33%]
+tests/test_operational_cost_analysis.py::CostTests::test_full PASSED                                                                                                                                                         [ 50%]
+tests/test_operational_cost_analysis.py::CostTests::test_invalid PASSED                                                                                                                                                      [ 66%]
+tests/test_operational_cost_analysis.py::CostTests::test_no_reuse_overhead PASSED                                                                                                                                            [ 83%]
+tests/test_operational_cost_analysis.py::CostTests::test_overhead PASSED                                                                                                                                                     [100%]
+
+------------------------------------------------- generated xml file: D:\Articles\ModelGuard\ModelGuard-Revision\results\revision_v16\r1_c6\20261217-011927-401\focused_tests.xml -------------------------------------------------
+======================================================================================================== 6 passed in 0.11s ========================================================================================================
+
+=== OPERATIONAL COST ANALYSIS ===
+83 archive fingerprints verified; 2304 scenario-policy rows generated.
+full_executable_reassessment 5002.78 0.0
+hybrid_observed_dependency_selection 4313.75 13.77
+matched_scoped_byte_identity 4313.75 13.77
+modelguard_scoped_semantic_transfer 3513.9 29.76
+
+=== COMPLETE REGRESSION SUITE ===
+............................................................................................................................................................................................................................ [ 58%]
+..............................................................................................................................................................                                                               [100%]
+378 passed in 19.85s
+**********************
+Windows PowerShell transcript end
+End time: 20261217011949
+**********************

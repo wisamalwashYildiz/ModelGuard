@@ -1,0 +1,11 @@
+{
+  "command": "python -m pytest tests -q",
+  "research_commit": "b8bcc6a5ed69dff8138bfab50d13b4cc5653a4dd",
+  "python_version": "Python 3.12.10",
+  "tests": 403,
+  "passed": 403,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "local_junit_report_sha256": "b695f4efd64c26c3fa9f91da69fdf8a940e3063e2d6f914f34a5c5c13604cd5f"
+}

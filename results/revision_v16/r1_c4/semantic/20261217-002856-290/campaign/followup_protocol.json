@@ -1,0 +1,27 @@
+{
+  "assumptions": [
+    "trusted interpreter and standard library; installed package bytes checked before and after campaign, no transient changes",
+    "no runtime source or README introspection or source-location-dependent behavior",
+    "no external state or untracked runtime code influencing functional probe outcomes",
+    "fixed locally trained model and request inputs; no network-dependent behavior",
+    "resource, timing, logging text and source-location differences outside obligations"
+  ],
+  "cases_per_application": 14,
+  "coverage": "full tracked tree with verified special-entry representation; conditional, not universal",
+  "id": "MG-V16-R1C4-P02",
+  "obligations_per_application": 6,
+  "original_diagnostic_preserved": true,
+  "policies": [
+    "full_executable_reassessment",
+    "whole_application_identity",
+    "dependency_based_selection",
+    "modelguard_conditional_transfer",
+    "hybrid_observed_dependency_selection",
+    "modelguard_scoped_semantic_transfer",
+    "matched_scoped_byte_identity"
+  ],
+  "post_diagnostic": true,
+  "prior": "MG-V16-R1C4-P01",
+  "scope": "conditional finite-probe preservation, full tracked tree",
+  "trace_policy": "diagnostic; no completeness claim"
+}

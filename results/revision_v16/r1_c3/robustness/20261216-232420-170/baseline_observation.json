@@ -1,0 +1,11 @@
+{
+  "elapsed_ms": 1027.149700001246,
+  "raw": {
+    "health_model_loaded": false,
+    "health_state": "degraded",
+    "health_status": 200,
+    "predict_error": "model_not_loaded",
+    "predict_status": 503,
+    "startup": "STARTED"
+  }
+}
